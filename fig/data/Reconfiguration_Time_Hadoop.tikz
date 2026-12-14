@@ -1,0 +1,54 @@
+\begin{tikzpicture}
+\pgfplotsset{every axis/.append style={font=\large, line width=1pt, tick style={line width=0.8pt}},width=0.52\linewidth}
+\begin{axis}[ 
+ title= Mean Throughput (Hadoop), ylabel style={at={(axis description cs:-0.2,.5)}, anchor=south, align=center}, ylabel={\footnotesize Thrp. [\%]}, scaled ticks=false, ticklabel style={/pgf/number format/fixed,/pgf/number format/.cd, 1000 sep = {}}, tick pos=left,ymin=0,axis on top,xlabel={Reconf. Overhead [\%]},name=first plot, legend style={at={(1.1,1.26)}, draw=none, anchor=south}, legend columns=-1, xlabel style={yshift=1mm}] 
+\addplot [myblue, mark=*, forget plot] table { 
+ 
+"Reconf. Overhead [%]" "Mean Throughput [%]"
+
+0.0 100.0
+1.0 100.0
+5.0 100.0
+10.0 100.0
+20.0 100.0
+};
+\addplot [myred, mark=star, forget plot] table { 
+ 
+"Reconf. Overhead [%]" "Mean Throughput [%]"
+
+0.0 99.88990796414059
+1.0 99.42234846453132
+5.0 92.84221158888984
+10.0 84.29445501235737
+20.0 72.60504666467867
+};
+\addlegendimage{myred, mark=star}
+\addlegendimage{myblue, mark=*}
+\if\addlegend 
+ \legend{\LightpassPlot/,\IdealPlot/}
+ \fi 
+\end{axis}
+\begin{axis}[ 
+ title= $99^{th}$ Perc. FCT (Hadoop), ylabel style={at={(axis description cs:-0.15,.5)}, anchor=south, align=center}, ylabel={\footnotesize FCT [ms]}, xlabel={Reconf. Overhead [\%]}, scaled ticks=false,ytick distance=1,ymax=1.8,ticklabel style={/pgf/number format/fixed,/pgf/number format/.cd, 1000 sep = {}}, tick pos=left,ymin=0,axis on top,at=(first plot.east), anchor=west, xshift=15mm, xlabel style={yshift=1mm}] 
+\addplot [myblue, mark=*, forget plot] table { 
+ 
+"Reconf. Overhead [%]" "All 99th FCT [ms]"
+
+0.0 0.3614870299999993
+1.0 0.3614870299999993
+5.0 0.3614870299999993
+10.0 0.3614870299999993
+20.0 0.3614870299999993
+};
+\addplot [myred, mark=star, forget plot] table { 
+ 
+"Reconf. Overhead [%]" "All 99th FCT [ms]"
+
+0.0 0.361569
+1.0 0.3640820399999991
+5.0 0.418218
+10.0 0.512762
+20.0 0.6628610199999996
+};
+\end{axis}
+\end{tikzpicture}

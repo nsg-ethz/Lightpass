@@ -1,0 +1,73 @@
+\begin{tikzpicture}
+\pgfplotsset{every axis/.append style={font=\large,line width=1pt,tick style={line width=0.8pt}}, width=0.53\linewidth}
+\begin{axis}[ 
+ title=Mean Throughput, ylabel style={at={(axis description cs:-0.2,.5)},anchor=south,align=center},ylabel={\footnotesize Thrp. [\%]}, xtick pos=left, ybar,   axis on top, xtick=data, xtick align=inside, scaled ticks=false,symbolic x coords={ML_Tree},ticklabel style={/pgf/number format/fixed,/pgf/number format/.cd, 1000 sep = {}},bar width=1.8mm, xmin={[normalized]-0.6}, xmax={[normalized]+1.6},ymin=0, name=first plot, legend style={at={(1.1,1.25)}, draw=none, anchor=south}, legend columns=-1] 
+\addplot [myviolet, fill=myviolet] table { 
+ 
+Scenario "Mean Throughput [%]"
+
+};
+\addplot [mygreen, fill=mygreen] table { 
+ 
+Scenario "Mean Throughput [%]"
+
+ML_Tree 68.2558793580166
+};
+\addplot [mylightgreen, fill=mylightgreen] table { 
+ 
+Scenario "Mean Throughput [%]"
+
+};
+\addplot [myred, fill=myred] table { 
+ 
+Scenario "Mean Throughput [%]"
+
+ML_Tree 99.60964752419453
+};
+\addplot [myblue, fill=myblue] table { 
+ 
+Scenario "Mean Throughput [%]"
+
+ML_Tree 100.0
+};
+\addlegendimage{myviolet, ybar, ybar legend, fill=myviolet}
+\addlegendimage{mygreen, ybar, ybar legend, fill=mygreen}
+\addlegendimage{mylightgreen, ybar, ybar legend, fill=mylightgreen}
+\addlegendimage{myred, ybar, ybar legend, fill=myred}
+\addlegendimage{myblue, ybar, ybar legend, fill=myblue}
+\if\addlegend 
+ \legend{\BaselinePlot/,\StaticPlot/,Oversubscribed (alt. cab.),\LightpassPlot/,\IdealPlot/}
+ \fi 
+\end{axis}
+\begin{axis}[ 
+ title=$99^{th}$ Perc. FCT, ylabel style={at={(axis description cs:-0.15,.5)},anchor=south, align=center},ylabel={\footnotesize FCT [ms]}, xtick pos=left, ybar, axis on top, xtick=data, xtick align=inside, scaled ticks=false,symbolic x coords={ML_Tree},ticklabel style={/pgf/number format/fixed,/pgf/number format/.cd, 1000 sep = {}},bar width=1.8mm,xmin={[normalized]-0.6}, xmax={[normalized]+1.6}, ymin=0, at=(first plot.east), anchor=west, xshift=14mm, xlabel style={yshift=1mm}, ytick distance=1] 
+\addplot [myviolet, fill=myviolet] table { 
+ 
+Scenario "All 99th FCT [ms]"
+
+};
+\addplot [mygreen, fill=mygreen] table { 
+ 
+Scenario "All 99th FCT [ms]"
+
+ML_Tree 2.7469512399999996
+};
+\addplot [mylightgreen, fill=mylightgreen] table { 
+ 
+Scenario "All 99th FCT [ms]"
+
+};
+\addplot [myred, fill=myred] table { 
+ 
+Scenario "All 99th FCT [ms]"
+
+ML_Tree 2.2069255599999997
+};
+\addplot [myblue, fill=myblue] table { 
+ 
+Scenario "All 99th FCT [ms]"
+
+ML_Tree 2.1822790699999994
+};
+\end{axis}
+\end{tikzpicture}

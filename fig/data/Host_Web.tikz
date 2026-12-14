@@ -1,0 +1,96 @@
+\begin{tikzpicture}
+\pgfplotsset{every axis/.append style={font=\large, line width=1pt, tick style={line width=0.8pt}},width=0.52\linewidth}
+\begin{axis}[ 
+ title= Mean Throughput (Web), ylabel style={at={(axis description cs:-0.2,.5)}, anchor=south, align=center}, ylabel={\footnotesize Thrp. [\%]}, scaled ticks=false, ticklabel style={/pgf/number format/fixed,/pgf/number format/.cd, 1000 sep = {}}, tick pos=left,ymin=0,axis on top,xlabel={Load [\%]},name=first plot, legend style={at={(1.1,1.26)}, draw=none, anchor=south}, legend columns=-1, xlabel style={yshift=1mm}] 
+\addplot [myblue, mark=*, forget plot] table { 
+ 
+"Load [%]" "Mean Throughput [%]"
+
+20 100.0
+40 100.0
+60 100.0
+80 100.0
+100 100.0
+};
+\addplot [myviolet, mark=triangle*, forget plot] table { 
+ 
+"Load [%]" "Mean Throughput [%]"
+
+20 97.47844033122347
+40 61.45682330114892
+60 21.41586479615323
+80 25.962529005781505
+100 36.170295019128105
+};
+\addplot [mygreen, mark=diamond*, forget plot] table { 
+ 
+"Load [%]" "Mean Throughput [%]"
+
+20 99.2652592892513
+40 97.81529792134117
+60 24.29328765100239
+80 27.609032002068446
+100 37.88225803839543
+};
+\addplot [myred, mark=star, forget plot] table { 
+ 
+"Load [%]" "Mean Throughput [%]"
+
+20 99.33064997684372
+40 99.45468778021235
+60 99.36063445035265
+80 98.98655303359675
+100 98.94247475978975
+};
+\addlegendimage{myviolet, mark=triangle*}
+\addlegendimage{mygreen, mark=diamond*}
+\addlegendimage{myred, mark=star}
+\addlegendimage{myblue, mark=*}
+\if\addlegend 
+ \legend{\BaselinePlot/,\StaticPlot/,\LightpassPlot/,\IdealPlot/}
+ \fi 
+\end{axis}
+\begin{axis}[ 
+ title= $99^{th}$ Perc. FCT (Web), ylabel style={at={(axis description cs:-0.15,.5)}, anchor=south, align=center}, ylabel={\footnotesize FCT [ms]}, xlabel={Load [\%]}, scaled ticks=false,ytick distance=1,ticklabel style={/pgf/number format/fixed,/pgf/number format/.cd, 1000 sep = {}}, tick pos=left,ymin=0,axis on top,at=(first plot.east), anchor=west, xshift=15mm, xlabel style={yshift=1mm}] 
+\addplot [myblue, mark=*, forget plot] table { 
+ 
+"Load [%]" "All 99th FCT [ms]"
+
+20 0.122524
+40 0.128449
+60 0.17228700999999977
+80 0.426354
+100 0.9009540499999988
+};
+\addplot [myviolet, mark=triangle*, forget plot] table { 
+ 
+"Load [%]" "All 99th FCT [ms]"
+
+20 0.12649700999999977
+40 0.289476
+60 1.6615870299999993
+80 2.081952099999998
+100 2.246442049999999
+};
+\addplot [mygreen, mark=diamond*, forget plot] table { 
+ 
+"Load [%]" "All 99th FCT [ms]"
+
+20 0.123534
+40 0.132549
+60 1.5475960299999993
+80 2.0468070699999985
+100 2.2315350199999995
+};
+\addplot [myred, mark=star, forget plot] table { 
+ 
+"Load [%]" "All 99th FCT [ms]"
+
+20 0.12542805999999865
+40 0.1330650099999998
+60 0.17417300999999977
+80 0.4300781099999975
+100 0.9077750199999995
+};
+\end{axis}
+\end{tikzpicture}

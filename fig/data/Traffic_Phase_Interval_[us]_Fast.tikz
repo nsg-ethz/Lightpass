@@ -1,0 +1,104 @@
+\begin{tikzpicture}
+\pgfplotsset{every axis/.append style={font=\large, line width=1pt, tick style={line width=0.8pt}},width=0.52\linewidth}
+\begin{axis}[ 
+ title= Mean Throughput (Fast), ylabel style={at={(axis description cs:-0.2,.5)}, anchor=south, align=center}, ylabel={\footnotesize Thrp. [\%]}, scaled ticks=false, ticklabel style={/pgf/number format/fixed,/pgf/number format/.cd, 1000 sep = {}}, tick pos=left,ymin=0,axis on top,xlabel={Traffic Phase Interval [$\mu$s]},name=first plot, legend style={at={(1.1,1.26)}, draw=none, anchor=south}, legend columns=-1, xlabel style={yshift=1mm}] 
+\addplot [myblue, mark=*, forget plot] table { 
+ 
+"Traffic Phase Interval [us]" "Mean Throughput [%]"
+
+50 100.0
+100 100.0
+150 100.0
+200 100.0
+400 100.0
+800 100.0
+};
+\addplot [myviolet, mark=triangle*, forget plot] table { 
+ 
+"Traffic Phase Interval [us]" "Mean Throughput [%]"
+
+50 65.65504521428791
+100 46.46343544856247
+150 45.307444702031304
+200 45.39003961786593
+400 48.73185278060491
+800 54.13412573217609
+};
+\addplot [mygreen, mark=diamond*, forget plot] table { 
+ 
+"Traffic Phase Interval [us]" "Mean Throughput [%]"
+
+50 65.68628525328322
+100 53.415799724891585
+150 57.9175768250139
+200 56.12154316907502
+400 50.08105195548508
+800 47.59227420757096
+};
+\addplot [myred, mark=star, forget plot] table { 
+ 
+"Traffic Phase Interval [us]" "Mean Throughput [%]"
+
+50 69.73674871816557
+100 61.08842268858298
+150 64.73946379474705
+200 69.96940464475995
+400 89.43881863306106
+800 95.48281342841344
+};
+\addlegendimage{myviolet, mark=triangle*}
+\addlegendimage{mygreen, mark=diamond*}
+\addlegendimage{myred, mark=star}
+\addlegendimage{myblue, mark=*}
+\if\addlegend 
+ \legend{\BaselinePlot/,\StaticPlot/,\LightpassPlot/,\IdealPlot/}
+ \fi 
+\end{axis}
+\begin{axis}[ 
+ title= $99^{th}$ Perc. FCT (Fast), ylabel style={at={(axis description cs:-0.15,.5)}, anchor=south, align=center}, ylabel={\footnotesize FCT [ms]}, xlabel={Traffic Phase Interval [$\mu$s]}, scaled ticks=false,ytick distance=1,ticklabel style={/pgf/number format/fixed,/pgf/number format/.cd, 1000 sep = {}}, tick pos=left,ymin=0,axis on top,at=(first plot.east), anchor=west, xshift=15mm, xlabel style={yshift=1mm}] 
+\addplot [myblue, mark=*, forget plot] table { 
+ 
+"Traffic Phase Interval [us]" "All 99th FCT [ms]"
+
+50 0.081515
+100 0.16052675
+150 0.19248356999999983
+200 0.24438878000000003
+400 0.43104942
+800 0.8312670199999997
+};
+\addplot [myviolet, mark=triangle*, forget plot] table { 
+ 
+"Traffic Phase Interval [us]" "All 99th FCT [ms]"
+
+50 0.139168
+100 0.378994
+150 0.51849492
+200 0.6430201100000007
+400 1.00818384
+800 1.67139205
+};
+\addplot [mygreen, mark=diamond*, forget plot] table { 
+ 
+"Traffic Phase Interval [us]" "All 99th FCT [ms]"
+
+50 0.113779
+100 0.3330935
+150 0.42815273
+200 0.53512613
+400 0.91920571
+800 1.6640429899999991
+};
+\addplot [myred, mark=star, forget plot] table { 
+ 
+"Traffic Phase Interval [us]" "All 99th FCT [ms]"
+
+50 0.09231448999999999
+100 0.198656
+150 0.26816046
+200 0.29905304000000005
+400 0.436739
+800 0.8388932399999991
+};
+\end{axis}
+\end{tikzpicture}

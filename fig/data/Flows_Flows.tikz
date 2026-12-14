@@ -1,0 +1,54 @@
+\begin{tikzpicture}
+\pgfplotsset{every axis/.append style={font=\large, line width=1pt, tick style={line width=0.8pt}},width=0.52\linewidth}
+\begin{axis}[ 
+ title= Mean Throughput (Flows), ylabel style={at={(axis description cs:-0.2,.5)}, anchor=south, align=center}, ylabel={\footnotesize Thrp. [\%]}, scaled ticks=false, ticklabel style={/pgf/number format/fixed,/pgf/number format/.cd, 1000 sep = {}}, tick pos=left,ymin=0,axis on top,xlabel={Flows},name=first plot, legend style={at={(1.1,1.26)}, draw=none, anchor=south}, legend columns=-1, xlabel style={yshift=1mm}] 
+\addplot [myblue, mark=*, forget plot] table { 
+ 
+Flows "Mean Throughput [%]"
+
+4 100.0
+16 100.0
+64 100.0
+256 100.0
+1024 100.0
+};
+\addplot [myred, mark=star, forget plot] table { 
+ 
+Flows "Mean Throughput [%]"
+
+4 99.15745768592006
+16 100.0849810744133
+64 100.07185629128242
+256 99.11339636376101
+1024 95.59020811114463
+};
+\addlegendimage{myred, mark=star}
+\addlegendimage{myblue, mark=*}
+\if\addlegend 
+ \legend{\LightpassPlot/,\IdealPlot/}
+ \fi 
+\end{axis}
+\begin{axis}[ 
+ title= $99^{th}$ Perc. FCT (Flows), ylabel style={at={(axis description cs:-0.15,.5)}, anchor=south, align=center}, ylabel={\footnotesize FCT [ms]}, xlabel={Flows}, scaled ticks=false,ytick distance=1,ticklabel style={/pgf/number format/fixed,/pgf/number format/.cd, 1000 sep = {}}, tick pos=left,ymin=0,axis on top,at=(first plot.east), anchor=west, xshift=15mm, xlabel style={yshift=1mm}] 
+\addplot [myblue, mark=*, forget plot] table { 
+ 
+Flows "All 99th FCT [ms]"
+
+4 2.69336827
+16 2.638831699999998
+64 2.0527945999999977
+256 1.9252062400000003
+1024 1.66362145
+};
+\addplot [myred, mark=star, forget plot] table { 
+ 
+Flows "All 99th FCT [ms]"
+
+4 2.6038200500000004
+16 2.6442767099999993
+64 2.0626910699999987
+256 1.93658491
+1024 1.6887481899999996
+};
+\end{axis}
+\end{tikzpicture}

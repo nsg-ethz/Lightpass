@@ -1,0 +1,88 @@
+\begin{tikzpicture}
+\pgfplotsset{every axis/.append style={font=\large, line width=1pt, tick style={line width=0.8pt}},width=0.52\linewidth}
+\begin{axis}[ 
+ title= Mean Throughput (Web), x dir=reverse,ylabel style={at={(axis description cs:-0.2,.5)}, anchor=south, align=center}, ylabel={\footnotesize Thrp. [\%]}, scaled ticks=false, ticklabel style={/pgf/number format/fixed,/pgf/number format/.cd, 1000 sep = {}}, tick pos=left,ymin=0,axis on top,xlabel={Inter-ASIC oversub},name=first plot, legend style={at={(1.1,1.26)}, draw=none, anchor=south}, legend columns=-1, xlabel style={yshift=1mm}] 
+\addplot [mylightgreen, mark=o, forget plot] table { 
+ 
+"Inter-ASIC oversub" "Mean Throughput [%]"
+
+2.0 98.98655303359675
+1.33 99.24839173446772
+1.2 99.33255830367838
+1.14 99.34958323120466
+};
+\addplot [mydarkred, mark=triangle, forget plot] table { 
+ 
+"Inter-ASIC oversub" "Mean Throughput [%]"
+
+2.0 73.65994404448965
+1.33 98.07348992139346
+1.2 97.83741997835719
+1.14 97.6391373029892
+};
+\addplot [mylightblue, mark=x, forget plot] table { 
+ 
+"Inter-ASIC oversub" "Mean Throughput [%]"
+
+2.0 51.48567437178252
+1.33 97.55627591879782
+1.2 98.17434485689716
+1.14 98.0293335446316
+};
+\addplot [myyellow, mark=+, forget plot] table { 
+ 
+"Inter-ASIC oversub" "Mean Throughput [%]"
+
+2.0 43.808398075722266
+1.33 94.09162708148986
+1.2 98.12322661906563
+1.14 98.44001348260886
+};
+\addlegendimage{mylightgreen, mark=o}
+\addlegendimage{mydarkred, mark=triangle}
+\addlegendimage{mylightblue, mark=x}
+\addlegendimage{myyellow, mark=+}
+\if\addlegend 
+ \legend{2-ASIC,4-ASIC,6-ASIC,8-ASIC}
+ \fi 
+\end{axis}
+\begin{axis}[ 
+ title= $99^{th}$ Perc. FCT (Web), x dir=reverse,ylabel style={at={(axis description cs:-0.15,.5)}, anchor=south, align=center}, ylabel={\footnotesize FCT [ms]}, xlabel={Inter-ASIC oversub}, scaled ticks=false,ytick distance=1,ticklabel style={/pgf/number format/fixed,/pgf/number format/.cd, 1000 sep = {}}, tick pos=left,ymin=0,axis on top,at=(first plot.east), anchor=west, xshift=15mm, xlabel style={yshift=1mm}] 
+\addplot [mylightgreen, mark=o, forget plot] table { 
+ 
+"Inter-ASIC oversub" "All 99th FCT [ms]"
+
+2.0 0.4300781099999975
+1.33 0.42859206999999844
+1.2 0.4282880399999991
+1.14 0.4292740599999987
+};
+\addplot [mydarkred, mark=triangle, forget plot] table { 
+ 
+"Inter-ASIC oversub" "All 99th FCT [ms]"
+
+2.0 0.705165
+1.33 0.43547100999999977
+1.2 0.43865401999999953
+1.14 0.4406780099999998
+};
+\addplot [mylightblue, mark=x, forget plot] table { 
+ 
+"Inter-ASIC oversub" "All 99th FCT [ms]"
+
+2.0 1.1355930399999992
+1.33 0.42591601999999956
+1.2 0.4286860099999998
+1.14 0.432319
+};
+\addplot [myyellow, mark=+, forget plot] table { 
+ 
+"Inter-ASIC oversub" "All 99th FCT [ms]"
+
+2.0 1.3386000099999997
+1.33 0.42980501999999954
+1.2 0.42026106999999846
+1.14 0.4243720199999996
+};
+\end{axis}
+\end{tikzpicture}

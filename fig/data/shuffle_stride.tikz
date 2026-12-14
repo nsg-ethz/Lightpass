@@ -1,0 +1,80 @@
+\begin{tikzpicture}
+\pgfplotsset{every axis/.append style={font=\large,line width=1pt,tick style={line width=0.8pt}}, width=0.53\linewidth}
+\begin{axis}[ 
+ title=Mean Throughput, ylabel style={at={(axis description cs:-0.2,.5)},anchor=south,align=center},ylabel={\footnotesize Thrp. [\%]}, xtick pos=left, ybar,   axis on top, xtick=data, xtick align=inside, scaled ticks=false,symbolic x coords={Shuffle,Stride,ML},ticklabel style={/pgf/number format/fixed,/pgf/number format/.cd, 1000 sep = {}},bar width=1.2mm, xmin={[normalized]-0.6}, xmax={[normalized]+2.6},ymin=0, name=first plot, legend style={at={(1.1,1.25)}, draw=none, anchor=south}, legend columns=-1] 
+\addplot [myviolet, fill=myviolet] table { 
+ 
+Scenario "Mean Throughput [%]"
+
+Shuffle 76.66011361601372
+Stride 75.91166395717998
+ML 65.9392058291405
+};
+\addplot [mygreen, fill=mygreen] table { 
+ 
+Scenario "Mean Throughput [%]"
+
+Shuffle 65.58331528317697
+Stride 52.14386579506838
+ML 53.97658870223787
+};
+\addplot [myred, fill=myred] table { 
+ 
+Scenario "Mean Throughput [%]"
+
+Shuffle 96.41696270365208
+Stride 95.899068419282
+ML 99.62443527389807
+};
+\addplot [myblue, fill=myblue] table { 
+ 
+Scenario "Mean Throughput [%]"
+
+Shuffle 100.0
+Stride 100.0
+ML 100.0
+};
+\addlegendimage{myviolet, ybar, ybar legend, fill=myviolet}
+\addlegendimage{mygreen, ybar, ybar legend, fill=mygreen}
+\addlegendimage{myred, ybar, ybar legend, fill=myred}
+\addlegendimage{myblue, ybar, ybar legend, fill=myblue}
+\if\addlegend 
+ \legend{\BaselinePlot/,\StaticPlot/,\LightpassPlot/,\IdealPlot/}
+ \fi 
+\end{axis}
+\begin{axis}[ 
+ title=$99^{th}$ Perc. FCT, ylabel style={at={(axis description cs:-0.15,.5)},anchor=south, align=center},ylabel={\footnotesize FCT [ms]}, xtick pos=left, ybar, axis on top, xtick=data, xtick align=inside, scaled ticks=false,symbolic x coords={Shuffle,Stride,ML},ticklabel style={/pgf/number format/fixed,/pgf/number format/.cd, 1000 sep = {}},bar width=1.2mm, xmin={[normalized]-0.6}, xmax={[normalized]+2.6}, ymin=0, at=(first plot.east), anchor=west, xshift=14mm, xlabel style={yshift=1mm}, ytick distance=1] 
+\addplot [myviolet, fill=myviolet] table { 
+ 
+Scenario "All 99th FCT [ms]"
+
+Shuffle 1.52647733
+Stride 1.4387422399999998
+ML 2.5073815
+};
+\addplot [mygreen, fill=mygreen] table { 
+ 
+Scenario "All 99th FCT [ms]"
+
+Shuffle 1.3677464
+Stride 1.5293397699999995
+ML 2.46669475
+};
+\addplot [myred, fill=myred] table { 
+ 
+Scenario "All 99th FCT [ms]"
+
+Shuffle 1.05847647
+Stride 1.0206405899999995
+ML 1.6286915
+};
+\addplot [myblue, fill=myblue] table { 
+ 
+Scenario "All 99th FCT [ms]"
+
+Shuffle 1.0521218100000003
+Stride 1.03237396
+ML 1.6351165
+};
+\end{axis}
+\end{tikzpicture}

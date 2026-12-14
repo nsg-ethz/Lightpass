@@ -1,0 +1,96 @@
+\begin{tikzpicture}
+\pgfplotsset{every axis/.append style={font=\large, line width=1pt, tick style={line width=0.8pt}},width=0.52\linewidth}
+\begin{axis}[ 
+ title= Mean Throughput (ML), ylabel style={at={(axis description cs:-0.2,.5)}, anchor=south, align=center}, ylabel={\footnotesize Thrp. [\%]}, scaled ticks=false, symbolic x coords={2:1,4:1,8:1,16:1,32:1}, xtick=data,ticklabel style={/pgf/number format/fixed,/pgf/number format/.cd, 1000 sep = {}}, tick pos=left,ymin=0,axis on top,xlabel={Inter ASIC Oversub.},name=first plot, legend style={at={(1.1,1.26)}, draw=none, anchor=south}, legend columns=-1, xlabel style={yshift=1mm}] 
+\addplot [myblue, mark=*, forget plot] table { 
+ 
+"Inter ASIC Oversub." "Mean Throughput [%]"
+
+2:1 100.0
+4:1 100.0
+8:1 100.0
+16:1 100.0
+32:1 100.0
+};
+\addplot [myviolet, mark=triangle*, forget plot] table { 
+ 
+"Inter ASIC Oversub." "Mean Throughput [%]"
+
+2:1 65.9392058291405
+4:1 36.17745445046205
+8:1 13.673253955986098
+16:1 6.072894312144002
+32:1 2.9034769017792112
+};
+\addplot [mygreen, mark=diamond*, forget plot] table { 
+ 
+"Inter ASIC Oversub." "Mean Throughput [%]"
+
+2:1 53.97658870223787
+4:1 18.602913224135282
+8:1 8.104459755326806
+16:1 3.8563921759611555
+32:1 1.8898067397233185
+};
+\addplot [myred, mark=star, forget plot] table { 
+ 
+"Inter ASIC Oversub." "Mean Throughput [%]"
+
+2:1 99.62443527389807
+4:1 95.8501235239097
+8:1 72.79912025128644
+16:1 53.42880747243201
+32:1 43.52255665354894
+};
+\addlegendimage{myviolet, mark=triangle*}
+\addlegendimage{mygreen, mark=diamond*}
+\addlegendimage{myred, mark=star}
+\addlegendimage{myblue, mark=*}
+\if\addlegend 
+ \legend{\BaselinePlot/,\StaticPlot/,\LightpassPlot/,\IdealPlot/}
+ \fi 
+\end{axis}
+\begin{axis}[ 
+ title= $99^{th}$ Perc. FCT (ML), ylabel style={at={(axis description cs:-0.15,.5)}, anchor=south, align=center}, ylabel={\footnotesize FCT [ms]}, xlabel={Inter ASIC Oversub.}, scaled ticks=false,symbolic x coords={2:1,4:1,8:1,16:1,32:1}, xtick=data,ticklabel style={/pgf/number format/fixed,/pgf/number format/.cd, 1000 sep = {}}, tick pos=left,ymin=0,axis on top,at=(first plot.east), anchor=west, xshift=15mm, xlabel style={yshift=1mm}] 
+\addplot [myblue, mark=*, forget plot] table { 
+ 
+"Inter ASIC Oversub." "All 99th FCT [ms]"
+
+2:1 1.6351165
+4:1 1.6351165
+8:1 1.6351165
+16:1 1.6351165
+32:1 1.6351165
+};
+\addplot [myviolet, mark=triangle*, forget plot] table { 
+ 
+"Inter ASIC Oversub." "All 99th FCT [ms]"
+
+2:1 2.5073815
+4:1 3.33547225
+8:1 7.762131
+16:1 16.6603695
+32:1 34.22436375
+};
+\addplot [mygreen, mark=diamond*, forget plot] table { 
+ 
+"Inter ASIC Oversub." "All 99th FCT [ms]"
+
+2:1 2.46669475
+4:1 5.8852115
+8:1 12.4957555
+16:1 25.4290535
+32:1 51.38612725
+};
+\addplot [myred, mark=star, forget plot] table { 
+ 
+"Inter ASIC Oversub." "All 99th FCT [ms]"
+
+2:1 1.6286915
+4:1 1.64103075
+8:1 2.0125625
+16:1 2.7738705
+32:1 3.56660025
+};
+\end{axis}
+\end{tikzpicture}

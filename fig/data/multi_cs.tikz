@@ -1,0 +1,72 @@
+\begin{tikzpicture}
+\pgfplotsset{every axis/.append style={font=\large,line width=1pt,tick style={line width=0.8pt}}, width=0.53\linewidth}
+\begin{axis}[ 
+ title=Mean Throughput, ylabel style={at={(axis description cs:-0.2,.5)},anchor=south,align=center},ylabel={\footnotesize Thrp. [\%]}, xtick pos=left, ybar,   axis on top, xtick=data, xtick align=inside, scaled ticks=false,symbolic x coords={Web,ML},ticklabel style={/pgf/number format/fixed,/pgf/number format/.cd, 1000 sep = {}},bar width=1.8mm, xmin={[normalized]-0.6}, xmax={[normalized]+1.6},ymin=0, name=first plot, legend style={at={(1.1,1.25)}, draw=none, anchor=south}, legend columns=-1] 
+\addplot [mylightgreen, fill=mylightgreen] table { 
+ 
+Scenario "Mean Throughput [%]"
+
+Web 98.4047159445231
+ML 98.50591989332082
+};
+\addplot [mydarkred, fill=mydarkred] table { 
+ 
+Scenario "Mean Throughput [%]"
+
+Web 98.35980710035906
+ML 98.3693412796276
+};
+\addplot [mylightblue, fill=mylightblue] table { 
+ 
+Scenario "Mean Throughput [%]"
+
+Web 98.35191547271579
+ML 98.32201672340251
+};
+\addplot [myyellow, fill=myyellow] table { 
+ 
+Scenario "Mean Throughput [%]"
+
+Web 98.252672259125
+ML 98.19670570817507
+};
+\addlegendimage{mylightgreen, ybar, ybar legend, fill=mylightgreen}
+\addlegendimage{mydarkred, ybar, ybar legend, fill=mydarkred}
+\addlegendimage{mylightblue, ybar, ybar legend, fill=mylightblue}
+\addlegendimage{myyellow, ybar, ybar legend, fill=myyellow}
+\if\addlegend 
+ \legend{1-CS,2-CS,4-CS,8-CS}
+ \fi 
+\end{axis}
+\begin{axis}[ 
+ title=$99^{th}$ Perc. FCT, ylabel style={at={(axis description cs:-0.15,.5)},anchor=south, align=center},ylabel={\footnotesize FCT [ms]}, xtick pos=left, ybar, axis on top, xtick=data, xtick align=inside, scaled ticks=false,symbolic x coords={Web,ML},ticklabel style={/pgf/number format/fixed,/pgf/number format/.cd, 1000 sep = {}},bar width=1.8mm,xmin={[normalized]-0.6}, xmax={[normalized]+1.6}, ymin=0, at=(first plot.east), anchor=west, xshift=14mm, xlabel style={yshift=1mm}, ytick distance=1] 
+\addplot [mylightgreen, fill=mylightgreen] table { 
+ 
+Scenario "All 99th FCT [ms]"
+
+Web 0.4242250799999982
+ML 1.65681075
+};
+\addplot [mydarkred, fill=mydarkred] table { 
+ 
+Scenario "All 99th FCT [ms]"
+
+Web 0.42425208999999797
+ML 1.64912825
+};
+\addplot [mylightblue, fill=mylightblue] table { 
+ 
+Scenario "All 99th FCT [ms]"
+
+Web 0.42267806999999846
+ML 1.64578025
+};
+\addplot [myyellow, fill=myyellow] table { 
+ 
+Scenario "All 99th FCT [ms]"
+
+Web 0.42390109999999775
+ML 1.6471455
+};
+\end{axis}
+\end{tikzpicture}

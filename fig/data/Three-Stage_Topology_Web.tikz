@@ -1,0 +1,88 @@
+\begin{tikzpicture}
+\pgfplotsset{every axis/.append style={font=\large, line width=1pt, tick style={line width=0.8pt}},width=0.52\linewidth}
+\begin{axis}[ 
+ title= Mean Throughput (Web), ylabel style={at={(axis description cs:-0.2,.5)}, anchor=south, align=center}, ylabel={\footnotesize Thrp. [\%]}, scaled ticks=false, symbolic x coords={1:1,3:1,7:1,15:1}, xtick=data,ticklabel style={/pgf/number format/fixed,/pgf/number format/.cd, 1000 sep = {}}, tick pos=left,ymin=0,axis on top,xlabel={Oversubscription},name=first plot, legend style={at={(1.1,1.26)}, draw=none, anchor=south}, legend columns=-1, xlabel style={yshift=1mm}] 
+\addplot [myblue, mark=*, forget plot] table { 
+ 
+Oversubscription "Mean Throughput [%]"
+
+1:1 100.0
+3:1 100.0
+7:1 100.0
+15:1 100.0
+};
+\addplot [myviolet, mark=triangle*, forget plot] table { 
+ 
+Oversubscription "Mean Throughput [%]"
+
+1:1 38.5853901561989
+3:1 68.91924202855225
+7:1 70.85201054555701
+15:1 70.8596025954972
+};
+\addplot [mygreen, mark=diamond*, forget plot] table { 
+ 
+Oversubscription "Mean Throughput [%]"
+
+1:1 21.981373310286397
+3:1 48.69158512495085
+7:1 49.15504327427901
+15:1 48.93039914335476
+};
+\addplot [myred, mark=star, forget plot] table { 
+ 
+Oversubscription "Mean Throughput [%]"
+
+1:1 100.88210915561733
+3:1 99.83771707526799
+7:1 99.86308773390985
+15:1 99.17836626186289
+};
+\addlegendimage{myviolet, mark=triangle*}
+\addlegendimage{mygreen, mark=diamond*}
+\addlegendimage{myred, mark=star}
+\addlegendimage{myblue, mark=*}
+\if\addlegend 
+ \legend{\BaselinePlot/,\StaticPlot/,\LightpassPlot/,\IdealPlot/}
+ \fi 
+\end{axis}
+\begin{axis}[ 
+ title= $99^{th}$ Perc. FCT (Web), ylabel style={at={(axis description cs:-0.15,.5)}, anchor=south, align=center}, ylabel={\footnotesize FCT [ms]}, xlabel={Oversubscription}, scaled ticks=false,symbolic x coords={1:1,3:1,7:1,15:1}, xtick=data,ticklabel style={/pgf/number format/fixed,/pgf/number format/.cd, 1000 sep = {}}, tick pos=left,ymin=0,axis on top,at=(first plot.east), anchor=west, xshift=15mm, xlabel style={yshift=1mm}] 
+\addplot [myblue, mark=*, forget plot] table { 
+ 
+Oversubscription "All 99th FCT [ms]"
+
+1:1 0.6959943399999924
+3:1 6.427269329999993
+7:1 15.645255279999994
+15:1 34.417134129999994
+};
+\addplot [myviolet, mark=triangle*, forget plot] table { 
+ 
+Oversubscription "All 99th FCT [ms]"
+
+1:1 2.4133561399999968
+3:1 8.813987
+7:1 21.10298515
+15:1 46.520606009999995
+};
+\addplot [mygreen, mark=diamond*, forget plot] table { 
+ 
+Oversubscription "All 99th FCT [ms]"
+
+1:1 3.8927510099999996
+3:1 12.490161039999998
+7:1 30.482362559999988
+15:1 67.63363104000001
+};
+\addplot [myred, mark=star, forget plot] table { 
+ 
+Oversubscription "All 99th FCT [ms]"
+
+1:1 0.6762112399999947
+3:1 6.433990039999999
+7:1 15.659410059999999
+15:1 34.58125607
+};
+\end{axis}
+\end{tikzpicture}

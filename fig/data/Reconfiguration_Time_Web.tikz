@@ -1,0 +1,54 @@
+\begin{tikzpicture}
+\pgfplotsset{every axis/.append style={font=\large, line width=1pt, tick style={line width=0.8pt}},width=0.52\linewidth}
+\begin{axis}[ 
+ title= Mean Throughput (Web), ylabel style={at={(axis description cs:-0.2,.5)}, anchor=south, align=center}, ylabel={\footnotesize Thrp. [\%]}, scaled ticks=false, ticklabel style={/pgf/number format/fixed,/pgf/number format/.cd, 1000 sep = {}}, tick pos=left,ymin=0,axis on top,xlabel={Reconf. Overhead [\%]},name=first plot, legend style={at={(1.1,1.26)}, draw=none, anchor=south}, legend columns=-1, xlabel style={yshift=1mm}] 
+\addplot [myblue, mark=*, forget plot] table { 
+ 
+"Reconf. Overhead [%]" "Mean Throughput [%]"
+
+0.0 100.0
+1.0 100.0
+5.0 100.0
+10.0 100.0
+20.0 100.0
+};
+\addplot [myred, mark=star, forget plot] table { 
+ 
+"Reconf. Overhead [%]" "Mean Throughput [%]"
+
+0.0 99.67169950176518
+1.0 98.98655303359675
+5.0 88.4792685734737
+10.0 76.73155704366795
+20.0 63.657380020149745
+};
+\addlegendimage{myred, mark=star}
+\addlegendimage{myblue, mark=*}
+\if\addlegend 
+ \legend{\LightpassPlot/,\IdealPlot/}
+ \fi 
+\end{axis}
+\begin{axis}[ 
+ title= $99^{th}$ Perc. FCT (Web), ylabel style={at={(axis description cs:-0.15,.5)}, anchor=south, align=center}, ylabel={\footnotesize FCT [ms]}, xlabel={Reconf. Overhead [\%]}, scaled ticks=false,ytick distance=1,ymax=1.8,ticklabel style={/pgf/number format/fixed,/pgf/number format/.cd, 1000 sep = {}}, tick pos=left,ymin=0,axis on top,at=(first plot.east), anchor=west, xshift=15mm, xlabel style={yshift=1mm}] 
+\addplot [myblue, mark=*, forget plot] table { 
+ 
+"Reconf. Overhead [%]" "All 99th FCT [ms]"
+
+0.0 0.426354
+1.0 0.426354
+5.0 0.426354
+10.0 0.426354
+20.0 0.426354
+};
+\addplot [myred, mark=star, forget plot] table { 
+ 
+"Reconf. Overhead [%]" "All 99th FCT [ms]"
+
+0.0 0.42673601999999955
+1.0 0.4300781099999975
+5.0 0.5080050199999996
+10.0 0.6452060299999993
+20.0 0.8190370099999997
+};
+\end{axis}
+\end{tikzpicture}

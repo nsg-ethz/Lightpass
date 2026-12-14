@@ -1,0 +1,51 @@
+\begin{tikzpicture}
+\pgfplotsset{every axis/.append style={font=\large, line width=1pt, tick style={line width=0.8pt}, every axis plot/.append style={line width=1.5pt}}}
+\begin{axis}[ 
+ ylabel style={at={(axis description cs:-0.1,.5)}, anchor=south, align=center, text width=15mm}, tick pos=left, ylabel={\footnotesize Inter-ASIC Traffic Ratio [\%]}, xlabel={Time [ms]}, width=0.92\linewidth, height=25mm, scaled ticks=false, ticklabel style={/pgf/number format/fixed,/pgf/number format/.cd, 1000 sep = {}},ymin=0, xmin=0, xmax=1.5, name=first plot, legend style={at={(0.5,1.1)}, draw=none, anchor=south}, legend columns=-1, xlabel style={yshift=1mm}] 
+\addplot [myyellow] table { 
+ 
+"Time [ms]" "Inter-ASIC Traffic Ratio [%]"
+
+0.0 96.61627108176361
+0.1 62.76107052234477
+0.2 50.05415940997418
+0.3 47.549793427790064
+0.4 48.411442108925485
+0.5 49.214399027147365
+0.6 58.98334399334704
+0.7 56.557183320576584
+0.8 52.06749802220791
+0.9 50.79816396703278
+1.0 51.50011839428684
+1.1 58.47508366505027
+1.2 57.48683102176249
+1.3 54.32809019473319
+1.4 52.64303180118534
+1.5 51.68831308179182
+};
+\addplot [mylightblue] table { 
+ 
+"Time [ms]" "Inter-ASIC Traffic Ratio [%]"
+
+0.0 95.2696394543962
+0.1 77.64215338426858
+0.2 74.95861816875203
+0.3 74.82807680455473
+0.4 74.66284182473345
+0.5 74.56215132828407
+0.6 74.52095426547803
+0.7 74.36950635196011
+0.8 74.43607777900216
+0.9 74.42064492740231
+1.0 74.24192346285709
+1.1 74.272285479349
+1.2 74.27544807483659
+1.3 74.19376872305376
+1.4 74.097383397935
+1.5 74.16257253465592
+};
+\if\addlegend 
+ \legend{ML (ToR),Web (ToR)}
+ \fi 
+\end{axis}
+\end{tikzpicture}

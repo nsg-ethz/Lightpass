@@ -1,0 +1,80 @@
+\begin{tikzpicture}
+\pgfplotsset{every axis/.append style={font=\large, line width=1pt, tick style={line width=0.8pt}},width=0.52\linewidth}
+\begin{axis}[ 
+ title= Mean Throughput (Hadoop), ylabel style={at={(axis description cs:-0.2,.5)}, anchor=south, align=center}, ylabel={\footnotesize Thrp. [\%]}, scaled ticks=false, ticklabel style={/pgf/number format/fixed,/pgf/number format/.cd, 1000 sep = {}}, tick pos=left,ymin=0,axis on top,xlabel={Lanes},name=first plot, legend style={at={(1.1,1.26)}, draw=none, anchor=south}, legend columns=-1, xlabel style={yshift=1mm}] 
+\addplot [myblue, mark=*, forget plot] table { 
+ 
+Lanes "Mean Throughput [%]"
+
+1 100.0
+4 100.0
+16 100.0
+};
+\addplot [mylightgreen, mark=o, forget plot] table { 
+ 
+Lanes "Mean Throughput [%]"
+
+1 99.68914487911171
+4 79.8655409455381
+16 78.73957318962263
+};
+\addplot [mygreen, mark=diamond*, forget plot] table { 
+ 
+Lanes "Mean Throughput [%]"
+
+1 44.20265535435694
+4 44.460391725320605
+16 43.94100743098343
+};
+\addplot [myred, mark=star, forget plot] table { 
+ 
+Lanes "Mean Throughput [%]"
+
+1 99.41072642196194
+4 99.42234846453132
+16 99.05678208167078
+};
+\addlegendimage{mygreen, mark=diamond*}
+\addlegendimage{mylightgreen, mark=o}
+\addlegendimage{myred, mark=star}
+\addlegendimage{myblue, mark=*}
+\if\addlegend 
+ \legend{\StaticPlot/,Oversubscribed (alt. cab.),\LightpassPlot/,\IdealPlot/}
+ \fi 
+\end{axis}
+\begin{axis}[ 
+ title= $99^{th}$ Perc. FCT (Hadoop), ylabel style={at={(axis description cs:-0.15,.5)}, anchor=south, align=center}, ylabel={\footnotesize FCT [ms]}, xlabel={Lanes}, scaled ticks=false,ytick distance=1,ticklabel style={/pgf/number format/fixed,/pgf/number format/.cd, 1000 sep = {}}, tick pos=left,ymin=0,axis on top,at=(first plot.east), anchor=west, xshift=15mm, xlabel style={yshift=1mm}] 
+\addplot [myblue, mark=*, forget plot] table { 
+ 
+Lanes "All 99th FCT [ms]"
+
+1 0.3614870299999993
+4 0.3614870299999993
+16 0.3614870299999993
+};
+\addplot [mylightgreen, mark=o, forget plot] table { 
+ 
+Lanes "All 99th FCT [ms]"
+
+1 0.36255201999999953
+4 0.4981800699999984
+16 0.5266610699999984
+};
+\addplot [mygreen, mark=diamond*, forget plot] table { 
+ 
+Lanes "All 99th FCT [ms]"
+
+1 1.4506280299999994
+4 1.421185049999999
+16 1.4186921699999961
+};
+\addplot [myred, mark=star, forget plot] table { 
+ 
+Lanes "All 99th FCT [ms]"
+
+1 0.3648520099999998
+4 0.3640820399999991
+16 0.3649600399999991
+};
+\end{axis}
+\end{tikzpicture}

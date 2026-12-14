@@ -1,0 +1,316 @@
+Loading weights:   0%|          | 0/254 [00:00<?, ?it/s]Loading weights: 100%|██████████| 254/254 [00:00<00:00, 2714.12it/s]
+Loading weights:   0%|          | 0/254 [00:00<?, ?it/s]Loading weights:   0%|          | 0/254 [00:00<?, ?it/s]Loading weights:   0%|          | 0/254 [00:00<?, ?it/s]Loading weights:  78%|███████▊  | 198/254 [00:00<00:00, 1979.80it/s]Loading weights: 100%|██████████| 254/254 [00:00<00:00, 2433.44it/s]
+Loading weights: 100%|██████████| 254/254 [00:00<00:00, 2784.44it/s]
+Loading weights: 100%|██████████| 254/254 [00:00<00:00, 2634.44it/s]
+Loading weights:   0%|          | 0/254 [00:00<?, ?it/s]Loading weights:  49%|████▉     | 125/254 [00:00<00:00, 1245.04it/s]Loading weights: 100%|██████████| 254/254 [00:00<00:00, 1930.40it/s]
+Loading weights:   0%|          | 0/254 [00:00<?, ?it/s]Loading weights:   0%|          | 0/254 [00:00<?, ?it/s]Loading weights:   0%|          | 0/254 [00:00<?, ?it/s]Loading weights:  71%|███████   | 180/254 [00:00<00:00, 1773.93it/s]Loading weights: 100%|██████████| 254/254 [00:00<00:00, 2206.82it/s]
+Loading weights:  74%|███████▍  | 189/254 [00:00<00:00, 1862.86it/s]Loading weights:  72%|███████▏  | 184/254 [00:00<00:00, 1822.09it/s]Loading weights: 100%|██████████| 254/254 [00:00<00:00, 1914.62it/s]
+Loading weights: 100%|██████████| 254/254 [00:00<00:00, 1873.99it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loss: 4.174862384796143
+Iteration  0    Time elapsed: 12.677397966384888
+forward 6.052489519119263 backward 5.170389890670776 step 1.4482932090759277
+Tokens processed by this rank: 2048
+Tokens processed total: 16384
+Throughput: 1293.0137164737262
+Loss: 4.155888557434082
+Iteration  1    Time elapsed: 20.71202278137207
+forward 2.8632452487945557 backward 5.114428758621216 step 0.05404233932495117
+Tokens processed by this rank: 2048
+Tokens processed total: 16384
+Throughput: 2039.912677773866
+Loss: 4.00206184387207
+Iteration  2    Time elapsed: 28.541374921798706
+forward 2.784045457839966 backward 4.988063335418701 step 0.05409646034240723
+Tokens processed by this rank: 2048
+Tokens processed total: 16384
+Throughput: 2093.4794666241633
+Loss: 4.099227428436279
+Iteration  3    Time elapsed: 37.1325626373291
+forward 3.0744128227233887 backward 5.459376096725464 step 0.05430006980895996
+Tokens processed by this rank: 2048
+Tokens processed total: 16384
+Throughput: 1907.7585270126451
+Loss: 3.761291027069092
+Iteration  4    Time elapsed: 45.19048762321472
+forward 2.868853807449341 backward 5.131965398788452 step 0.053986310958862305
+Tokens processed by this rank: 2048
+Tokens processed total: 16384
+Throughput: 2034.065250243582
+Loss: 3.627619504928589
+Iteration  5    Time elapsed: 53.17891311645508
+forward 2.7426061630249023 backward 5.188460111618042 step 0.05423569679260254
+Tokens processed by this rank: 2048
+Tokens processed total: 16384
+Throughput: 2051.769621062256
+Loss: 3.604160785675049
+Iteration  6    Time elapsed: 61.101059436798096
+forward 2.7014195919036865 backward 5.163004636764526 step 0.05469346046447754
+Tokens processed by this rank: 2048
+Tokens processed total: 16384
+Throughput: 2068.9173520534446
+Loss: 3.8333098888397217
+Iteration  7    Time elapsed: 69.35521268844604
+forward 2.703254222869873 backward 5.493575096130371 step 0.05431246757507324
+Tokens processed by this rank: 2048
+Tokens processed total: 16384
+Throughput: 1985.6645811924984
+Loss: 3.730966091156006
+Iteration  8    Time elapsed: 77.63609790802002
+forward 2.5640058517456055 backward 5.659578561782837 step 0.054265499114990234
+Tokens processed by this rank: 2048
+Tokens processed total: 16384
+Throughput: 1979.257919979364
+Loss: 3.4128918647766113
+Iteration  9    Time elapsed: 86.09563136100769
+forward 3.0108816623687744 backward 5.391416311264038 step 0.054169654846191406
+Tokens processed by this rank: 2048
+Tokens processed total: 16384
+Throughput: 1937.451985841381
+Total Tokens processed: 147456
+Throughput: 2008.434530054712
+All jobs launched.
+Loading weights:   0%|          | 0/254 [00:00<?, ?it/s]Loading weights:   0%|          | 0/254 [00:00<?, ?it/s]Loading weights:   0%|          | 0/254 [00:00<?, ?it/s]Loading weights: 100%|██████████| 254/254 [00:00<00:00, 4917.30it/s]
+Loading weights: 100%|██████████| 254/254 [00:00<00:00, 5948.14it/s]
+Loading weights: 100%|██████████| 254/254 [00:00<00:00, 7320.41it/s]
+Loading weights:   0%|          | 0/254 [00:00<?, ?it/s]Loading weights:   0%|          | 0/254 [00:00<?, ?it/s]Loading weights: 100%|██████████| 254/254 [00:00<00:00, 6744.24it/s]
+Loading weights: 100%|██████████| 254/254 [00:00<00:00, 5884.99it/s]
+Loading weights:   0%|          | 0/254 [00:00<?, ?it/s]Loading weights: 100%|██████████| 254/254 [00:00<00:00, 5143.08it/s]
+Loading weights:   0%|          | 0/254 [00:00<?, ?it/s]Loading weights: 100%|██████████| 254/254 [00:00<00:00, 5566.31it/s]
+Loading weights:   0%|          | 0/254 [00:00<?, ?it/s]Loading weights: 100%|██████████| 254/254 [00:00<00:00, 5170.56it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loss: 4.174862384796143
+Iteration  0    Time elapsed: 12.092697858810425
+forward 4.813505411148071 backward 5.838717699050903 step 1.4368906021118164
+Tokens processed by this rank: 2048
+Tokens processed total: 16384
+Throughput: 1355.268912998607
+Loss: 4.155888557434082
+Iteration  1    Time elapsed: 20.75708818435669
+forward 3.1334075927734375 backward 5.474138498306274 step 0.053847312927246094
+Tokens processed by this rank: 2048
+Tokens processed total: 16384
+Throughput: 1891.6124964858873
+Loss: 4.00206184387207
+Iteration  2    Time elapsed: 29.50707221031189
+forward 3.0849552154541016 backward 5.608023643493652 step 0.0540010929107666
+Tokens processed by this rank: 2048
+Tokens processed total: 16384
+Throughput: 1873.1036415052945
+Loss: 4.099227428436279
+Iteration  3    Time elapsed: 38.32918310165405
+forward 3.0835018157958984 backward 5.681447982788086 step 0.054021358489990234
+Tokens processed by this rank: 2048
+Tokens processed total: 16384
+Throughput: 1857.813083656349
+Loss: 3.761291027069092
+Iteration  4    Time elapsed: 47.162564277648926
+forward 3.1305575370788574 backward 5.645593643188477 step 0.0541534423828125
+Tokens processed by this rank: 2048
+Tokens processed total: 16384
+Throughput: 1855.4286290389427
+Loss: 3.627619504928589
+Iteration  5    Time elapsed: 55.91905379295349
+forward 3.1207330226898193 backward 5.578346252441406 step 0.05440831184387207
+Tokens processed by this rank: 2048
+Tokens processed total: 16384
+Throughput: 1871.711113679861
+Loss: 3.604160785675049
+Iteration  6    Time elapsed: 64.518728017807
+forward 3.0708961486816406 backward 5.471729278564453 step 0.053987741470336914
+Tokens processed by this rank: 2048
+Tokens processed total: 16384
+Throughput: 1905.866842958843
+Loss: 3.8333098888397217
+Iteration  7    Time elapsed: 73.28015732765198
+forward 3.0922515392303467 backward 5.6120994091033936 step 0.05407524108886719
+Tokens processed by this rank: 2048
+Tokens processed total: 16384
+Throughput: 1870.6557143550128
+Loss: 3.730966091156006
+Iteration  8    Time elapsed: 81.79445719718933
+forward 3.086077928543091 backward 5.371162414550781 step 0.05407404899597168
+Tokens processed by this rank: 2048
+Tokens processed total: 16384
+Throughput: 1924.9670785544934
+Loss: 3.4128918647766113
+Iteration  9    Time elapsed: 90.57856106758118
+forward 3.109586715698242 backward 5.6172096729278564 step 0.05425763130187988
+Tokens processed by this rank: 2048
+Tokens processed total: 16384
+Throughput: 1865.835236045431
+Total Tokens processed: 147456
+Throughput: 1878.754760514296
+All jobs launched.
+Loading weights:   0%|          | 0/254 [00:00<?, ?it/s]Loading weights:   0%|          | 0/254 [00:00<?, ?it/s]Loading weights:   0%|          | 0/254 [00:00<?, ?it/s]Loading weights: 100%|██████████| 254/254 [00:00<00:00, 6383.37it/s]
+Loading weights:   0%|          | 0/254 [00:00<?, ?it/s]Loading weights: 100%|██████████| 254/254 [00:00<00:00, 4914.51it/s]
+Loading weights: 100%|██████████| 254/254 [00:00<00:00, 6492.02it/s]
+Loading weights: 100%|██████████| 254/254 [00:00<00:00, 6722.57it/s]
+Loading weights:   0%|          | 0/254 [00:00<?, ?it/s]Loading weights:   0%|          | 0/254 [00:00<?, ?it/s]Loading weights: 100%|██████████| 254/254 [00:00<00:00, 7052.10it/s]
+Loading weights: 100%|██████████| 254/254 [00:00<00:00, 5199.58it/s]
+Loading weights:   0%|          | 0/254 [00:00<?, ?it/s]Loading weights: 100%|██████████| 254/254 [00:00<00:00, 5209.98it/s]
+Loading weights:   0%|          | 0/254 [00:00<?, ?it/s]Loading weights: 100%|██████████| 254/254 [00:00<00:00, 5252.44it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loss: 4.174862384796143
+Iteration  0    Time elapsed: 6.0408711433410645
+forward 2.8596460819244385 backward 1.7475636005401611 step 1.4301173686981201
+Tokens processed by this rank: 2048
+Tokens processed total: 16384
+Throughput: 2713.783742566113
+Loss: 4.155888557434082
+Iteration  1    Time elapsed: 8.745787620544434
+forward 0.9418156147003174 backward 1.706033706665039 step 0.05418896675109863
+Tokens processed by this rank: 2048
+Tokens processed total: 16384
+Throughput: 6063.570628164935
+Loss: 4.00206184387207
+Iteration  2    Time elapsed: 11.413276433944702
+forward 0.9104890823364258 backward 1.7000882625579834 step 0.05393195152282715
+Tokens processed by this rank: 2048
+Tokens processed total: 16384
+Throughput: 6148.974605579468
+Loss: 4.099227428436279
+Iteration  3    Time elapsed: 14.076409816741943
+forward 0.9106383323669434 backward 1.6953952312469482 step 0.05408048629760742
+Tokens processed by this rank: 2048
+Tokens processed total: 16384
+Throughput: 6159.134417768701
+Loss: 3.761291027069092
+Iteration  4    Time elapsed: 16.73521661758423
+forward 0.9095454216003418 backward 1.6921138763427734 step 0.054137468338012695
+Tokens processed by this rank: 2048
+Tokens processed total: 16384
+Throughput: 6169.146754004926
+Loss: 3.627619504928589
+Iteration  5    Time elapsed: 19.39650559425354
+forward 0.9089210033416748 backward 1.695101261138916 step 0.05431365966796875
+Tokens processed by this rank: 2048
+Tokens processed total: 16384
+Throughput: 6163.254181371996
+Loss: 3.604160785675049
+Iteration  6    Time elapsed: 22.05251455307007
+forward 0.9054036140441895 backward 1.6934523582458496 step 0.054140567779541016
+Tokens processed by this rank: 2048
+Tokens processed total: 16384
+Throughput: 6175.658261344848
+Loss: 3.8333098888397217
+Iteration  7    Time elapsed: 24.715243577957153
+forward 0.9060592651367188 backward 1.6992430686950684 step 0.054429054260253906
+Tokens processed by this rank: 2048
+Tokens processed total: 16384
+Throughput: 6160.020546944429
+Loss: 3.730966091156006
+Iteration  8    Time elapsed: 27.374526023864746
+forward 0.9060842990875244 backward 1.696028709411621 step 0.05425691604614258
+Tokens processed by this rank: 2048
+Tokens processed total: 16384
+Throughput: 6167.815652710561
+Loss: 3.4128918647766113
+Iteration  9    Time elapsed: 30.033921003341675
+forward 0.9073271751403809 backward 1.694563865661621 step 0.05453777313232422
+Tokens processed by this rank: 2048
+Tokens processed total: 16384
+Throughput: 6167.678920683871
+Total Tokens processed: 147456
+Throughput: 6145.73993351425
+All jobs launched.
+Loading weights:   0%|          | 0/254 [00:00<?, ?it/s]Loading weights:   0%|          | 0/254 [00:00<?, ?it/s]Loading weights:   0%|          | 0/254 [00:00<?, ?it/s]Loading weights:   0%|          | 0/254 [00:00<?, ?it/s]Loading weights: 100%|██████████| 254/254 [00:00<00:00, 6980.89it/s]
+Loading weights: 100%|██████████| 254/254 [00:00<00:00, 5270.32it/s]
+Loading weights: 100%|██████████| 254/254 [00:00<00:00, 5485.29it/s]
+Loading weights:   0%|          | 0/254 [00:00<?, ?it/s]Loading weights: 100%|██████████| 254/254 [00:00<00:00, 6610.57it/s]
+Loading weights:   0%|          | 0/254 [00:00<?, ?it/s]Loading weights: 100%|██████████| 254/254 [00:00<00:00, 5221.04it/s]
+Loading weights: 100%|██████████| 254/254 [00:00<00:00, 4791.42it/s]
+Loading weights:   0%|          | 0/254 [00:00<?, ?it/s]Loading weights: 100%|██████████| 254/254 [00:00<00:00, 5137.08it/s]
+Loading weights:   0%|          | 0/254 [00:00<?, ?it/s]Loading weights: 100%|██████████| 254/254 [00:00<00:00, 4648.16it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loss: 4.174862384796143
+Iteration  0    Time elapsed: 5.079553842544556
+forward 1.7414679527282715 backward 1.8965013027191162 step 1.4378440380096436
+Tokens processed by this rank: 2048
+Tokens processed total: 16384
+Throughput: 3227.857104421033
+Loss: 4.155888557434082
+Iteration  1    Time elapsed: 7.83625602722168
+forward 0.9334022998809814 backward 1.7658216953277588 step 0.05444979667663574
+Tokens processed by this rank: 2048
+Tokens processed total: 16384
+Throughput: 5949.869606298667
+Loss: 4.00206184387207
+Iteration  2    Time elapsed: 10.580214738845825
+forward 0.9140057563781738 backward 1.7723629474639893 step 0.05448198318481445
+Tokens processed by this rank: 2048
+Tokens processed total: 16384
+Throughput: 5977.706147054605
+Loss: 4.099227428436279
+Iteration  3    Time elapsed: 13.34972071647644
+forward 0.9173128604888916 backward 1.7950115203857422 step 0.05410170555114746
+Tokens processed by this rank: 2048
+Tokens processed total: 16384
+Throughput: 5922.442706997499
+Loss: 3.761291027069092
+Iteration  4    Time elapsed: 16.04588532447815
+forward 0.9145445823669434 backward 1.7242863178253174 step 0.05425882339477539
+Tokens processed by this rank: 2048
+Tokens processed total: 16384
+Throughput: 6083.718584086935
+Loss: 3.627619504928589
+Iteration  5    Time elapsed: 18.834131479263306
+forward 0.9161739349365234 backward 1.8146305084228516 step 0.05437111854553223
+Tokens processed by this rank: 2048
+Tokens processed total: 16384
+Throughput: 5882.573516763964
+Loss: 3.604160785675049
+Iteration  6    Time elapsed: 21.55306124687195
+forward 0.9141247272491455 backward 1.7473933696746826 step 0.05429792404174805
+Tokens processed by this rank: 2048
+Tokens processed total: 16384
+Throughput: 6032.809245368125
+Loss: 3.8333098888397217
+Iteration  7    Time elapsed: 24.30842924118042
+forward 0.9149799346923828 backward 1.7831218242645264 step 0.054177045822143555
+Tokens processed by this rank: 2048
+Tokens processed total: 16384
+Throughput: 5952.885286022203
+Loss: 3.730966091156006
+Iteration  8    Time elapsed: 27.00071406364441
+forward 0.9159092903137207 backward 1.7190454006195068 step 0.054253578186035156
+Tokens processed by this rank: 2048
+Tokens processed total: 16384
+Throughput: 6092.499486983167
+Loss: 3.4128918647766113
+Iteration  9    Time elapsed: 29.778229475021362
+forward 0.9159262180328369 backward 1.8042933940887451 step 0.054222822189331055
+Tokens processed by this rank: 2048
+Tokens processed total: 16384
+Throughput: 5905.330670185373
+Total Tokens processed: 147456
+Throughput: 5970.1860321932045
+All jobs launched.

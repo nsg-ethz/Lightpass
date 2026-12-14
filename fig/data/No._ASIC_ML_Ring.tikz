@@ -1,0 +1,88 @@
+\begin{tikzpicture}
+\pgfplotsset{every axis/.append style={font=\large, line width=1pt, tick style={line width=0.8pt}},width=0.52\linewidth}
+\begin{axis}[ 
+ title= Mean Throughput (ML), ylabel style={at={(axis description cs:-0.2,.5)}, anchor=south, align=center}, ylabel={\footnotesize Thrp. [\%]}, scaled ticks=false, symbolic x coords={2,4,6,8}, xtick=data,ticklabel style={/pgf/number format/fixed,/pgf/number format/.cd, 1000 sep = {}}, tick pos=left,ymin=0,axis on top,xlabel={No. ASIC},name=first plot, legend style={at={(1.1,1.26)}, draw=none, anchor=south}, legend columns=-1, xlabel style={yshift=1mm}] 
+\addplot [myblue, mark=*, forget plot] table { 
+ 
+"No. ASIC" "Mean Throughput [%]"
+
+2 100.0
+4 100.0
+6 100.0
+8 100.0
+};
+\addplot [myviolet, mark=triangle*, forget plot] table { 
+ 
+"No. ASIC" "Mean Throughput [%]"
+
+2 65.9392058291405
+4 82.49615723259399
+6 88.12362336504899
+8 91.10981584476332
+};
+\addplot [mygreen, mark=diamond*, forget plot] table { 
+ 
+"No. ASIC" "Mean Throughput [%]"
+
+2 53.97658870223787
+4 90.12131725022485
+6 89.61983607460726
+8 91.6819364741201
+};
+\addplot [myred, mark=star, forget plot] table { 
+ 
+"No. ASIC" "Mean Throughput [%]"
+
+2 99.62443527389807
+4 99.22824238439627
+6 98.9102266858102
+8 98.50591989332082
+};
+\addlegendimage{myviolet, mark=triangle*}
+\addlegendimage{mygreen, mark=diamond*}
+\addlegendimage{myred, mark=star}
+\addlegendimage{myblue, mark=*}
+\if\addlegend 
+ \legend{\BaselinePlot/,\StaticPlot/,\LightpassPlot/,\IdealPlot/}
+ \fi 
+\end{axis}
+\begin{axis}[ 
+ title= $99^{th}$ Perc. FCT (ML), ylabel style={at={(axis description cs:-0.15,.5)}, anchor=south, align=center}, ylabel={\footnotesize FCT [ms]}, xlabel={No. ASIC}, scaled ticks=false,ytick distance=1,symbolic x coords={2,4,6,8}, xtick=data,ticklabel style={/pgf/number format/fixed,/pgf/number format/.cd, 1000 sep = {}}, tick pos=left,ymin=0,axis on top,at=(first plot.east), anchor=west, xshift=15mm, xlabel style={yshift=1mm}] 
+\addplot [myblue, mark=*, forget plot] table { 
+ 
+"No. ASIC" "All 99th FCT [ms]"
+
+2 1.6351165
+4 1.6351165
+6 1.6351165
+8 1.6351165
+};
+\addplot [myviolet, mark=triangle*, forget plot] table { 
+ 
+"No. ASIC" "All 99th FCT [ms]"
+
+2 2.5073815
+4 1.98263975
+6 1.857076
+8 1.79802325
+};
+\addplot [mygreen, mark=diamond*, forget plot] table { 
+ 
+"No. ASIC" "All 99th FCT [ms]"
+
+2 2.46669475
+4 1.71439975
+6 1.7659255
+8 1.6925205
+};
+\addplot [myred, mark=star, forget plot] table { 
+ 
+"No. ASIC" "All 99th FCT [ms]"
+
+2 1.6286915
+4 1.63845925
+6 1.64355025
+8 1.65681075
+};
+\end{axis}
+\end{tikzpicture}

@@ -1,0 +1,29 @@
+\begin{tikzpicture}
+\pgfplotsset{every axis/.append style={font=\large,line width=1pt,tick style={line width=0.8pt}}, width=0.85\linewidth}
+\begin{axis}[ 
+ title={}, ylabel style={at={(axis description cs:-0.2,.5)},anchor=south,align=center},ylabel={\footnotesize Tokens \\ per Second}, xtick pos=left, ybar=2mm, axis on top, xtick=data, xtick align=inside, scaled ticks=false,symbolic x coords={LLM Training},bar width=8mm, xmin={[normalized]-0.6}, xmax={[normalized]+0.6},ymin=0, name=first plot, legend style={at={(0.4,1.25)}, draw=none, anchor=south}, legend columns=-1] 
+\addplot [myviolet, fill=myviolet] table { 
+Scenario Tokens/second
+{LLM Training} 1878.754760514296
+};
+\addplot [mygreen, fill=mygreen] table { 
+Scenario Tokens/second
+{LLM Training} 2008.434530054712
+};
+\addplot [myred, fill=myred] table { 
+Scenario Tokens/second
+{LLM Training} 5970.1860321932045
+};
+\addplot [myblue, fill=myblue] table { 
+Scenario Tokens/second
+{LLM Training} 6145.73993351425
+};
+\addlegendimage{myviolet, ybar, ybar legend, fill=myviolet}
+\addlegendimage{mygreen, ybar, ybar legend, fill=mygreen}
+\addlegendimage{myred, ybar, ybar legend, fill=myred}
+\addlegendimage{myblue, ybar, ybar legend, fill=myblue}
+\if\addlegend
+\legend{\BaselinePlot/,\StaticPlot/,\LightpassPlot/,\IdealPlot/}
+\fi
+\end{axis}
+\end{tikzpicture}

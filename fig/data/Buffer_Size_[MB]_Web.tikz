@@ -1,0 +1,96 @@
+\begin{tikzpicture}
+\pgfplotsset{every axis/.append style={font=\large, line width=1pt, tick style={line width=0.8pt}},width=0.52\linewidth}
+\begin{axis}[ 
+ title= Mean Throughput (Web), ylabel style={at={(axis description cs:-0.2,.5)}, anchor=south, align=center}, ylabel={\footnotesize Thrp. [\%]}, scaled ticks=false, ticklabel style={/pgf/number format/fixed,/pgf/number format/.cd, 1000 sep = {}}, tick pos=left,ymin=0,axis on top,xlabel={Buffer Size [MB]},name=first plot, legend style={at={(1.1,1.26)}, draw=none, anchor=south}, legend columns=-1, xlabel style={yshift=1mm}] 
+\addplot [myblue, mark=*, forget plot] table { 
+ 
+"Buffer Size [MB]" "Mean Throughput [%]"
+
+5.12 100.0
+10.24 100.0
+20.48 100.0
+40.96 100.0
+81.92 100.0
+};
+\addplot [myviolet, mark=triangle*, forget plot] table { 
+ 
+"Buffer Size [MB]" "Mean Throughput [%]"
+
+5.12 46.23557474154265
+10.24 46.20159313578303
+20.48 46.20159313578303
+40.96 46.20159313578303
+81.92 46.20159313578303
+};
+\addplot [mygreen, mark=diamond*, forget plot] table { 
+ 
+"Buffer Size [MB]" "Mean Throughput [%]"
+
+5.12 29.980162481639518
+10.24 29.93183497034601
+20.48 29.17686224330659
+40.96 27.609032002068446
+81.92 25.04682270676654
+};
+\addplot [myred, mark=star, forget plot] table { 
+ 
+"Buffer Size [MB]" "Mean Throughput [%]"
+
+5.12 98.46230664612557
+10.24 98.82405061442347
+20.48 99.00220522997407
+40.96 98.98655303359675
+81.92 98.98655303359675
+};
+\addlegendimage{myviolet, mark=triangle*}
+\addlegendimage{mygreen, mark=diamond*}
+\addlegendimage{myred, mark=star}
+\addlegendimage{myblue, mark=*}
+\if\addlegend 
+ \legend{\BaselinePlot/,\StaticPlot/,\LightpassPlot/,\IdealPlot/}
+ \fi 
+\end{axis}
+\begin{axis}[ 
+ title= $99^{th}$ Perc. FCT (Web), ylabel style={at={(axis description cs:-0.15,.5)}, anchor=south, align=center}, ylabel={\footnotesize FCT [ms]}, xlabel={Buffer Size [MB]}, scaled ticks=false,ytick distance=1,ticklabel style={/pgf/number format/fixed,/pgf/number format/.cd, 1000 sep = {}}, tick pos=left,ymin=0,axis on top,at=(first plot.east), anchor=west, xshift=15mm, xlabel style={yshift=1mm}] 
+\addplot [myblue, mark=*, forget plot] table { 
+ 
+"Buffer Size [MB]" "All 99th FCT [ms]"
+
+5.12 0.426354
+10.24 0.426354
+20.48 0.426354
+40.96 0.426354
+81.92 0.426354
+};
+\addplot [myviolet, mark=triangle*, forget plot] table { 
+ 
+"Buffer Size [MB]" "All 99th FCT [ms]"
+
+5.12 1.2777440599999987
+10.24 1.2786790199999996
+20.48 1.2786790199999996
+40.96 1.2786790199999996
+81.92 1.2786790199999996
+};
+\addplot [mygreen, mark=diamond*, forget plot] table { 
+ 
+"Buffer Size [MB]" "All 99th FCT [ms]"
+
+5.12 1.9645670699999984
+10.24 1.9680980199999996
+20.48 1.9982580399999992
+40.96 2.0468070699999985
+81.92 2.095258029999999
+};
+\addplot [myred, mark=star, forget plot] table { 
+ 
+"Buffer Size [MB]" "All 99th FCT [ms]"
+
+5.12 0.4339290099999998
+10.24 0.43057301999999953
+20.48 0.4300660099999998
+40.96 0.4300781099999975
+81.92 0.4300781099999975
+};
+\end{axis}
+\end{tikzpicture}

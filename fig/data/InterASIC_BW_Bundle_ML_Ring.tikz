@@ -1,0 +1,185 @@
+\begin{tikzpicture}
+\pgfplotsset{every axis/.append style={font=\large,line width=1pt,tick style={line width=0.8pt}},height=27mm}
+\begin{axis}[ 
+ title=\textbf{(a)} Mean Throughput (ML), ylabel style={at={(axis description cs:1.15,.5)}, anchor=north, align=center},scaled ticks=false, width=0.8\linewidth,symbolic x coords={2:1,4:1,8:1,16:1,32:1}, xtick=data,ticklabel style={/pgf/number format/fixed,/pgf/number format/.cd, 1000 sep = {}}, xtick pos=left, ytick pos=right,ymin=-0.5, xticklabels={}, name=first plot, legend style={at={(0.3,1.3)}, draw=none, anchor=south}, legend columns=-1] 
+\addplot [myblue, mark=*, forget plot] table { 
+ 
+"Inter ASIC Oversub." "Mean Throughput [%]"
+
+2:1 100.0
+4:1 100.0
+8:1 100.0
+16:1 100.0
+32:1 100.0
+};
+\addplot [mygreen, mark=diamond*, forget plot] table { 
+ 
+"Inter ASIC Oversub." "Mean Throughput [%]"
+
+2:1 53.97658870223787
+4:1 18.602913224135282
+8:1 8.104459755326806
+16:1 3.8563921759611555
+32:1 1.8898067397233185
+};
+\addplot [mylightgreen, mark=o, forget plot] table { 
+ 
+"Inter ASIC Oversub." "Mean Throughput [%]"
+
+2:1 99.62443527389807
+4:1 95.8501235239097
+8:1 72.79912025128644
+16:1 53.42880747243201
+32:1 43.52255665354894
+};
+\addplot [mydarkred, mark=triangle, forget plot] table { 
+ 
+"Inter ASIC Oversub." "Mean Throughput [%]"
+
+2:1 99.5996695204183
+4:1 92.52781146442472
+8:1 64.4738383558932
+16:1 44.89824155799773
+32:1 37.15432939142078
+};
+\addplot [mylightblue, mark=x, forget plot] table { 
+ 
+"Inter ASIC Oversub." "Mean Throughput [%]"
+
+2:1 99.57398714616474
+4:1 89.58891687819336
+8:1 59.09576332995668
+16:1 39.012837975876465
+32:1 33.38624804869924
+};
+\addlegendimage{mygreen, mark=diamond*}
+\addlegendimage{mylightgreen, mark=o}
+\addlegendimage{mydarkred, mark=triangle}
+\addlegendimage{mylightblue, mark=x}
+\addlegendimage{myblue, mark=*}
+\if\addlegend 
+ \legend{\StaticPlot/,1-Port,2-Port,4-Port,\IdealPlot/}
+ \fi 
+\end{axis}
+\begin{axis}[ylabel style={at={(axis description cs:-0.75,.5)},anchor=south,align=center}, ylabel={\footnotesize Thrp. [\%]},scaled ticks=false,symbolic x coords={2:1}, xtick=data,xticklabels={},ticklabel style={/pgf/number format/fixed,/pgf/number format/.cd, 1000 sep = {}}, tick pos=left, xmin={[normalized]-0.6}, xmax={[normalized]+0.6},ymin=99,legend style={at={(0.42,1.4)}, draw=none,anchor=south}, legend columns=-1,at=(first plot.west), name=plotfirst, anchor=east, width=0.3\linewidth, xshift=-3mm, xlabel style={yshift=1mm}]\addplot [myblue, mark=*, forget plot] table { 
+ 
+"Inter ASIC Oversub." "Mean Throughput [%]"
+
+2:1 100.0
+};
+\addplot [mygreen, mark=diamond*, forget plot] table { 
+ 
+"Inter ASIC Oversub." "Mean Throughput [%]"
+
+2:1 53.97658870223787
+};
+\addplot [mylightgreen, mark=o, forget plot] table { 
+ 
+"Inter ASIC Oversub." "Mean Throughput [%]"
+
+2:1 99.62443527389807
+};
+\addplot [mydarkred, mark=triangle, forget plot] table { 
+ 
+"Inter ASIC Oversub." "Mean Throughput [%]"
+
+2:1 99.5996695204183
+};
+\addplot [mylightblue, mark=x, forget plot] table { 
+ 
+"Inter ASIC Oversub." "Mean Throughput [%]"
+
+2:1 99.57398714616474
+};
+\end{axis}
+\begin{axis}[ 
+ title=\textbf{(b)} $99^{th}$ Perc. FCT (ML), ylabel style={at={(axis description cs:1.15,.5)}, anchor=north, align=center},xlabel={Inter ASIC Oversub.}, scaled ticks=false, width=0.8\linewidth,symbolic x coords={2:1,4:1,8:1,16:1,32:1}, xtick=data,ticklabel style={/pgf/number format/fixed,/pgf/number format/.cd, 1000 sep = {}}, xtick pos=left, ymin=-10, ymax=65,name=second plot, at=(first plot.south), anchor=north, yshift=-4mm, ytick pos=right, xlabel style={yshift=1mm}]] 
+\addplot [myblue, mark=*, forget plot] table { 
+ 
+"Inter ASIC Oversub." "All 99th FCT [ms]"
+
+2:1 1.6351165
+4:1 1.6351165
+8:1 1.6351165
+16:1 1.6351165
+32:1 1.6351165
+};
+\addplot [mygreen, mark=diamond*, forget plot] table { 
+ 
+"Inter ASIC Oversub." "All 99th FCT [ms]"
+
+2:1 2.46669475
+4:1 5.8852115
+8:1 12.4957555
+16:1 25.4290535
+32:1 51.38612725
+};
+\addplot [mylightgreen, mark=o, forget plot] table { 
+ 
+"Inter ASIC Oversub." "All 99th FCT [ms]"
+
+2:1 1.6286915
+4:1 1.64103075
+8:1 2.0125625
+16:1 2.7738705
+32:1 3.56660025
+};
+\addplot [mydarkred, mark=triangle, forget plot] table { 
+ 
+"Inter ASIC Oversub." "All 99th FCT [ms]"
+
+2:1 1.63564375
+4:1 1.66724825
+8:1 2.26268075
+16:1 3.11333025
+32:1 3.98711825
+};
+\addplot [mylightblue, mark=x, forget plot] table { 
+ 
+"Inter ASIC Oversub." "All 99th FCT [ms]"
+
+2:1 1.6400385
+4:1 1.69374425
+8:1 2.44357
+16:1 3.43555475
+32:1 4.26145125
+};
+\end{axis}
+\begin{axis}[ylabel style={at={(axis description cs:-0.75,.5)},anchor=south,align=center}, ylabel={\footnotesize FCT [ms]},scaled ticks=false,symbolic x coords={2:1}, xtick=data,ticklabel style={/pgf/number format/fixed,/pgf/number format/.cd, 1000 sep = {}}, tick pos=left, xmin={[normalized]-0.6}, xmax={[normalized]+0.6},ymin=-0.4,legend style={at={(0.42,1.4)}, draw=none,anchor=south}, legend columns=-1,at=(second plot.west), name=plotsecond, anchor=east, width=0.3\linewidth, xshift=-3mm, xlabel style={yshift=1mm}]\addplot [myblue, mark=*, forget plot] table { 
+ 
+"Inter ASIC Oversub." "All 99th FCT [ms]"
+
+2:1 1.6351165
+};
+\addplot [mygreen, mark=diamond*, forget plot] table { 
+ 
+"Inter ASIC Oversub." "All 99th FCT [ms]"
+
+2:1 2.46669475
+};
+\addplot [mylightgreen, mark=o, forget plot] table { 
+ 
+"Inter ASIC Oversub." "All 99th FCT [ms]"
+
+2:1 1.6286915
+};
+\addplot [mydarkred, mark=triangle, forget plot] table { 
+ 
+"Inter ASIC Oversub." "All 99th FCT [ms]"
+
+2:1 1.63564375
+};
+\addplot [mylightblue, mark=x, forget plot] table { 
+ 
+"Inter ASIC Oversub." "All 99th FCT [ms]"
+
+2:1 1.6400385
+};
+\end{axis}
+\node[draw,rectangle,minimum width=1mm, minimum height=2mm] at (0.43,1) (box) {}; 
+\node[draw,rectangle,minimum width=1mm, minimum height=2mm] at (0.43,-1.36) (box2) {}; 
+\draw[] (box.south west) -- (plotfirst.south east); 
+ \draw[] (box.north west) -- (plotfirst.north east); 
+\draw[] (box2.south west) -- (plotsecond.south east); 
+ \draw[] (box2.north west) -- (plotsecond.north east); 
+\end{tikzpicture}

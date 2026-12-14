@@ -1,0 +1,96 @@
+\begin{tikzpicture}
+\pgfplotsset{every axis/.append style={font=\large, line width=1pt, tick style={line width=0.8pt}},width=0.52\linewidth}
+\begin{axis}[ 
+ title= Mean Throughput (Hadoop), ylabel style={at={(axis description cs:-0.2,.5)}, anchor=south, align=center}, ylabel={\footnotesize Thrp. [\%]}, scaled ticks=false, ticklabel style={/pgf/number format/fixed,/pgf/number format/.cd, 1000 sep = {}}, tick pos=left,ymin=0,axis on top,xlabel={Skewness [\%]},name=first plot, legend style={at={(1.1,1.26)}, draw=none, anchor=south}, legend columns=-1, xlabel style={yshift=1mm}] 
+\addplot [myblue, mark=*, forget plot] table { 
+ 
+"Skewness [%]" "Mean Throughput [%]"
+
+20 100.0
+40 100.0
+60 100.0
+80 100.0
+100 100.0
+};
+\addplot [myviolet, mark=triangle*, forget plot] table { 
+ 
+"Skewness [%]" "Mean Throughput [%]"
+
+20 69.80757436391801
+40 75.42658984791824
+60 75.32931214829033
+80 74.84764457526151
+100 74.37457742863145
+};
+\addplot [mygreen, mark=diamond*, forget plot] table { 
+ 
+"Skewness [%]" "Mean Throughput [%]"
+
+20 49.12999538100087
+40 54.234955383478436
+60 52.2400570625427
+80 51.30408310459359
+100 50.68834040448702
+};
+\addplot [myred, mark=star, forget plot] table { 
+ 
+"Skewness [%]" "Mean Throughput [%]"
+
+20 99.4962803610867
+40 99.43105454933175
+60 99.53643282997888
+80 99.71339914793732
+100 99.70840803932134
+};
+\addlegendimage{myviolet, mark=triangle*}
+\addlegendimage{mygreen, mark=diamond*}
+\addlegendimage{myred, mark=star}
+\addlegendimage{myblue, mark=*}
+\if\addlegend 
+ \legend{\BaselinePlot/,\StaticPlot/,\LightpassPlot/,\IdealPlot/}
+ \fi 
+\end{axis}
+\begin{axis}[ 
+ title= $99^{th}$ Perc. FCT (Hadoop), ylabel style={at={(axis description cs:-0.15,.5)}, anchor=south, align=center}, ylabel={\footnotesize FCT [ms]}, xlabel={Skewness [\%]}, scaled ticks=false,ticklabel style={/pgf/number format/fixed,/pgf/number format/.cd, 1000 sep = {}}, tick pos=left,ymin=0,axis on top,at=(first plot.east), anchor=west, xshift=15mm, xlabel style={yshift=1mm}] 
+\addplot [myblue, mark=*, forget plot] table { 
+ 
+"Skewness [%]" "All 99th FCT [ms]"
+
+20 0.49266102999999933
+40 1.3292910299999994
+60 2.2629101099999978
+80 3.123030279999994
+100 3.9879660099999996
+};
+\addplot [myviolet, mark=triangle*, forget plot] table { 
+ 
+"Skewness [%]" "All 99th FCT [ms]"
+
+20 0.9687111399999969
+40 2.1067201099999977
+60 3.2898567299999835
+80 4.418392289999994
+100 5.562815119999997
+};
+\addplot [mygreen, mark=diamond*, forget plot] table { 
+ 
+"Skewness [%]" "All 99th FCT [ms]"
+
+20 1.9752123399999924
+40 3.6043036299999858
+60 5.3359960399999995
+80 6.9856422099999955
+100 8.628484239999995
+};
+\addplot [myred, mark=star, forget plot] table { 
+ 
+"Skewness [%]" "All 99th FCT [ms]"
+
+20 0.4961771699999962
+40 1.3328717399999834
+60 2.2693420199999994
+80 3.134682099999998
+100 3.9950650499999987
+};
+\end{axis}
+\end{tikzpicture}

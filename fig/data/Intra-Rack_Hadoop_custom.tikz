@@ -1,0 +1,88 @@
+\begin{tikzpicture}
+\pgfplotsset{every axis/.append style={font=\large, line width=1pt, tick style={line width=0.8pt}},width=0.52\linewidth}
+\begin{axis}[ 
+ title= Mean Throughput (Hadoop), ylabel style={at={(axis description cs:-0.2,.5)}, anchor=south, align=center}, ylabel={\footnotesize Thrp. [\%]}, scaled ticks=false, ticklabel style={/pgf/number format/fixed,/pgf/number format/.cd, 1000 sep = {}}, tick pos=left,ymin=0,axis on top,xlabel={Intra-Rack [\%]},name=first plot, legend style={at={(1.1,1.26)}, draw=none, anchor=south}, legend columns=-1, xlabel style={yshift=1mm}] 
+\addplot [myblue, mark=*, forget plot] table { 
+ 
+"Intra-Rack [%]" "Mean Throughput [%]"
+
+0 100.0
+25 100.0
+50 100.0
+75 100.0
+};
+\addplot [myviolet, mark=triangle*, forget plot] table { 
+ 
+"Intra-Rack [%]" "Mean Throughput [%]"
+
+0 65.88105738411521
+25 64.29739222491891
+50 77.93559410450051
+75 85.41078514624378
+};
+\addplot [mygreen, mark=diamond*, forget plot] table { 
+ 
+"Intra-Rack [%]" "Mean Throughput [%]"
+
+0 45.90933698184431
+25 45.5070308214916
+50 81.27195030163536
+75 99.46984131200979
+};
+\addplot [myred, mark=star, forget plot] table { 
+ 
+"Intra-Rack [%]" "Mean Throughput [%]"
+
+0 99.41181056645728
+25 99.53817290441303
+50 99.5936725988215
+75 99.36025736049777
+};
+\addlegendimage{myviolet, mark=triangle*}
+\addlegendimage{mygreen, mark=diamond*}
+\addlegendimage{myred, mark=star}
+\addlegendimage{myblue, mark=*}
+\if\addlegend 
+ \legend{\BaselinePlot/,\StaticPlot/,\LightpassPlot/,\IdealPlot/}
+ \fi 
+\end{axis}
+\begin{axis}[ 
+ title= $99^{th}$ Perc. FCT (Hadoop), ylabel style={at={(axis description cs:-0.15,.5)}, anchor=south, align=center}, ylabel={\footnotesize FCT [ms]}, xlabel={Intra-Rack [\%]}, scaled ticks=false,ytick distance=1,ticklabel style={/pgf/number format/fixed,/pgf/number format/.cd, 1000 sep = {}}, tick pos=left,ymin=0,axis on top,at=(first plot.east), anchor=west, xshift=15mm, xlabel style={yshift=1mm}] 
+\addplot [myblue, mark=*, forget plot] table { 
+ 
+"Intra-Rack [%]" "All 99th FCT [ms]"
+
+0 0.4374530199999995
+25 0.31986402999999936
+50 0.270126
+75 0.27045301999999954
+};
+\addplot [myviolet, mark=triangle*, forget plot] table { 
+ 
+"Intra-Rack [%]" "All 99th FCT [ms]"
+
+0 0.8148430099999998
+25 0.5830200199999995
+50 0.36451610999999756
+75 0.31927801999999955
+};
+\addplot [mygreen, mark=diamond*, forget plot] table { 
+ 
+"Intra-Rack [%]" "All 99th FCT [ms]"
+
+0 1.6125071099999975
+25 1.2150880699999984
+50 0.34594800999999975
+75 0.2725690799999982
+};
+\addplot [myred, mark=star, forget plot] table { 
+ 
+"Intra-Rack [%]" "All 99th FCT [ms]"
+
+0 0.4413060199999996
+25 0.32200706999999845
+50 0.27188700999999976
+75 0.27375301999999957
+};
+\end{axis}
+\end{tikzpicture}

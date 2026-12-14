@@ -1,0 +1,69 @@
+\begin{tikzpicture}
+\pgfplotsset{every axis/.append style={font=\large, line width=1pt, tick style={line width=0.8pt}},width=0.52\linewidth}
+\begin{axis}[ 
+ title= Mean Throughput (Hadoop), ylabel style={at={(axis description cs:-0.2,.5)}, anchor=south, align=center}, ylabel={\footnotesize Thrp. [\%]}, scaled ticks=false, symbolic x coords={2,4,6,8}, xtick=data,ticklabel style={/pgf/number format/fixed,/pgf/number format/.cd, 1000 sep = {}}, tick pos=left,ymin=0,axis on top,xlabel={No. ASIC},name=first plot, legend style={at={(1.1,1.26)}, draw=none, anchor=south}, legend columns=-1, xlabel style={yshift=1mm}] 
+\addplot [myblue, mark=*, forget plot] table { 
+ 
+"No. ASIC" "Mean Throughput [%]"
+
+2 100.0
+4 100.0
+6 100.0
+8 100.0
+};
+\addplot [mygreen, mark=diamond*, forget plot] table { 
+ 
+"No. ASIC" "Mean Throughput [%]"
+
+2 51.30408310459359
+4 77.46003786187339
+6 82.14251502997249
+8 88.06270165275826
+};
+\addplot [myred, mark=star, forget plot] table { 
+ 
+"No. ASIC" "Mean Throughput [%]"
+
+2 99.71339914793732
+4 99.29773822494757
+6 99.18897680378662
+8 99.1689455462185
+};
+\addlegendimage{mygreen, mark=diamond*}
+\addlegendimage{myred, mark=star}
+\addlegendimage{myblue, mark=*}
+\if\addlegend 
+ \legend{\StaticPlot/,\LightpassPlot/,\IdealPlot/}
+ \fi 
+\end{axis}
+\begin{axis}[ 
+ title= $99^{th}$ Perc. FCT (Hadoop), ylabel style={at={(axis description cs:-0.15,.5)}, anchor=south, align=center}, ylabel={\footnotesize FCT [ms]}, xlabel={No. ASIC}, scaled ticks=false,ytick distance=1,symbolic x coords={2,4,6,8}, xtick=data,ticklabel style={/pgf/number format/fixed,/pgf/number format/.cd, 1000 sep = {}}, tick pos=left,ymin=0,axis on top,at=(first plot.east), anchor=west, xshift=15mm, xlabel style={yshift=1mm}] 
+\addplot [myblue, mark=*, forget plot] table { 
+ 
+"No. ASIC" "All 99th FCT [ms]"
+
+2 3.123030279999994
+4 3.123030279999994
+6 3.123030279999994
+8 3.123030279999994
+};
+\addplot [mygreen, mark=diamond*, forget plot] table { 
+ 
+"No. ASIC" "All 99th FCT [ms]"
+
+2 6.9856422099999955
+4 4.365830039999999
+6 4.063211129999997
+8 3.6091320099999997
+};
+\addplot [myred, mark=star, forget plot] table { 
+ 
+"No. ASIC" "All 99th FCT [ms]"
+
+2 3.134682099999998
+4 3.134131359999992
+6 3.1340891499999968
+8 3.132501129999997
+};
+\end{axis}
+\end{tikzpicture}
