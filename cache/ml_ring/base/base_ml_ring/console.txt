@@ -1,0 +1,215 @@
+Copying file "./example/runs/ml_ring/base/base_ml_ring.properties" to run folder...
+Running command "cp ./example/runs/ml_ring/base/base_ml_ring.properties temp/ml_ring/base/base_ml_ring"...
+... command has been executed (any output is shown above).
+Copying file "example/topologies/custom/twostage_k64.topology" to run folder using new file name "original_topology.txt"...
+Running command "cp example/topologies/custom/twostage_k64.topology temp/ml_ring/base/base_ml_ring/original_topology.txt"...
+... command has been executed (any output is shown above).
+Extending topology file "example/topologies/custom/twostage_k64.topology" by adding 32 servers to each ToR.
+Writing to output topology file... done.
+Overriding property scenario_topology_file: "example/topologies/custom/twostage_k64.topology" (old) -> "temp/ml_ring/base/base_ml_ring/extended_topology.txt" (new).
+
+INFRASTRUCTURE
+==================
+Finished creating infrastructure.
+
+ROUTING STATE
+==================
+Calculating shortest path lengths... done.
+Populating ECMP forward routing tables... 9.981343283582088%... 19.962686567164177%... 29.94402985074627%... 39.92537313432835%... 49.906716417910445%... 59.88805970149254%... 69.86940298507463%... 79.8507462686567%... 89.8320895522388%... 99.81343283582089%... done.
+Finished routing state setup.
+
+TRAFFIC
+==================
+Refill: 0Index: 0
+Finished generating traffic flow starts.
+
+ACTUAL RUN
+==================
+Starting simulation (total time: 400000000ns);...
+Eventqueue size: 54
+Eventqueue size: 100
+Eventqueue size: 17
+Elapsed 0.1 ms simulation in 14.267s real (total progress: 0.025000249999999998%).
+Eventqueue size: 11
+Eventqueue size: 155
+Eventqueue size: 207
+Eventqueue size: 153
+Eventqueue size: 88
+Eventqueue size: 50
+Eventqueue size: 19
+Eventqueue size: 213
+Elapsed 0.1 ms simulation in 38.098s real (total progress: 0.050000249999999996%).
+Eventqueue size: 219
+Eventqueue size: 141
+Eventqueue size: 99
+Eventqueue size: 75
+Eventqueue size: 241
+Eventqueue size: 199
+Eventqueue size: 62
+Eventqueue size: 34
+Eventqueue size: 238
+Elapsed 0.1 ms simulation in 49.631s real (total progress: 0.07500025%).
+Eventqueue size: 268
+Eventqueue size: 18
+Eventqueue size: 207
+Eventqueue size: 221
+Eventqueue size: 223
+Eventqueue size: 18
+Eventqueue size: 132
+Eventqueue size: 162
+Eventqueue size: 64
+Eventqueue size: 54
+Elapsed 0.1 ms simulation in 50.209s real (total progress: 0.10000025%).
+Eventqueue size: 217
+Eventqueue size: 172
+Eventqueue size: 151
+Eventqueue size: 79
+Eventqueue size: 190
+Eventqueue size: 151
+Eventqueue size: 7
+Elapsed 0.1 ms simulation in 40.311s real (total progress: 0.12500025%).
+Eventqueue size: 60
+Eventqueue size: 173
+Eventqueue size: 122
+Eventqueue size: 27
+Eventqueue size: 86
+Eventqueue size: 87
+Eventqueue size: 168
+Elapsed 0.1 ms simulation in 36.934s real (total progress: 0.15000025%).
+Eventqueue size: 201
+Eventqueue size: 237
+Eventqueue size: 23
+Eventqueue size: 59
+Eventqueue size: 55
+Eventqueue size: 274
+Eventqueue size: 3
+Eventqueue size: 4
+Eventqueue size: 207
+Elapsed 0.1 ms simulation in 44.617s real (total progress: 0.17500025%).
+Eventqueue size: 114
+Eventqueue size: 155
+Eventqueue size: 203
+Eventqueue size: 65
+Eventqueue size: 185
+Eventqueue size: 234
+Eventqueue size: 35
+Eventqueue size: 18
+Eventqueue size: 252
+Eventqueue size: 13
+Elapsed 0.1 ms simulation in 50.878s real (total progress: 0.20000025%).
+Eventqueue size: 179
+Eventqueue size: 204
+Eventqueue size: 74
+Eventqueue size: 249
+Eventqueue size: 235
+Eventqueue size: 120
+Eventqueue size: 196
+Eventqueue size: 236
+Eventqueue size: 38
+Eventqueue size: 134
+Elapsed 0.1 ms simulation in 49.685s real (total progress: 0.22500024999999998%).
+Eventqueue size: 4
+Eventqueue size: 112
+Eventqueue size: 156
+Eventqueue size: 124
+Eventqueue size: 63
+Eventqueue size: 205
+Eventqueue size: 100
+Eventqueue size: 150
+Eventqueue size: 220
+Elapsed 0.1 ms simulation in 45.318s real (total progress: 0.25000025%).
+Eventqueue size: 78
+Eventqueue size: 91
+Eventqueue size: 7
+Eventqueue size: 177
+Eventqueue size: 244
+Eventqueue size: 238
+Eventqueue size: 77
+Eventqueue size: 37
+Elapsed 0.1 ms simulation in 40.664s real (total progress: 0.27500025%).
+Eventqueue size: 174
+Eventqueue size: 23
+Eventqueue size: 74
+Eventqueue size: 170
+Eventqueue size: 103
+Eventqueue size: 71
+Eventqueue size: 62
+Eventqueue size: 125
+Eventqueue size: 199
+Elapsed 0.1 ms simulation in 47.722s real (total progress: 0.30000025%).
+Eventqueue size: 134
+Eventqueue size: 44
+Eventqueue size: 6
+Eventqueue size: 144
+Eventqueue size: 14
+Eventqueue size: 115
+Eventqueue size: 226
+Eventqueue size: 82
+Eventqueue size: 305
+Eventqueue size: 221
+Elapsed 0.1 ms simulation in 51.58s real (total progress: 0.32500025%).
+Eventqueue size: 247
+Eventqueue size: 281
+Eventqueue size: 249
+Eventqueue size: 27
+Eventqueue size: 311
+Eventqueue size: 98
+Eventqueue size: 6
+Eventqueue size: 242
+Eventqueue size: 279
+Eventqueue size: 304
+Elapsed 0.1 ms simulation in 53.931s real (total progress: 0.35000025%).
+Eventqueue size: 214
+Eventqueue size: 39
+Eventqueue size: 275
+Eventqueue size: 192
+Eventqueue size: 158
+Eventqueue size: 262
+Eventqueue size: 45
+Eventqueue size: 41
+Eventqueue size: 62
+Elapsed 0.1 ms simulation in 51.235s real (total progress: 0.37500025%).
+Eventqueue size: 6
+Eventqueue size: 256
+Eventqueue size: 175
+Eventqueue size: 67
+Eventqueue size: 62
+Eventqueue size: 27
+Eventqueue size: 166
+Eventqueue size: 127
+Eventqueue size: 24
+Elapsed 0.1 ms simulation in 41.286s real (total progress: 0.40000024999999995%).
+Eventqueue size: 99
+Eventqueue size: 90
+Eventqueue size: 64
+Eventqueue size: 176
+Eventqueue size: 43
+Eventqueue size: 87
+Elapsed 0.1 ms simulation in 32.76s real (total progress: 0.42500024999999997%).
+Eventqueue size: 69
+Eventqueue size: 127
+Eventqueue size: 42
+Eventqueue size: 60
+Eventqueue size: 56
+Elapsed 0.1 ms simulation in 25.347s real (total progress: 0.45000025%).
+Eventqueue size: 65
+Eventqueue size: 98
+Eventqueue size: 56
+Eventqueue size: 26
+Elapsed 0.1 ms simulation in 16.878s real (total progress: 0.47500025%).
+Eventqueue size: 21
+Eventqueue size: 3
+Elapsed 0.1 ms simulation in 8.308s real (total progress: 0.5000002499999999%).
+Eventqueue size: 7
+Elapsed 0.1 ms simulation in 3.252s real (total progress: 0.52500025%).
+Elapsed 0.1 ms simulation in 1.15s real (total progress: 0.55000025%).
+Elapsed 0.1 ms simulation in 0.477s real (total progress: 0.57500025%).
+Eventqueue size: 0
+Elapsed 0.1 ms simulation in 0.344s real (total progress: 0.60000025%).
+Elapsed 0.1 ms simulation in 0.047s real (total progress: 0.62500075%).
+Elapsed 0.1 ms simulation in 0.024s real (total progress: 0.6500002500000001%).
+Elapsed 0.1 ms simulation in 0.023s real (total progress: 0.67500075%).
+Elapsed 0.1 ms simulation in 0.012s real (total progress: 0.70000025%).
+Elapsed 0.1 ms simulation in 0.006s real (total progress: 0.7250015000000001%).
+Elapsed 0.1 ms simulation in 0.004s real (total progress: 0.7500024999999999%).
+Simulation finished (simulated 0.4s in a real-world time of 797.174s).

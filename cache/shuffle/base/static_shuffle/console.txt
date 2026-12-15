@@ -1,0 +1,3565 @@
+Copying file "./example/runs/shuffle/base/static_shuffle.properties" to run folder...
+Running command "cp ./example/runs/shuffle/base/static_shuffle.properties temp/shuffle/base/static_shuffle"...
+... command has been executed (any output is shown above).
+Copying file "example/topologies/custom/twostage_k64.topology" to run folder using new file name "original_topology.txt"...
+Running command "cp example/topologies/custom/twostage_k64.topology temp/shuffle/base/static_shuffle/original_topology.txt"...
+... command has been executed (any output is shown above).
+Extending topology file "example/topologies/custom/twostage_k64.topology" by adding 32 servers to each ToR.
+Writing to output topology file... done.
+Overriding property scenario_topology_file: "example/topologies/custom/twostage_k64.topology" (old) -> "temp/shuffle/base/static_shuffle/extended_topology.txt" (new).
+
+INFRASTRUCTURE
+==================
+Finished creating infrastructure.
+
+ROUTING STATE
+==================
+Calculating shortest path lengths... done.
+Populating ECMP forward routing tables... 9.981343283582088%... 19.962686567164177%... 29.94402985074627%... 39.92537313432835%... 49.906716417910445%... 59.88805970149254%... 69.86940298507463%... 79.8507462686567%... 89.8320895522388%... 99.81343283582089%... done.
+Finished routing state setup.
+
+TRAFFIC
+==================
+Refill: 0Index: 0
+Finished generating traffic flow starts.
+
+ACTUAL RUN
+==================
+Starting simulation (total time: 100000000ns);...
+Eventqueue size: 558
+Eventqueue size: 178
+Eventqueue size: 138
+Eventqueue size: 222
+Device:64,Time:29395,745.2672
+Eventqueue size: 876
+Eventqueue size: 800
+Eventqueue size: 245
+Eventqueue size: 869
+Eventqueue size: 779
+Eventqueue size: 996
+Device:0,Time:41360,5012.46
+Eventqueue size: 4
+Eventqueue size: 861
+Eventqueue size: 473
+Eventqueue size: 902
+Eventqueue size: 862
+Eventqueue size: 1364
+Eventqueue size: 84
+Eventqueue size: 1095
+Eventqueue size: 127
+Eventqueue size: 379
+Eventqueue size: 399
+Eventqueue size: 1240
+Eventqueue size: 737
+Eventqueue size: 833
+Eventqueue size: 877
+Eventqueue size: 1193
+Eventqueue size: 1124
+Eventqueue size: 1499
+Eventqueue size: 356
+Eventqueue size: 9
+Eventqueue size: 401
+Eventqueue size: 784
+Eventqueue size: 765
+Eventqueue size: 361
+Eventqueue size: 278
+Eventqueue size: 1115
+Eventqueue size: 1306
+Eventqueue size: 268
+Eventqueue size: 1313
+Eventqueue size: 923
+Eventqueue size: 712
+Elapsed 0.1 ms simulation in 219.7s real (total progress: 0.10000099999999999%).
+Eventqueue size: 533
+Eventqueue size: 12
+Eventqueue size: 348
+Eventqueue size: 1233
+Eventqueue size: 768
+Eventqueue size: 1272
+Eventqueue size: 792
+Eventqueue size: 969
+Eventqueue size: 1190
+Eventqueue size: 370
+Eventqueue size: 1427
+Eventqueue size: 1131
+Eventqueue size: 837
+Eventqueue size: 156
+Eventqueue size: 1055
+Eventqueue size: 817
+Device:64,Time:129395,6274.6963
+Eventqueue size: 266
+Eventqueue size: 716
+Eventqueue size: 652
+Eventqueue size: 1080
+Eventqueue size: 302
+Eventqueue size: 799
+Eventqueue size: 469
+Device:0,Time:141360,24644.555
+Eventqueue size: 1115
+Eventqueue size: 983
+Eventqueue size: 1017
+Eventqueue size: 445
+Eventqueue size: 666
+Eventqueue size: 1413
+Eventqueue size: 1482
+Eventqueue size: 216
+Eventqueue size: 659
+Eventqueue size: 978
+Eventqueue size: 492
+Eventqueue size: 1207
+Eventqueue size: 78
+Eventqueue size: 986
+Eventqueue size: 253
+Eventqueue size: 1347
+Eventqueue size: 1190
+Eventqueue size: 246
+Eventqueue size: 1071
+Eventqueue size: 595
+Eventqueue size: 1047
+Eventqueue size: 63
+Eventqueue size: 351
+Eventqueue size: 568
+Eventqueue size: 731
+Eventqueue size: 468
+Eventqueue size: 1278
+Eventqueue size: 756
+Eventqueue size: 391
+Eventqueue size: 379
+Eventqueue size: 893
+Eventqueue size: 1095
+Elapsed 0.1 ms simulation in 342.444s real (total progress: 0.20000099999999998%).
+Eventqueue size: 1242
+Eventqueue size: 203
+Eventqueue size: 607
+Eventqueue size: 198
+Eventqueue size: 1559
+Eventqueue size: 602
+Eventqueue size: 478
+Eventqueue size: 128
+Eventqueue size: 566
+Eventqueue size: 1367
+Eventqueue size: 1012
+Eventqueue size: 415
+Eventqueue size: 1125
+Eventqueue size: 559
+Eventqueue size: 1455
+Eventqueue size: 194
+Device:64,Time:229395,6162.231
+Eventqueue size: 261
+Eventqueue size: 645
+Eventqueue size: 1267
+Eventqueue size: 93
+Eventqueue size: 551
+Eventqueue size: 1460
+Device:0,Time:241360,24651.76
+Eventqueue size: 1201
+Eventqueue size: 247
+Eventqueue size: 359
+Eventqueue size: 120
+Eventqueue size: 702
+Eventqueue size: 996
+Eventqueue size: 1269
+Eventqueue size: 691
+Eventqueue size: 668
+Eventqueue size: 681
+Eventqueue size: 481
+Eventqueue size: 1038
+Eventqueue size: 64
+Eventqueue size: 506
+Eventqueue size: 1270
+Eventqueue size: 414
+Eventqueue size: 1470
+Eventqueue size: 354
+Eventqueue size: 143
+Eventqueue size: 155
+Eventqueue size: 9
+Eventqueue size: 599
+Eventqueue size: 230
+Eventqueue size: 384
+Eventqueue size: 24
+Eventqueue size: 916
+Eventqueue size: 1157
+Eventqueue size: 1434
+Eventqueue size: 428
+Eventqueue size: 1353
+Eventqueue size: 1471
+Eventqueue size: 512
+Elapsed 0.1 ms simulation in 334.279s real (total progress: 0.300001%).
+Eventqueue size: 1017
+Eventqueue size: 1198
+Eventqueue size: 422
+Eventqueue size: 204
+Eventqueue size: 1057
+Eventqueue size: 856
+Eventqueue size: 694
+Eventqueue size: 1077
+Eventqueue size: 1271
+Eventqueue size: 105
+Eventqueue size: 1466
+Eventqueue size: 28
+Eventqueue size: 416
+Eventqueue size: 1479
+Eventqueue size: 1539
+Eventqueue size: 404
+Device:64,Time:329395,5900.222
+Eventqueue size: 1097
+Eventqueue size: 1443
+Eventqueue size: 755
+Eventqueue size: 426
+Eventqueue size: 36
+Eventqueue size: 1174
+Device:0,Time:341360,24700.254
+Eventqueue size: 628
+Eventqueue size: 1159
+Eventqueue size: 50
+Eventqueue size: 1351
+Eventqueue size: 468
+Eventqueue size: 1303
+Eventqueue size: 1318
+Eventqueue size: 372
+Eventqueue size: 547
+Eventqueue size: 7
+Eventqueue size: 647
+Eventqueue size: 776
+Eventqueue size: 1079
+Eventqueue size: 433
+Eventqueue size: 185
+Eventqueue size: 1032
+Eventqueue size: 1165
+Eventqueue size: 97
+Eventqueue size: 38
+Eventqueue size: 978
+Eventqueue size: 1406
+Eventqueue size: 1445
+Eventqueue size: 400
+Eventqueue size: 185
+Eventqueue size: 80
+Eventqueue size: 1559
+Eventqueue size: 1024
+Eventqueue size: 999
+Eventqueue size: 383
+Eventqueue size: 1395
+Eventqueue size: 1047
+Eventqueue size: 388
+Elapsed 0.1 ms simulation in 347.176s real (total progress: 0.400001%).
+Eventqueue size: 1340
+Eventqueue size: 539
+Eventqueue size: 500
+Eventqueue size: 1242
+Eventqueue size: 376
+Eventqueue size: 204
+Eventqueue size: 1187
+Eventqueue size: 1007
+Eventqueue size: 328
+Eventqueue size: 1099
+Eventqueue size: 994
+Eventqueue size: 970
+Eventqueue size: 355
+Eventqueue size: 1337
+Eventqueue size: 106
+Eventqueue size: 251
+Device:64,Time:429395,6093.5503
+Eventqueue size: 1106
+Eventqueue size: 1008
+Eventqueue size: 1007
+Eventqueue size: 791
+Eventqueue size: 1055
+Eventqueue size: 1327
+Device:0,Time:441360,24438.988
+Eventqueue size: 720
+Eventqueue size: 641
+Eventqueue size: 528
+Eventqueue size: 295
+Eventqueue size: 1494
+Eventqueue size: 797
+Eventqueue size: 227
+Eventqueue size: 789
+Eventqueue size: 452
+Eventqueue size: 1214
+Eventqueue size: 1199
+Eventqueue size: 656
+Eventqueue size: 762
+Eventqueue size: 236
+Eventqueue size: 431
+Eventqueue size: 717
+Eventqueue size: 1223
+Eventqueue size: 926
+Eventqueue size: 743
+Eventqueue size: 275
+Eventqueue size: 158
+Eventqueue size: 939
+Eventqueue size: 1082
+Eventqueue size: 439
+Eventqueue size: 1067
+Eventqueue size: 36
+Eventqueue size: 1268
+Eventqueue size: 161
+Eventqueue size: 25
+Eventqueue size: 1213
+Eventqueue size: 1254
+Eventqueue size: 434
+Elapsed 0.1 ms simulation in 352.097s real (total progress: 0.500001%).
+Eventqueue size: 178
+Eventqueue size: 292
+Eventqueue size: 608
+Eventqueue size: 194
+Eventqueue size: 855
+Eventqueue size: 959
+Eventqueue size: 1297
+Eventqueue size: 1123
+Eventqueue size: 105
+Eventqueue size: 1103
+Eventqueue size: 252
+Eventqueue size: 422
+Eventqueue size: 1082
+Eventqueue size: 1303
+Eventqueue size: 219
+Eventqueue size: 155
+Device:64,Time:529395,6096.721
+Eventqueue size: 742
+Eventqueue size: 850
+Eventqueue size: 907
+Eventqueue size: 532
+Eventqueue size: 1163
+Eventqueue size: 973
+Device:0,Time:541360,24424.336
+Eventqueue size: 784
+Eventqueue size: 1019
+Eventqueue size: 665
+Eventqueue size: 16
+Eventqueue size: 1125
+Eventqueue size: 520
+Eventqueue size: 965
+Eventqueue size: 640
+Eventqueue size: 1318
+Eventqueue size: 313
+Eventqueue size: 1131
+Eventqueue size: 1250
+Eventqueue size: 1269
+Eventqueue size: 869
+Eventqueue size: 1463
+Eventqueue size: 483
+Eventqueue size: 478
+Eventqueue size: 899
+Eventqueue size: 462
+Eventqueue size: 1061
+Eventqueue size: 364
+Eventqueue size: 715
+Eventqueue size: 1031
+Eventqueue size: 850
+Eventqueue size: 262
+Eventqueue size: 1189
+Eventqueue size: 155
+Eventqueue size: 1195
+Eventqueue size: 1156
+Eventqueue size: 30
+Eventqueue size: 571
+Eventqueue size: 237
+Elapsed 0.1 ms simulation in 361.709s real (total progress: 0.600001%).
+Eventqueue size: 89
+Eventqueue size: 699
+Eventqueue size: 997
+Eventqueue size: 42
+Eventqueue size: 483
+Eventqueue size: 823
+Eventqueue size: 794
+Eventqueue size: 964
+Eventqueue size: 87
+Eventqueue size: 347
+Eventqueue size: 603
+Eventqueue size: 14
+Eventqueue size: 1008
+Eventqueue size: 271
+Eventqueue size: 1130
+Eventqueue size: 1042
+Device:64,Time:629395,6548.1235
+Eventqueue size: 994
+Eventqueue size: 882
+Eventqueue size: 1250
+Eventqueue size: 1058
+Eventqueue size: 1275
+Eventqueue size: 15
+Device:0,Time:641360,23740.283
+Eventqueue size: 1206
+Eventqueue size: 285
+Eventqueue size: 8
+Eventqueue size: 951
+Eventqueue size: 603
+Eventqueue size: 1012
+Eventqueue size: 68
+Eventqueue size: 1287
+Eventqueue size: 292
+Eventqueue size: 966
+Eventqueue size: 366
+Eventqueue size: 1302
+Eventqueue size: 1268
+Eventqueue size: 858
+Eventqueue size: 688
+Eventqueue size: 150
+Eventqueue size: 330
+Eventqueue size: 178
+Eventqueue size: 464
+Eventqueue size: 456
+Eventqueue size: 20
+Eventqueue size: 869
+Eventqueue size: 47
+Eventqueue size: 23
+Eventqueue size: 424
+Eventqueue size: 76
+Eventqueue size: 658
+Eventqueue size: 533
+Eventqueue size: 689
+Eventqueue size: 1431
+Eventqueue size: 877
+Elapsed 0.1 ms simulation in 360.476s real (total progress: 0.700001%).
+Eventqueue size: 702
+Eventqueue size: 1180
+Eventqueue size: 1254
+Eventqueue size: 11
+Eventqueue size: 193
+Eventqueue size: 91
+Eventqueue size: 1274
+Eventqueue size: 1064
+Eventqueue size: 1147
+Eventqueue size: 233
+Eventqueue size: 983
+Eventqueue size: 803
+Eventqueue size: 816
+Eventqueue size: 999
+Eventqueue size: 776
+Eventqueue size: 95
+Device:64,Time:729395,6433.5547
+Eventqueue size: 514
+Eventqueue size: 391
+Eventqueue size: 538
+Eventqueue size: 449
+Eventqueue size: 998
+Eventqueue size: 1083
+Device:0,Time:741360,23457.896
+Eventqueue size: 58
+Eventqueue size: 1096
+Eventqueue size: 474
+Eventqueue size: 486
+Eventqueue size: 363
+Eventqueue size: 1219
+Eventqueue size: 174
+Eventqueue size: 529
+Eventqueue size: 410
+Eventqueue size: 1408
+Eventqueue size: 636
+Eventqueue size: 56
+Eventqueue size: 405
+Eventqueue size: 21
+Eventqueue size: 351
+Eventqueue size: 467
+Eventqueue size: 367
+Eventqueue size: 1255
+Eventqueue size: 882
+Eventqueue size: 470
+Eventqueue size: 1005
+Eventqueue size: 1057
+Eventqueue size: 397
+Eventqueue size: 316
+Eventqueue size: 1077
+Eventqueue size: 331
+Eventqueue size: 1215
+Eventqueue size: 1044
+Eventqueue size: 640
+Elapsed 0.1 ms simulation in 345.614s real (total progress: 0.800001%).
+Eventqueue size: 593
+Eventqueue size: 1313
+Eventqueue size: 166
+Eventqueue size: 825
+Eventqueue size: 204
+Eventqueue size: 127
+Eventqueue size: 1101
+Eventqueue size: 8
+Eventqueue size: 309
+Eventqueue size: 542
+Eventqueue size: 759
+Eventqueue size: 182
+Eventqueue size: 363
+Eventqueue size: 86
+Device:64,Time:829395,5884.4756
+Eventqueue size: 262
+Eventqueue size: 921
+Eventqueue size: 1291
+Eventqueue size: 92
+Eventqueue size: 73
+Eventqueue size: 264
+Device:0,Time:841360,21545.674
+Eventqueue size: 649
+Eventqueue size: 494
+Eventqueue size: 1046
+Eventqueue size: 30
+Eventqueue size: 92
+Eventqueue size: 901
+Eventqueue size: 493
+Eventqueue size: 548
+Eventqueue size: 443
+Eventqueue size: 196
+Eventqueue size: 268
+Eventqueue size: 1120
+Eventqueue size: 47
+Eventqueue size: 313
+Eventqueue size: 1067
+Eventqueue size: 547
+Eventqueue size: 494
+Eventqueue size: 1117
+Eventqueue size: 990
+Eventqueue size: 1191
+Eventqueue size: 37
+Eventqueue size: 346
+Eventqueue size: 742
+Eventqueue size: 803
+Eventqueue size: 296
+Elapsed 0.1 ms simulation in 306.543s real (total progress: 0.9000009999999999%).
+Eventqueue size: 77
+Eventqueue size: 300
+Eventqueue size: 202
+Eventqueue size: 662
+Eventqueue size: 818
+Eventqueue size: 750
+Eventqueue size: 802
+Eventqueue size: 836
+Eventqueue size: 95
+Eventqueue size: 703
+Eventqueue size: 745
+Device:64,Time:929395,5769.3457
+Eventqueue size: 140
+Eventqueue size: 893
+Eventqueue size: 425
+Eventqueue size: 30
+Device:0,Time:941360,16803.203
+Eventqueue size: 888
+Eventqueue size: 759
+Eventqueue size: 304
+Eventqueue size: 563
+Eventqueue size: 173
+Eventqueue size: 132
+Eventqueue size: 363
+Eventqueue size: 682
+Eventqueue size: 150
+Eventqueue size: 522
+Eventqueue size: 248
+Eventqueue size: 662
+Eventqueue size: 430
+Eventqueue size: 669
+Eventqueue size: 195
+Eventqueue size: 404
+Eventqueue size: 125
+Eventqueue size: 569
+Elapsed 0.1 ms simulation in 220.648s real (total progress: 1.000001%).
+Eventqueue size: 466
+Eventqueue size: 536
+Eventqueue size: 637
+Eventqueue size: 391
+Eventqueue size: 286
+Eventqueue size: 613
+Eventqueue size: 173
+Device:64,Time:1029395,4232.6265
+Eventqueue size: 335
+Eventqueue size: 387
+Eventqueue size: 145
+Device:0,Time:1041360,11617.537
+Eventqueue size: 142
+Eventqueue size: 58
+Eventqueue size: 256
+Eventqueue size: 300
+Eventqueue size: 178
+Eventqueue size: 316
+Eventqueue size: 345
+Eventqueue size: 87
+Eventqueue size: 92
+Eventqueue size: 18
+Eventqueue size: 109
+Elapsed 0.1 ms simulation in 135.944s real (total progress: 1.100001%).
+Eventqueue size: 319
+Eventqueue size: 22
+Eventqueue size: 341
+Eventqueue size: 346
+Device:64,Time:1129395,2287.2908
+Eventqueue size: 24
+Eventqueue size: 77
+Device:0,Time:1141360,7507.5547
+Eventqueue size: 248
+Eventqueue size: 200
+Eventqueue size: 107
+Eventqueue size: 30
+Eventqueue size: 23
+Eventqueue size: 203
+Elapsed 0.1 ms simulation in 60.598s real (total progress: 1.200001%).
+Eventqueue size: 205
+Eventqueue size: 36
+Device:64,Time:1229395,517.542
+Eventqueue size: 129
+Device:0,Time:1241360,5903.668
+Eventqueue size: 53
+Eventqueue size: 31
+Eventqueue size: 41
+Elapsed 0.1 ms simulation in 19.72s real (total progress: 1.300001%).
+Eventqueue size: 10
+Device:64,Time:1329395,94.11616
+Device:0,Time:1341360,4417.97
+Eventqueue size: 54
+Elapsed 0.1 ms simulation in 5.407s real (total progress: 1.400001%).
+Device:64,Time:1429395,0.0
+Device:0,Time:1441360,3895.3901
+Eventqueue size: 20
+Elapsed 0.1 ms simulation in 1.609s real (total progress: 1.500001%).
+Device:64,Time:1529395,0.0
+Device:0,Time:1541360,2688.3284
+Elapsed 0.1 ms simulation in 0.415s real (total progress: 1.6000009999999998%).
+Device:64,Time:1629395,0.0
+Device:0,Time:1641360,683.5352
+Elapsed 0.1 ms simulation in 0.195s real (total progress: 1.700002%).
+Device:64,Time:1729395,0.0
+Device:0,Time:1741360,0.0
+Elapsed 0.1 ms simulation in 0.063s real (total progress: 1.800004%).
+Device:64,Time:1829395,0.0
+Device:0,Time:1841360,0.0
+Elapsed 0.1 ms simulation in 0.004s real (total progress: 1.900015%).
+Device:64,Time:1929395,0.0
+Device:0,Time:1941360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 2.0000150000000003%).
+Device:64,Time:2029395,0.0
+Device:0,Time:2041360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 2.100015%).
+Device:64,Time:2129395,0.0
+Device:0,Time:2141360,0.0
+Elapsed 0.1 ms simulation in 0.002s real (total progress: 2.200015%).
+Device:64,Time:2229395,0.0
+Device:0,Time:2241360,0.0
+Elapsed 0.1 ms simulation in 0.002s real (total progress: 2.300015%).
+Device:64,Time:2329395,0.0
+Device:0,Time:2341360,0.0
+Elapsed 0.1 ms simulation in 0.002s real (total progress: 2.4000150000000002%).
+Device:64,Time:2429395,0.0
+Device:0,Time:2441360,0.0
+Elapsed 0.1 ms simulation in 0.003s real (total progress: 2.500015%).
+Device:64,Time:2529395,0.0
+Device:0,Time:2541360,0.0
+Elapsed 0.1 ms simulation in 0.002s real (total progress: 2.600015%).
+Device:64,Time:2629395,0.0
+Device:0,Time:2641360,0.0
+Elapsed 0.1 ms simulation in 0.003s real (total progress: 2.700015%).
+Device:64,Time:2729395,0.0
+Device:0,Time:2741360,0.0
+Elapsed 0.1 ms simulation in 0.003s real (total progress: 2.800015%).
+Device:64,Time:2829395,0.0
+Device:0,Time:2841360,0.0
+Elapsed 0.1 ms simulation in 0.002s real (total progress: 2.900015%).
+Device:64,Time:2929395,0.0
+Device:0,Time:2941360,0.0
+Elapsed 0.1 ms simulation in 0.002s real (total progress: 3.000015%).
+Device:64,Time:3029395,0.0
+Device:0,Time:3041360,0.0
+Elapsed 0.1 ms simulation in 0.003s real (total progress: 3.100015%).
+Device:64,Time:3129395,0.0
+Device:0,Time:3141360,0.0
+Elapsed 0.1 ms simulation in 0.002s real (total progress: 3.2000149999999996%).
+Device:64,Time:3229395,0.0
+Device:0,Time:3241360,0.0
+Elapsed 0.1 ms simulation in 0.003s real (total progress: 3.3000149999999997%).
+Device:64,Time:3329395,0.0
+Device:0,Time:3341360,0.0
+Elapsed 0.1 ms simulation in 0.003s real (total progress: 3.400015%).
+Device:64,Time:3429395,0.0
+Device:0,Time:3441360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 3.500015%).
+Device:64,Time:3529395,0.0
+Device:0,Time:3541360,0.0
+Elapsed 0.1 ms simulation in 0.003s real (total progress: 3.600015%).
+Device:64,Time:3629395,0.0
+Device:0,Time:3641360,0.0
+Elapsed 0.1 ms simulation in 0.002s real (total progress: 3.700015%).
+Device:64,Time:3729395,0.0
+Device:0,Time:3741360,0.0
+Elapsed 0.1 ms simulation in 0.003s real (total progress: 3.800015%).
+Device:64,Time:3829395,0.0
+Device:0,Time:3841360,0.0
+Elapsed 0.1 ms simulation in 0.003s real (total progress: 3.900015%).
+Device:64,Time:3929395,0.0
+Device:0,Time:3941360,0.0
+Elapsed 0.1 ms simulation in 0.002s real (total progress: 4.000014999999999%).
+Device:64,Time:4029395,0.0
+Device:0,Time:4041360,0.0
+Elapsed 0.1 ms simulation in 0.003s real (total progress: 4.100015%).
+Device:64,Time:4129395,0.0
+Device:0,Time:4141360,0.0
+Elapsed 0.1 ms simulation in 0.003s real (total progress: 4.200015%).
+Device:64,Time:4229395,0.0
+Device:0,Time:4241360,0.0
+Elapsed 0.1 ms simulation in 0.002s real (total progress: 4.300015%).
+Device:64,Time:4329395,0.0
+Device:0,Time:4341360,0.0
+Elapsed 0.1 ms simulation in 0.003s real (total progress: 4.400015%).
+Device:64,Time:4429395,0.0
+Device:0,Time:4441360,0.0
+Elapsed 0.1 ms simulation in 0.002s real (total progress: 4.500015%).
+Device:64,Time:4529395,0.0
+Device:0,Time:4541360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 4.600015%).
+Device:64,Time:4629395,0.0
+Device:0,Time:4641360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 4.700015%).
+Device:64,Time:4729395,0.0
+Device:0,Time:4741360,0.0
+Elapsed 0.1 ms simulation in 0.003s real (total progress: 4.800015%).
+Device:64,Time:4829395,0.0
+Device:0,Time:4841360,0.0
+Elapsed 0.1 ms simulation in 0.002s real (total progress: 4.900015%).
+Device:64,Time:4929395,0.0
+Device:0,Time:4941360,0.0
+Elapsed 0.1 ms simulation in 0.003s real (total progress: 5.000015%).
+Device:64,Time:5029395,0.0
+Device:0,Time:5041360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 5.100015%).
+Device:64,Time:5129395,0.0
+Device:0,Time:5141360,0.0
+Elapsed 0.1 ms simulation in 0.003s real (total progress: 5.2000150000000005%).
+Device:64,Time:5229395,0.0
+Device:0,Time:5241360,0.0
+Elapsed 0.1 ms simulation in 0.003s real (total progress: 5.300015%).
+Device:64,Time:5329395,0.0
+Device:0,Time:5341360,0.0
+Elapsed 0.1 ms simulation in 0.003s real (total progress: 5.400015%).
+Device:64,Time:5429395,0.0
+Device:0,Time:5441360,0.0
+Elapsed 0.1 ms simulation in 0.002s real (total progress: 5.500014999999999%).
+Device:64,Time:5529395,0.0
+Device:0,Time:5541360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 5.600015%).
+Device:64,Time:5629395,0.0
+Device:0,Time:5641360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 5.700015%).
+Device:64,Time:5729395,0.0
+Device:0,Time:5741360,0.0
+Elapsed 0.1 ms simulation in 0.002s real (total progress: 5.800015%).
+Device:64,Time:5829395,0.0
+Device:0,Time:5841360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 5.900015%).
+Device:64,Time:5929395,0.0
+Device:0,Time:5941360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 6.000015%).
+Device:64,Time:6029395,0.0
+Device:0,Time:6041360,0.0
+Elapsed 0.1 ms simulation in 0.002s real (total progress: 6.100015%).
+Device:64,Time:6129395,0.0
+Device:0,Time:6141360,0.0
+Elapsed 0.1 ms simulation in 0.002s real (total progress: 6.200015%).
+Device:64,Time:6229395,0.0
+Device:0,Time:6241360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 6.300015%).
+Device:64,Time:6329395,0.0
+Device:0,Time:6341360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 6.400015000000001%).
+Device:64,Time:6429395,0.0
+Device:0,Time:6441360,0.0
+Elapsed 0.1 ms simulation in 0.002s real (total progress: 6.500015%).
+Device:64,Time:6529395,0.0
+Device:0,Time:6541360,0.0
+Elapsed 0.1 ms simulation in 0.002s real (total progress: 6.600014999999999%).
+Device:64,Time:6629395,0.0
+Device:0,Time:6641360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 6.700015%).
+Device:64,Time:6729395,0.0
+Device:0,Time:6741360,0.0
+Elapsed 0.1 ms simulation in 0.003s real (total progress: 6.800014999999999%).
+Device:64,Time:6829395,0.0
+Device:0,Time:6841360,0.0
+Elapsed 0.1 ms simulation in 0.002s real (total progress: 6.900015%).
+Device:64,Time:6929395,0.0
+Device:0,Time:6941360,0.0
+Elapsed 0.1 ms simulation in 0.003s real (total progress: 7.000014999999999%).
+Device:64,Time:7029395,0.0
+Device:0,Time:7041360,0.0
+Elapsed 0.1 ms simulation in 0.003s real (total progress: 7.100015%).
+Device:64,Time:7129395,0.0
+Device:0,Time:7141360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 7.200015%).
+Device:64,Time:7229395,0.0
+Device:0,Time:7241360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 7.300015%).
+Device:64,Time:7329395,0.0
+Device:0,Time:7341360,0.0
+Elapsed 0.1 ms simulation in 0.002s real (total progress: 7.400015%).
+Device:64,Time:7429395,0.0
+Device:0,Time:7441360,0.0
+Elapsed 0.1 ms simulation in 0.003s real (total progress: 7.500015%).
+Device:64,Time:7529395,0.0
+Device:0,Time:7541360,0.0
+Elapsed 0.1 ms simulation in 0.002s real (total progress: 7.600015%).
+Device:64,Time:7629395,0.0
+Device:0,Time:7641360,0.0
+Elapsed 0.1 ms simulation in 0.002s real (total progress: 7.7000150000000005%).
+Device:64,Time:7729395,0.0
+Device:0,Time:7741360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 7.800015%).
+Device:64,Time:7829395,0.0
+Device:0,Time:7841360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 7.900015000000001%).
+Device:64,Time:7929395,0.0
+Device:0,Time:7941360,0.0
+Elapsed 0.1 ms simulation in 0.002s real (total progress: 8.000015000000001%).
+Device:64,Time:8029395,0.0
+Eventqueue size: 0
+Device:0,Time:8041360,0.0
+Elapsed 0.1 ms simulation in 0.139s real (total progress: 8.100015%).
+Device:64,Time:8129395,0.0
+Device:0,Time:8141360,0.0
+Elapsed 0.1 ms simulation in 0.002s real (total progress: 8.200014999999999%).
+Device:64,Time:8229395,0.0
+Device:0,Time:8241360,0.0
+Elapsed 0.1 ms simulation in 0.002s real (total progress: 8.300015%).
+Device:64,Time:8329395,0.0
+Device:0,Time:8341360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 8.400015%).
+Device:64,Time:8429395,0.0
+Device:0,Time:8441360,0.0
+Elapsed 0.1 ms simulation in 0.002s real (total progress: 8.500015%).
+Device:64,Time:8529395,0.0
+Device:0,Time:8541360,0.0
+Elapsed 0.1 ms simulation in 0.002s real (total progress: 8.600014999999999%).
+Device:64,Time:8629395,0.0
+Device:0,Time:8641360,0.0
+Elapsed 0.1 ms simulation in 0.002s real (total progress: 8.700015%).
+Device:64,Time:8729395,0.0
+Device:0,Time:8741360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 8.800015%).
+Device:64,Time:8829395,0.0
+Device:0,Time:8841360,0.0
+Elapsed 0.1 ms simulation in 0.002s real (total progress: 8.900015%).
+Device:64,Time:8929395,0.0
+Device:0,Time:8941360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 9.000015%).
+Device:64,Time:9029395,0.0
+Device:0,Time:9041360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 9.100015%).
+Device:64,Time:9129395,0.0
+Device:0,Time:9141360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 9.200015%).
+Device:64,Time:9229395,0.0
+Device:0,Time:9241360,0.0
+Elapsed 0.1 ms simulation in 0.002s real (total progress: 9.300015%).
+Device:64,Time:9329395,0.0
+Device:0,Time:9341360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 9.400015%).
+Device:64,Time:9429395,0.0
+Device:0,Time:9441360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 9.500015000000001%).
+Device:64,Time:9529395,0.0
+Device:0,Time:9541360,0.0
+Elapsed 0.1 ms simulation in 0.003s real (total progress: 9.600015%).
+Device:64,Time:9629395,0.0
+Device:0,Time:9641360,0.0
+Elapsed 0.1 ms simulation in 0.003s real (total progress: 9.700014999999999%).
+Device:64,Time:9729395,0.0
+Device:0,Time:9741360,0.0
+Elapsed 0.1 ms simulation in 0.003s real (total progress: 9.800015%).
+Device:64,Time:9829395,0.0
+Device:0,Time:9841360,0.0
+Elapsed 0.1 ms simulation in 0.002s real (total progress: 9.900015%).
+Device:64,Time:9929395,0.0
+Device:0,Time:9941360,0.0
+Elapsed 0.1 ms simulation in 0.003s real (total progress: 10.000015%).
+Device:64,Time:10029395,0.0
+Device:0,Time:10041360,0.0
+Elapsed 0.1 ms simulation in 0.003s real (total progress: 10.100014999999999%).
+Device:64,Time:10129395,0.0
+Device:0,Time:10141360,0.0
+Elapsed 0.1 ms simulation in 0.002s real (total progress: 10.200015%).
+Device:64,Time:10229395,0.0
+Device:0,Time:10241360,0.0
+Elapsed 0.1 ms simulation in 0.002s real (total progress: 10.300015%).
+Device:64,Time:10329395,0.0
+Device:0,Time:10341360,0.0
+Elapsed 0.1 ms simulation in 0.002s real (total progress: 10.400015%).
+Device:64,Time:10429395,0.0
+Device:0,Time:10441360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 10.500015%).
+Device:64,Time:10529395,0.0
+Device:0,Time:10541360,0.0
+Elapsed 0.1 ms simulation in 0.002s real (total progress: 10.600015%).
+Device:64,Time:10629395,0.0
+Device:0,Time:10641360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 10.700015%).
+Device:64,Time:10729395,0.0
+Device:0,Time:10741360,0.0
+Elapsed 0.1 ms simulation in 0.004s real (total progress: 10.800015%).
+Device:64,Time:10829395,0.0
+Device:0,Time:10841360,0.0
+Elapsed 0.1 ms simulation in 0.003s real (total progress: 10.900015%).
+Device:64,Time:10929395,0.0
+Device:0,Time:10941360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 11.000015000000001%).
+Device:64,Time:11029395,0.0
+Device:0,Time:11041360,0.0
+Elapsed 0.1 ms simulation in 0.002s real (total progress: 11.100015%).
+Device:64,Time:11129395,0.0
+Device:0,Time:11141360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 11.200015%).
+Device:64,Time:11229395,0.0
+Device:0,Time:11241360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 11.300015%).
+Device:64,Time:11329395,0.0
+Device:0,Time:11341360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 11.400015%).
+Device:64,Time:11429395,0.0
+Device:0,Time:11441360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 11.500015%).
+Device:64,Time:11529395,0.0
+Device:0,Time:11541360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 11.600014999999999%).
+Device:64,Time:11629395,0.0
+Device:0,Time:11641360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 11.700015%).
+Device:64,Time:11729395,0.0
+Device:0,Time:11741360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 11.800015%).
+Device:64,Time:11829395,0.0
+Device:0,Time:11841360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 11.900015%).
+Device:64,Time:11929395,0.0
+Device:0,Time:11941360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 12.000015%).
+Device:64,Time:12029395,0.0
+Device:0,Time:12041360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 12.100015%).
+Device:64,Time:12129395,0.0
+Device:0,Time:12141360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 12.200015%).
+Device:64,Time:12229395,0.0
+Device:0,Time:12241360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 12.300015%).
+Device:64,Time:12329395,0.0
+Device:0,Time:12341360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 12.400015%).
+Device:64,Time:12429395,0.0
+Device:0,Time:12441360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 12.500015000000001%).
+Device:64,Time:12529395,0.0
+Device:0,Time:12541360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 12.600015%).
+Device:64,Time:12629395,0.0
+Device:0,Time:12641360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 12.700015%).
+Device:64,Time:12729395,0.0
+Device:0,Time:12741360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 12.800015%).
+Device:64,Time:12829395,0.0
+Device:0,Time:12841360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 12.900015000000002%).
+Device:64,Time:12929395,0.0
+Device:0,Time:12941360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 13.000015000000001%).
+Device:64,Time:13029395,0.0
+Device:0,Time:13041360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 13.100015%).
+Device:64,Time:13129395,0.0
+Device:0,Time:13141360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 13.200015%).
+Device:64,Time:13229395,0.0
+Device:0,Time:13241360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 13.300015000000002%).
+Device:64,Time:13329395,0.0
+Device:0,Time:13341360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 13.400015000000002%).
+Device:64,Time:13429395,0.0
+Device:0,Time:13441360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 13.500015000000001%).
+Device:64,Time:13529395,0.0
+Device:0,Time:13541360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 13.600014999999999%).
+Device:64,Time:13629395,0.0
+Device:0,Time:13641360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 13.700014999999999%).
+Device:64,Time:13729395,0.0
+Device:0,Time:13741360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 13.800014999999998%).
+Device:64,Time:13829395,0.0
+Device:0,Time:13841360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 13.900015%).
+Device:64,Time:13929395,0.0
+Device:0,Time:13941360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 14.000015%).
+Device:64,Time:14029395,0.0
+Device:0,Time:14041360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 14.100014999999999%).
+Device:64,Time:14129395,0.0
+Device:0,Time:14141360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 14.200014999999999%).
+Device:64,Time:14229395,0.0
+Device:0,Time:14241360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 14.300014999999998%).
+Device:64,Time:14329395,0.0
+Device:0,Time:14341360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 14.400015%).
+Device:64,Time:14429395,0.0
+Device:0,Time:14441360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 14.500015%).
+Device:64,Time:14529395,0.0
+Device:0,Time:14541360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 14.600014999999999%).
+Device:64,Time:14629395,0.0
+Device:0,Time:14641360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 14.700015%).
+Device:64,Time:14729395,0.0
+Device:0,Time:14741360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 14.800015%).
+Device:64,Time:14829395,0.0
+Device:0,Time:14841360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 14.900015%).
+Device:64,Time:14929395,0.0
+Device:0,Time:14941360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 15.000015%).
+Device:64,Time:15029395,0.0
+Device:0,Time:15041360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 15.100014999999999%).
+Device:64,Time:15129395,0.0
+Device:0,Time:15141360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 15.200015%).
+Device:64,Time:15229395,0.0
+Device:0,Time:15241360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 15.300015%).
+Device:64,Time:15329395,0.0
+Device:0,Time:15341360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 15.400015%).
+Device:64,Time:15429395,0.0
+Device:0,Time:15441360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 15.500015000000001%).
+Device:64,Time:15529395,0.0
+Device:0,Time:15541360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 15.600015%).
+Device:64,Time:15629395,0.0
+Device:0,Time:15641360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 15.700015%).
+Device:64,Time:15729395,0.0
+Device:0,Time:15741360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 15.800015%).
+Device:64,Time:15829395,0.0
+Device:0,Time:15841360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 15.900015%).
+Device:64,Time:15929395,0.0
+Device:0,Time:15941360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 16.000015%).
+Device:64,Time:16029395,0.0
+Device:0,Time:16041360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 16.100015%).
+Device:64,Time:16129395,0.0
+Device:0,Time:16141360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 16.200015%).
+Device:64,Time:16229395,0.0
+Device:0,Time:16241360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 16.300015000000002%).
+Device:64,Time:16329395,0.0
+Device:0,Time:16341360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 16.400015%).
+Device:64,Time:16429395,0.0
+Device:0,Time:16441360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 16.500015%).
+Device:64,Time:16529395,0.0
+Device:0,Time:16541360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 16.600015000000003%).
+Device:64,Time:16629395,0.0
+Device:0,Time:16641360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 16.700015%).
+Device:64,Time:16729395,0.0
+Device:0,Time:16741360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 16.800015%).
+Device:64,Time:16829395,0.0
+Device:0,Time:16841360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 16.900015%).
+Device:64,Time:16929395,0.0
+Device:0,Time:16941360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 17.000014999999998%).
+Device:64,Time:17029395,0.0
+Device:0,Time:17041360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 17.100015%).
+Device:64,Time:17129395,0.0
+Device:0,Time:17141360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 17.200015%).
+Device:64,Time:17229395,0.0
+Device:0,Time:17241360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 17.300015%).
+Device:64,Time:17329395,0.0
+Device:0,Time:17341360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 17.400015%).
+Device:64,Time:17429395,0.0
+Device:0,Time:17441360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 17.500014999999998%).
+Device:64,Time:17529395,0.0
+Device:0,Time:17541360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 17.600015%).
+Device:64,Time:17629395,0.0
+Device:0,Time:17641360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 17.700015%).
+Device:64,Time:17729395,0.0
+Device:0,Time:17741360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 17.800015%).
+Device:64,Time:17829395,0.0
+Device:0,Time:17841360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 17.900015%).
+Device:64,Time:17929395,0.0
+Device:0,Time:17941360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 18.000015%).
+Device:64,Time:18029395,0.0
+Device:0,Time:18041360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 18.100015%).
+Device:64,Time:18129395,0.0
+Device:0,Time:18141360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 18.200015%).
+Device:64,Time:18229395,0.0
+Device:0,Time:18241360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 18.300015%).
+Device:64,Time:18329395,0.0
+Device:0,Time:18341360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 18.400015%).
+Device:64,Time:18429395,0.0
+Device:0,Time:18441360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 18.500015%).
+Device:64,Time:18529395,0.0
+Device:0,Time:18541360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 18.600015%).
+Device:64,Time:18629395,0.0
+Device:0,Time:18641360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 18.700015%).
+Device:64,Time:18729395,0.0
+Device:0,Time:18741360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 18.800015000000002%).
+Device:64,Time:18829395,0.0
+Device:0,Time:18841360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 18.900015%).
+Device:64,Time:18929395,0.0
+Device:0,Time:18941360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 19.000015%).
+Device:64,Time:19029395,0.0
+Device:0,Time:19041360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 19.100015%).
+Device:64,Time:19129395,0.0
+Device:0,Time:19141360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 19.200015%).
+Device:64,Time:19229395,0.0
+Device:0,Time:19241360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 19.300015000000002%).
+Device:64,Time:19329395,0.0
+Device:0,Time:19341360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 19.400015%).
+Device:64,Time:19429395,0.0
+Device:0,Time:19441360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 19.500015%).
+Device:64,Time:19529395,0.0
+Device:0,Time:19541360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 19.600015000000003%).
+Device:64,Time:19629395,0.0
+Device:0,Time:19641360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 19.700015%).
+Device:64,Time:19729395,0.0
+Device:0,Time:19741360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 19.800015000000002%).
+Device:64,Time:19829395,0.0
+Device:0,Time:19841360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 19.900015%).
+Device:64,Time:19929395,0.0
+Device:0,Time:19941360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 20.000014999999998%).
+Device:64,Time:20029395,0.0
+Device:0,Time:20041360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 20.100015%).
+Device:64,Time:20129395,0.0
+Device:0,Time:20141360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 20.200015%).
+Device:64,Time:20229395,0.0
+Device:0,Time:20241360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 20.300015%).
+Device:64,Time:20329395,0.0
+Device:0,Time:20341360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 20.400015%).
+Device:64,Time:20429395,0.0
+Device:0,Time:20441360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 20.500014999999998%).
+Device:64,Time:20529395,0.0
+Device:0,Time:20541360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 20.600015%).
+Device:64,Time:20629395,0.0
+Device:0,Time:20641360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 20.700015%).
+Device:64,Time:20729395,0.0
+Device:0,Time:20741360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 20.800015%).
+Device:64,Time:20829395,0.0
+Device:0,Time:20841360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 20.900015%).
+Device:64,Time:20929395,0.0
+Device:0,Time:20941360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 21.000015%).
+Device:64,Time:21029395,0.0
+Device:0,Time:21041360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 21.100015%).
+Device:64,Time:21129395,0.0
+Device:0,Time:21141360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 21.200015%).
+Device:64,Time:21229395,0.0
+Device:0,Time:21241360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 21.300015%).
+Device:64,Time:21329395,0.0
+Device:0,Time:21341360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 21.400015%).
+Device:64,Time:21429395,0.0
+Device:0,Time:21441360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 21.500015%).
+Device:64,Time:21529395,0.0
+Device:0,Time:21541360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 21.600015%).
+Device:64,Time:21629395,0.0
+Device:0,Time:21641360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 21.700015%).
+Device:64,Time:21729395,0.0
+Device:0,Time:21741360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 21.800015000000002%).
+Device:64,Time:21829395,0.0
+Device:0,Time:21841360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 21.900015%).
+Device:64,Time:21929395,0.0
+Device:0,Time:21941360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 22.000015%).
+Device:64,Time:22029395,0.0
+Device:0,Time:22041360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 22.100015%).
+Device:64,Time:22129395,0.0
+Device:0,Time:22141360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 22.200015%).
+Device:64,Time:22229395,0.0
+Device:0,Time:22241360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 22.300015000000002%).
+Device:64,Time:22329395,0.0
+Device:0,Time:22341360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 22.400015%).
+Device:64,Time:22429395,0.0
+Device:0,Time:22441360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 22.500015%).
+Device:64,Time:22529395,0.0
+Device:0,Time:22541360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 22.600015000000003%).
+Device:64,Time:22629395,0.0
+Device:0,Time:22641360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 22.700015%).
+Device:64,Time:22729395,0.0
+Device:0,Time:22741360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 22.800015000000002%).
+Device:64,Time:22829395,0.0
+Device:0,Time:22841360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 22.900015%).
+Device:64,Time:22929395,0.0
+Device:0,Time:22941360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 23.000014999999998%).
+Device:64,Time:23029395,0.0
+Device:0,Time:23041360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 23.100015%).
+Device:64,Time:23129395,0.0
+Device:0,Time:23141360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 23.200015%).
+Device:64,Time:23229395,0.0
+Device:0,Time:23241360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 23.300015%).
+Device:64,Time:23329395,0.0
+Device:0,Time:23341360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 23.400015%).
+Device:64,Time:23429395,0.0
+Device:0,Time:23441360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 23.500014999999998%).
+Device:64,Time:23529395,0.0
+Device:0,Time:23541360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 23.600015%).
+Device:64,Time:23629395,0.0
+Device:0,Time:23641360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 23.700015%).
+Device:64,Time:23729395,0.0
+Device:0,Time:23741360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 23.800015%).
+Device:64,Time:23829395,0.0
+Device:0,Time:23841360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 23.900015%).
+Device:64,Time:23929395,0.0
+Device:0,Time:23941360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 24.000015%).
+Device:64,Time:24029395,0.0
+Device:0,Time:24041360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 24.100015%).
+Device:64,Time:24129395,0.0
+Device:0,Time:24141360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 24.200015%).
+Device:64,Time:24229395,0.0
+Device:0,Time:24241360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 24.300015%).
+Device:64,Time:24329395,0.0
+Device:0,Time:24341360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 24.400015%).
+Device:64,Time:24429395,0.0
+Device:0,Time:24441360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 24.500015%).
+Device:64,Time:24529395,0.0
+Device:0,Time:24541360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 24.600015%).
+Device:64,Time:24629395,0.0
+Device:0,Time:24641360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 24.700015%).
+Device:64,Time:24729395,0.0
+Device:0,Time:24741360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 24.800015000000002%).
+Device:64,Time:24829395,0.0
+Device:0,Time:24841360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 24.900015%).
+Device:64,Time:24929395,0.0
+Device:0,Time:24941360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 25.000014999999998%).
+Device:64,Time:25029395,0.0
+Device:0,Time:25041360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 25.100015%).
+Device:64,Time:25129395,0.0
+Device:0,Time:25141360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 25.200014999999997%).
+Device:64,Time:25229395,0.0
+Device:0,Time:25241360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 25.300015%).
+Device:64,Time:25329395,0.0
+Device:0,Time:25341360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 25.400014999999996%).
+Device:64,Time:25429395,0.0
+Device:0,Time:25441360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 25.500014999999998%).
+Device:64,Time:25529395,0.0
+Device:0,Time:25541360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 25.600015%).
+Device:64,Time:25629395,0.0
+Device:0,Time:25641360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 25.700014999999997%).
+Device:64,Time:25729395,0.0
+Device:0,Time:25741360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 25.800015%).
+Device:64,Time:25829395,0.0
+Device:0,Time:25841360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 25.900015%).
+Device:64,Time:25929395,0.0
+Device:0,Time:25941360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 26.000014999999998%).
+Device:64,Time:26029395,0.0
+Device:0,Time:26041360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 26.100015%).
+Device:64,Time:26129395,0.0
+Device:0,Time:26141360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 26.200015%).
+Device:64,Time:26229395,0.0
+Device:0,Time:26241360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 26.300015%).
+Device:64,Time:26329395,0.0
+Device:0,Time:26341360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 26.400015%).
+Device:64,Time:26429395,0.0
+Device:0,Time:26441360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 26.500014999999998%).
+Device:64,Time:26529395,0.0
+Device:0,Time:26541360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 26.600015%).
+Device:64,Time:26629395,0.0
+Device:0,Time:26641360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 26.700015%).
+Device:64,Time:26729395,0.0
+Device:0,Time:26741360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 26.800015%).
+Device:64,Time:26829395,0.0
+Device:0,Time:26841360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 26.900015%).
+Device:64,Time:26929395,0.0
+Device:0,Time:26941360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 27.000014999999998%).
+Device:64,Time:27029395,0.0
+Device:0,Time:27041360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 27.100015%).
+Device:64,Time:27129395,0.0
+Device:0,Time:27141360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 27.200015%).
+Device:64,Time:27229395,0.0
+Device:0,Time:27241360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 27.300015%).
+Device:64,Time:27329395,0.0
+Device:0,Time:27341360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 27.400015%).
+Device:64,Time:27429395,0.0
+Device:0,Time:27441360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 27.500015%).
+Device:64,Time:27529395,0.0
+Device:0,Time:27541360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 27.600015%).
+Device:64,Time:27629395,0.0
+Device:0,Time:27641360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 27.700015%).
+Device:64,Time:27729395,0.0
+Device:0,Time:27741360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 27.800015000000002%).
+Device:64,Time:27829395,0.0
+Device:0,Time:27841360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 27.900015%).
+Device:64,Time:27929395,0.0
+Device:0,Time:27941360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 28.000015%).
+Device:64,Time:28029395,0.0
+Device:0,Time:28041360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 28.100015%).
+Device:64,Time:28129395,0.0
+Device:0,Time:28141360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 28.200015%).
+Device:64,Time:28229395,0.0
+Device:0,Time:28241360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 28.300015000000002%).
+Device:64,Time:28329395,0.0
+Device:0,Time:28341360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 28.400015%).
+Device:64,Time:28429395,0.0
+Device:0,Time:28441360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 28.500015%).
+Device:64,Time:28529395,0.0
+Device:0,Time:28541360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 28.600015%).
+Device:64,Time:28629395,0.0
+Device:0,Time:28641360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 28.700015%).
+Device:64,Time:28729395,0.0
+Device:0,Time:28741360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 28.800015000000002%).
+Device:64,Time:28829395,0.0
+Device:0,Time:28841360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 28.900015%).
+Device:64,Time:28929395,0.0
+Device:0,Time:28941360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 29.000015%).
+Device:64,Time:29029395,0.0
+Device:0,Time:29041360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 29.100015000000003%).
+Device:64,Time:29129395,0.0
+Device:0,Time:29141360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 29.200015%).
+Device:64,Time:29229395,0.0
+Device:0,Time:29241360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 29.300015000000002%).
+Device:64,Time:29329395,0.0
+Device:0,Time:29341360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 29.400015000000003%).
+Device:64,Time:29429395,0.0
+Device:0,Time:29441360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 29.500015%).
+Device:64,Time:29529395,0.0
+Device:0,Time:29541360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 29.600015000000003%).
+Device:64,Time:29629395,0.0
+Device:0,Time:29641360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 29.700015%).
+Device:64,Time:29729395,0.0
+Device:0,Time:29741360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 29.800015000000002%).
+Device:64,Time:29829395,0.0
+Device:0,Time:29841360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 29.900015000000003%).
+Device:64,Time:29929395,0.0
+Device:0,Time:29941360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 30.000015%).
+Device:64,Time:30029395,0.0
+Device:0,Time:30041360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 30.100015000000003%).
+Device:64,Time:30129395,0.0
+Device:0,Time:30141360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 30.200015%).
+Device:64,Time:30229395,0.0
+Device:0,Time:30241360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 30.300015000000002%).
+Device:64,Time:30329395,0.0
+Device:0,Time:30341360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 30.400015000000003%).
+Device:64,Time:30429395,0.0
+Device:0,Time:30441360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 30.500015%).
+Device:64,Time:30529395,0.0
+Device:0,Time:30541360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 30.600015000000003%).
+Device:64,Time:30629395,0.0
+Device:0,Time:30641360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 30.700015000000004%).
+Device:64,Time:30729395,0.0
+Device:0,Time:30741360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 30.800015%).
+Device:64,Time:30829395,0.0
+Device:0,Time:30841360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 30.900014999999996%).
+Device:64,Time:30929395,0.0
+Device:0,Time:30941360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 31.000014999999998%).
+Device:64,Time:31029395,0.0
+Device:0,Time:31041360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 31.100015%).
+Device:64,Time:31129395,0.0
+Device:0,Time:31141360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 31.200014999999997%).
+Device:64,Time:31229395,0.0
+Device:0,Time:31241360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 31.300015%).
+Device:64,Time:31329395,0.0
+Device:0,Time:31341360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 31.400014999999996%).
+Device:64,Time:31429395,0.0
+Device:0,Time:31441360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 31.500014999999998%).
+Device:64,Time:31529395,0.0
+Device:0,Time:31541360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 31.600015%).
+Device:64,Time:31629395,0.0
+Device:0,Time:31641360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 31.700014999999997%).
+Device:64,Time:31729395,0.0
+Device:0,Time:31741360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 31.800015%).
+Device:64,Time:31829395,0.0
+Device:0,Time:31841360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 31.900015%).
+Device:64,Time:31929395,0.0
+Device:0,Time:31941360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 32.000015%).
+Device:64,Time:32029395,0.0
+Device:0,Time:32041360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 32.100015%).
+Device:64,Time:32129395,0.0
+Device:0,Time:32141360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 32.200015%).
+Device:64,Time:32229395,0.0
+Device:0,Time:32241360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 32.300015%).
+Device:64,Time:32329395,0.0
+Device:0,Time:32341360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 32.400014999999996%).
+Device:64,Time:32429395,0.0
+Device:0,Time:32441360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 32.500015%).
+Device:64,Time:32529395,0.0
+Device:0,Time:32541360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 32.600015%).
+Device:64,Time:32629395,0.0
+Device:0,Time:32641360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 32.700015%).
+Device:64,Time:32729395,0.0
+Device:0,Time:32741360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 32.800015%).
+Device:64,Time:32829395,0.0
+Device:0,Time:32841360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 32.900014999999996%).
+Device:64,Time:32929395,0.0
+Device:0,Time:32941360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 33.000015%).
+Device:64,Time:33029395,0.0
+Device:0,Time:33041360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 33.100015%).
+Device:64,Time:33129395,0.0
+Device:0,Time:33141360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 33.200015%).
+Device:64,Time:33229395,0.0
+Device:0,Time:33241360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 33.300015%).
+Device:64,Time:33329395,0.0
+Device:0,Time:33341360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 33.400014999999996%).
+Device:64,Time:33429395,0.0
+Device:0,Time:33441360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 33.500015%).
+Device:64,Time:33529395,0.0
+Device:0,Time:33541360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 33.600015%).
+Device:64,Time:33629395,0.0
+Device:0,Time:33641360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 33.700015%).
+Device:64,Time:33729395,0.0
+Device:0,Time:33741360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 33.800015%).
+Device:64,Time:33829395,0.0
+Device:0,Time:33841360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 33.900015%).
+Device:64,Time:33929395,0.0
+Device:0,Time:33941360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 34.000015%).
+Device:64,Time:34029395,0.0
+Device:0,Time:34041360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 34.100015%).
+Device:64,Time:34129395,0.0
+Device:0,Time:34141360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 34.200015%).
+Device:64,Time:34229395,0.0
+Device:0,Time:34241360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 34.300015%).
+Device:64,Time:34329395,0.0
+Device:0,Time:34341360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 34.400015%).
+Device:64,Time:34429395,0.0
+Device:0,Time:34441360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 34.500015%).
+Device:64,Time:34529395,0.0
+Device:0,Time:34541360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 34.600015%).
+Device:64,Time:34629395,0.0
+Device:0,Time:34641360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 34.700015%).
+Device:64,Time:34729395,0.0
+Device:0,Time:34741360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 34.800015%).
+Device:64,Time:34829395,0.0
+Device:0,Time:34841360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 34.900015%).
+Device:64,Time:34929395,0.0
+Device:0,Time:34941360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 35.000015%).
+Device:64,Time:35029395,0.0
+Device:0,Time:35041360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 35.100015%).
+Device:64,Time:35129395,0.0
+Device:0,Time:35141360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 35.200015%).
+Device:64,Time:35229395,0.0
+Device:0,Time:35241360,0.0
+Elapsed 0.1 ms simulation in 0.002s real (total progress: 35.300015%).
+Device:64,Time:35329395,0.0
+Device:0,Time:35341360,0.0
+Elapsed 0.1 ms simulation in 0.002s real (total progress: 35.400015%).
+Device:64,Time:35429395,0.0
+Device:0,Time:35441360,0.0
+Elapsed 0.1 ms simulation in 0.003s real (total progress: 35.500015000000005%).
+Device:64,Time:35529395,0.0
+Device:0,Time:35541360,0.0
+Elapsed 0.1 ms simulation in 0.009s real (total progress: 35.600015%).
+Device:64,Time:35629395,0.0
+Device:0,Time:35641360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 35.700015%).
+Device:64,Time:35729395,0.0
+Device:0,Time:35741360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 35.800015%).
+Device:64,Time:35829395,0.0
+Device:0,Time:35841360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 35.900015%).
+Device:64,Time:35929395,0.0
+Device:0,Time:35941360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 36.000015000000005%).
+Device:64,Time:36029395,0.0
+Device:0,Time:36041360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 36.100015%).
+Device:64,Time:36129395,0.0
+Device:0,Time:36141360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 36.200015%).
+Device:64,Time:36229395,0.0
+Device:0,Time:36241360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 36.300015%).
+Device:64,Time:36329395,0.0
+Device:0,Time:36341360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 36.400015%).
+Device:64,Time:36429395,0.0
+Device:0,Time:36441360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 36.500015000000005%).
+Device:64,Time:36529395,0.0
+Device:0,Time:36541360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 36.600015%).
+Device:64,Time:36629395,0.0
+Device:0,Time:36641360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 36.700015%).
+Device:64,Time:36729395,0.0
+Device:0,Time:36741360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 36.800015%).
+Device:64,Time:36829395,0.0
+Device:0,Time:36841360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 36.900015%).
+Device:64,Time:36929395,0.0
+Device:0,Time:36941360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 37.000015000000005%).
+Device:64,Time:37029395,0.0
+Device:0,Time:37041360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 37.100015%).
+Device:64,Time:37129395,0.0
+Device:0,Time:37141360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 37.200015%).
+Device:64,Time:37229395,0.0
+Device:0,Time:37241360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 37.300014999999995%).
+Device:64,Time:37329395,0.0
+Device:0,Time:37341360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 37.400014999999996%).
+Device:64,Time:37429395,0.0
+Device:0,Time:37441360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 37.500015%).
+Device:64,Time:37529395,0.0
+Device:0,Time:37541360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 37.600015%).
+Device:64,Time:37629395,0.0
+Device:0,Time:37641360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 37.700015%).
+Device:64,Time:37729395,0.0
+Device:0,Time:37741360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 37.800014999999995%).
+Device:64,Time:37829395,0.0
+Device:0,Time:37841360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 37.900014999999996%).
+Device:64,Time:37929395,0.0
+Device:0,Time:37941360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 38.000015%).
+Device:64,Time:38029395,0.0
+Device:0,Time:38041360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 38.100015%).
+Device:64,Time:38129395,0.0
+Device:0,Time:38141360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 38.200015%).
+Device:64,Time:38229395,0.0
+Device:0,Time:38241360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 38.300015%).
+Device:64,Time:38329395,0.0
+Device:0,Time:38341360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 38.400014999999996%).
+Device:64,Time:38429395,0.0
+Device:0,Time:38441360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 38.500015%).
+Device:64,Time:38529395,0.0
+Device:0,Time:38541360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 38.600015%).
+Device:64,Time:38629395,0.0
+Device:0,Time:38641360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 38.700015%).
+Device:64,Time:38729395,0.0
+Device:0,Time:38741360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 38.800015%).
+Device:64,Time:38829395,0.0
+Device:0,Time:38841360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 38.900014999999996%).
+Device:64,Time:38929395,0.0
+Device:0,Time:38941360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 39.000015%).
+Device:64,Time:39029395,0.0
+Device:0,Time:39041360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 39.100015%).
+Device:64,Time:39129395,0.0
+Device:0,Time:39141360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 39.200015%).
+Device:64,Time:39229395,0.0
+Device:0,Time:39241360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 39.300015%).
+Device:64,Time:39329395,0.0
+Device:0,Time:39341360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 39.400014999999996%).
+Device:64,Time:39429395,0.0
+Device:0,Time:39441360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 39.500015%).
+Device:64,Time:39529395,0.0
+Device:0,Time:39541360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 39.600015%).
+Device:64,Time:39629395,0.0
+Device:0,Time:39641360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 39.700015%).
+Device:64,Time:39729395,0.0
+Device:0,Time:39741360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 39.800015%).
+Device:64,Time:39829395,0.0
+Device:0,Time:39841360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 39.900014999999996%).
+Device:64,Time:39929395,0.0
+Device:0,Time:39941360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 40.000015%).
+Device:64,Time:40029395,0.0
+Device:0,Time:40041360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 40.100015%).
+Device:64,Time:40129395,0.0
+Device:0,Time:40141360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 40.200015%).
+Device:64,Time:40229395,0.0
+Device:0,Time:40241360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 40.300015%).
+Device:64,Time:40329395,0.0
+Device:0,Time:40341360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 40.400015%).
+Device:64,Time:40429395,0.0
+Device:0,Time:40441360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 40.500015%).
+Device:64,Time:40529395,0.0
+Device:0,Time:40541360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 40.600015%).
+Device:64,Time:40629395,0.0
+Device:0,Time:40641360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 40.700015%).
+Device:64,Time:40729395,0.0
+Device:0,Time:40741360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 40.800015%).
+Device:64,Time:40829395,0.0
+Device:0,Time:40841360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 40.900015%).
+Device:64,Time:40929395,0.0
+Device:0,Time:40941360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 41.000015%).
+Device:64,Time:41029395,0.0
+Device:0,Time:41041360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 41.100015%).
+Device:64,Time:41129395,0.0
+Device:0,Time:41141360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 41.200015%).
+Device:64,Time:41229395,0.0
+Device:0,Time:41241360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 41.300015%).
+Device:64,Time:41329395,0.0
+Device:0,Time:41341360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 41.400015%).
+Device:64,Time:41429395,0.0
+Device:0,Time:41441360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 41.500015000000005%).
+Device:64,Time:41529395,0.0
+Device:0,Time:41541360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 41.600015%).
+Device:64,Time:41629395,0.0
+Device:0,Time:41641360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 41.700015%).
+Device:64,Time:41729395,0.0
+Device:0,Time:41741360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 41.800015%).
+Device:64,Time:41829395,0.0
+Device:0,Time:41841360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 41.900015%).
+Device:64,Time:41929395,0.0
+Device:0,Time:41941360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 42.000015000000005%).
+Device:64,Time:42029395,0.0
+Device:0,Time:42041360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 42.100015%).
+Device:64,Time:42129395,0.0
+Device:0,Time:42141360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 42.200015%).
+Device:64,Time:42229395,0.0
+Device:0,Time:42241360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 42.300015%).
+Device:64,Time:42329395,0.0
+Device:0,Time:42341360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 42.400015%).
+Device:64,Time:42429395,0.0
+Device:0,Time:42441360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 42.500015000000005%).
+Device:64,Time:42529395,0.0
+Device:0,Time:42541360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 42.600015%).
+Device:64,Time:42629395,0.0
+Device:0,Time:42641360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 42.700015%).
+Device:64,Time:42729395,0.0
+Device:0,Time:42741360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 42.800015%).
+Device:64,Time:42829395,0.0
+Device:0,Time:42841360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 42.900015%).
+Device:64,Time:42929395,0.0
+Device:0,Time:42941360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 43.000015000000005%).
+Device:64,Time:43029395,0.0
+Device:0,Time:43041360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 43.100015%).
+Device:64,Time:43129395,0.0
+Device:0,Time:43141360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 43.200015%).
+Device:64,Time:43229395,0.0
+Device:0,Time:43241360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 43.300014999999995%).
+Device:64,Time:43329395,0.0
+Device:0,Time:43341360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 43.400014999999996%).
+Device:64,Time:43429395,0.0
+Device:0,Time:43441360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 43.500015%).
+Device:64,Time:43529395,0.0
+Device:0,Time:43541360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 43.600015%).
+Device:64,Time:43629395,0.0
+Device:0,Time:43641360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 43.700015%).
+Device:64,Time:43729395,0.0
+Device:0,Time:43741360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 43.800014999999995%).
+Device:64,Time:43829395,0.0
+Device:0,Time:43841360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 43.900014999999996%).
+Device:64,Time:43929395,0.0
+Device:0,Time:43941360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 44.000015%).
+Device:64,Time:44029395,0.0
+Device:0,Time:44041360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 44.100015%).
+Device:64,Time:44129395,0.0
+Device:0,Time:44141360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 44.200015%).
+Device:64,Time:44229395,0.0
+Device:0,Time:44241360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 44.300014999999995%).
+Device:64,Time:44329395,0.0
+Device:0,Time:44341360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 44.400014999999996%).
+Device:64,Time:44429395,0.0
+Device:0,Time:44441360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 44.500015%).
+Device:64,Time:44529395,0.0
+Device:0,Time:44541360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 44.600015%).
+Device:64,Time:44629395,0.0
+Device:0,Time:44641360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 44.700015%).
+Device:64,Time:44729395,0.0
+Device:0,Time:44741360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 44.800015%).
+Device:64,Time:44829395,0.0
+Device:0,Time:44841360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 44.900014999999996%).
+Device:64,Time:44929395,0.0
+Device:0,Time:44941360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 45.000015%).
+Device:64,Time:45029395,0.0
+Device:0,Time:45041360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 45.100015%).
+Device:64,Time:45129395,0.0
+Device:0,Time:45141360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 45.200015%).
+Device:64,Time:45229395,0.0
+Device:0,Time:45241360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 45.300015%).
+Device:64,Time:45329395,0.0
+Device:0,Time:45341360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 45.400014999999996%).
+Device:64,Time:45429395,0.0
+Device:0,Time:45441360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 45.500015%).
+Device:64,Time:45529395,0.0
+Device:0,Time:45541360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 45.600015%).
+Device:64,Time:45629395,0.0
+Device:0,Time:45641360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 45.700015%).
+Device:64,Time:45729395,0.0
+Device:0,Time:45741360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 45.800015%).
+Device:64,Time:45829395,0.0
+Device:0,Time:45841360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 45.900014999999996%).
+Device:64,Time:45929395,0.0
+Device:0,Time:45941360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 46.000015%).
+Device:64,Time:46029395,0.0
+Device:0,Time:46041360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 46.100015%).
+Device:64,Time:46129395,0.0
+Device:0,Time:46141360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 46.200015%).
+Device:64,Time:46229395,0.0
+Device:0,Time:46241360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 46.300015%).
+Device:64,Time:46329395,0.0
+Device:0,Time:46341360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 46.400015%).
+Device:64,Time:46429395,0.0
+Device:0,Time:46441360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 46.500015%).
+Device:64,Time:46529395,0.0
+Device:0,Time:46541360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 46.600015%).
+Device:64,Time:46629395,0.0
+Device:0,Time:46641360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 46.700015%).
+Device:64,Time:46729395,0.0
+Device:0,Time:46741360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 46.800015%).
+Device:64,Time:46829395,0.0
+Device:0,Time:46841360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 46.900015%).
+Device:64,Time:46929395,0.0
+Device:0,Time:46941360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 47.000015%).
+Device:64,Time:47029395,0.0
+Device:0,Time:47041360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 47.100015%).
+Device:64,Time:47129395,0.0
+Device:0,Time:47141360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 47.200015%).
+Device:64,Time:47229395,0.0
+Device:0,Time:47241360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 47.300015%).
+Device:64,Time:47329395,0.0
+Device:0,Time:47341360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 47.400015%).
+Device:64,Time:47429395,0.0
+Device:0,Time:47441360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 47.500015%).
+Device:64,Time:47529395,0.0
+Device:0,Time:47541360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 47.600015%).
+Device:64,Time:47629395,0.0
+Device:0,Time:47641360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 47.700015%).
+Device:64,Time:47729395,0.0
+Device:0,Time:47741360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 47.800015%).
+Device:64,Time:47829395,0.0
+Device:0,Time:47841360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 47.900015%).
+Device:64,Time:47929395,0.0
+Device:0,Time:47941360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 48.000015000000005%).
+Device:64,Time:48029395,0.0
+Device:0,Time:48041360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 48.100015%).
+Device:64,Time:48129395,0.0
+Device:0,Time:48141360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 48.200015%).
+Device:64,Time:48229395,0.0
+Device:0,Time:48241360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 48.300015%).
+Device:64,Time:48329395,0.0
+Device:0,Time:48341360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 48.400015%).
+Device:64,Time:48429395,0.0
+Device:0,Time:48441360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 48.500015000000005%).
+Device:64,Time:48529395,0.0
+Device:0,Time:48541360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 48.600015%).
+Device:64,Time:48629395,0.0
+Device:0,Time:48641360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 48.700015%).
+Device:64,Time:48729395,0.0
+Device:0,Time:48741360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 48.800015%).
+Device:64,Time:48829395,0.0
+Device:0,Time:48841360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 48.900015%).
+Device:64,Time:48929395,0.0
+Device:0,Time:48941360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 49.000015000000005%).
+Device:64,Time:49029395,0.0
+Device:0,Time:49041360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 49.100015%).
+Device:64,Time:49129395,0.0
+Device:0,Time:49141360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 49.200015%).
+Device:64,Time:49229395,0.0
+Device:0,Time:49241360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 49.300015%).
+Device:64,Time:49329395,0.0
+Device:0,Time:49341360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 49.400015%).
+Device:64,Time:49429395,0.0
+Device:0,Time:49441360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 49.500015000000005%).
+Device:64,Time:49529395,0.0
+Device:0,Time:49541360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 49.600015%).
+Device:64,Time:49629395,0.0
+Device:0,Time:49641360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 49.700015%).
+Device:64,Time:49729395,0.0
+Device:0,Time:49741360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 49.800014999999995%).
+Device:64,Time:49829395,0.0
+Device:0,Time:49841360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 49.900014999999996%).
+Device:64,Time:49929395,0.0
+Device:0,Time:49941360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 50.000015%).
+Device:64,Time:50029395,0.0
+Device:0,Time:50041360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 50.100015%).
+Device:64,Time:50129395,0.0
+Device:0,Time:50141360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 50.200015%).
+Device:64,Time:50229395,0.0
+Device:0,Time:50241360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 50.300014999999995%).
+Device:64,Time:50329395,0.0
+Device:0,Time:50341360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 50.400014999999996%).
+Device:64,Time:50429395,0.0
+Device:0,Time:50441360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 50.500015%).
+Device:64,Time:50529395,0.0
+Device:0,Time:50541360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 50.600015%).
+Device:64,Time:50629395,0.0
+Device:0,Time:50641360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 50.700015%).
+Device:64,Time:50729395,0.0
+Device:0,Time:50741360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 50.800015%).
+Device:64,Time:50829395,0.0
+Device:0,Time:50841360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 50.900014999999996%).
+Device:64,Time:50929395,0.0
+Device:0,Time:50941360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 51.000015%).
+Device:64,Time:51029395,0.0
+Device:0,Time:51041360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 51.100015%).
+Device:64,Time:51129395,0.0
+Device:0,Time:51141360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 51.200015%).
+Device:64,Time:51229395,0.0
+Device:0,Time:51241360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 51.300015%).
+Device:64,Time:51329395,0.0
+Device:0,Time:51341360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 51.400014999999996%).
+Device:64,Time:51429395,0.0
+Device:0,Time:51441360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 51.500015%).
+Device:64,Time:51529395,0.0
+Device:0,Time:51541360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 51.600015%).
+Device:64,Time:51629395,0.0
+Device:0,Time:51641360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 51.700015%).
+Device:64,Time:51729395,0.0
+Device:0,Time:51741360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 51.800015%).
+Device:64,Time:51829395,0.0
+Device:0,Time:51841360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 51.900014999999996%).
+Device:64,Time:51929395,0.0
+Device:0,Time:51941360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 52.000015%).
+Device:64,Time:52029395,0.0
+Device:0,Time:52041360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 52.100015%).
+Device:64,Time:52129395,0.0
+Device:0,Time:52141360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 52.200015%).
+Device:64,Time:52229395,0.0
+Device:0,Time:52241360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 52.300015%).
+Device:64,Time:52329395,0.0
+Device:0,Time:52341360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 52.400014999999996%).
+Device:64,Time:52429395,0.0
+Device:0,Time:52441360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 52.500015%).
+Device:64,Time:52529395,0.0
+Device:0,Time:52541360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 52.600015%).
+Device:64,Time:52629395,0.0
+Device:0,Time:52641360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 52.700015%).
+Device:64,Time:52729395,0.0
+Device:0,Time:52741360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 52.800015%).
+Device:64,Time:52829395,0.0
+Device:0,Time:52841360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 52.900015%).
+Device:64,Time:52929395,0.0
+Device:0,Time:52941360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 53.000015%).
+Device:64,Time:53029395,0.0
+Device:0,Time:53041360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 53.100015%).
+Device:64,Time:53129395,0.0
+Device:0,Time:53141360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 53.200015%).
+Device:64,Time:53229395,0.0
+Device:0,Time:53241360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 53.300015%).
+Device:64,Time:53329395,0.0
+Device:0,Time:53341360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 53.400015%).
+Device:64,Time:53429395,0.0
+Device:0,Time:53441360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 53.500015%).
+Device:64,Time:53529395,0.0
+Device:0,Time:53541360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 53.600015%).
+Device:64,Time:53629395,0.0
+Device:0,Time:53641360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 53.700015%).
+Device:64,Time:53729395,0.0
+Device:0,Time:53741360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 53.800015%).
+Device:64,Time:53829395,0.0
+Device:0,Time:53841360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 53.900015%).
+Device:64,Time:53929395,0.0
+Device:0,Time:53941360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 54.000015000000005%).
+Device:64,Time:54029395,0.0
+Device:0,Time:54041360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 54.100015%).
+Device:64,Time:54129395,0.0
+Device:0,Time:54141360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 54.200015%).
+Device:64,Time:54229395,0.0
+Device:0,Time:54241360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 54.300015%).
+Device:64,Time:54329395,0.0
+Device:0,Time:54341360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 54.400015%).
+Device:64,Time:54429395,0.0
+Device:0,Time:54441360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 54.500015000000005%).
+Device:64,Time:54529395,0.0
+Device:0,Time:54541360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 54.600015%).
+Device:64,Time:54629395,0.0
+Device:0,Time:54641360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 54.700015%).
+Device:64,Time:54729395,0.0
+Device:0,Time:54741360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 54.800015%).
+Device:64,Time:54829395,0.0
+Device:0,Time:54841360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 54.900015%).
+Device:64,Time:54929395,0.0
+Device:0,Time:54941360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 55.000015000000005%).
+Device:64,Time:55029395,0.0
+Device:0,Time:55041360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 55.100015%).
+Device:64,Time:55129395,0.0
+Device:0,Time:55141360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 55.200015%).
+Device:64,Time:55229395,0.0
+Device:0,Time:55241360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 55.300015%).
+Device:64,Time:55329395,0.0
+Device:0,Time:55341360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 55.400015%).
+Device:64,Time:55429395,0.0
+Device:0,Time:55441360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 55.500015000000005%).
+Device:64,Time:55529395,0.0
+Device:0,Time:55541360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 55.600015%).
+Device:64,Time:55629395,0.0
+Device:0,Time:55641360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 55.700015%).
+Device:64,Time:55729395,0.0
+Device:0,Time:55741360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 55.800015%).
+Device:64,Time:55829395,0.0
+Device:0,Time:55841360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 55.900015%).
+Device:64,Time:55929395,0.0
+Device:0,Time:55941360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 56.000015000000005%).
+Device:64,Time:56029395,0.0
+Device:0,Time:56041360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 56.100015000000006%).
+Device:64,Time:56129395,0.0
+Device:0,Time:56141360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 56.200015%).
+Device:64,Time:56229395,0.0
+Device:0,Time:56241360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 56.300015%).
+Device:64,Time:56329395,0.0
+Device:0,Time:56341360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 56.400015%).
+Device:64,Time:56429395,0.0
+Device:0,Time:56441360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 56.500015000000005%).
+Device:64,Time:56529395,0.0
+Device:0,Time:56541360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 56.600015000000006%).
+Device:64,Time:56629395,0.0
+Device:0,Time:56641360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 56.700015%).
+Device:64,Time:56729395,0.0
+Device:0,Time:56741360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 56.800015%).
+Device:64,Time:56829395,0.0
+Device:0,Time:56841360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 56.900015%).
+Device:64,Time:56929395,0.0
+Device:0,Time:56941360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 57.000015000000005%).
+Device:64,Time:57029395,0.0
+Device:0,Time:57041360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 57.100015000000006%).
+Device:64,Time:57129395,0.0
+Device:0,Time:57141360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 57.20001500000001%).
+Device:64,Time:57229395,0.0
+Device:0,Time:57241360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 57.300015%).
+Device:64,Time:57329395,0.0
+Device:0,Time:57341360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 57.400015%).
+Device:64,Time:57429395,0.0
+Device:0,Time:57441360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 57.500015000000005%).
+Device:64,Time:57529395,0.0
+Device:0,Time:57541360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 57.600015000000006%).
+Device:64,Time:57629395,0.0
+Device:0,Time:57641360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 57.70001500000001%).
+Device:64,Time:57729395,0.0
+Device:0,Time:57741360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 57.800015%).
+Device:64,Time:57829395,0.0
+Device:0,Time:57841360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 57.900015%).
+Device:64,Time:57929395,0.0
+Device:0,Time:57941360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 58.000015000000005%).
+Device:64,Time:58029395,0.0
+Device:0,Time:58041360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 58.100015000000006%).
+Device:64,Time:58129395,0.0
+Device:0,Time:58141360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 58.20001500000001%).
+Device:64,Time:58229395,0.0
+Device:0,Time:58241360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 58.300015%).
+Device:64,Time:58329395,0.0
+Device:0,Time:58341360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 58.400015%).
+Device:64,Time:58429395,0.0
+Device:0,Time:58441360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 58.500015000000005%).
+Device:64,Time:58529395,0.0
+Device:0,Time:58541360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 58.600015000000006%).
+Device:64,Time:58629395,0.0
+Device:0,Time:58641360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 58.70001500000001%).
+Device:64,Time:58729395,0.0
+Device:0,Time:58741360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 58.800015%).
+Device:64,Time:58829395,0.0
+Device:0,Time:58841360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 58.900014999999996%).
+Device:64,Time:58929395,0.0
+Device:0,Time:58941360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 59.000015%).
+Device:64,Time:59029395,0.0
+Device:0,Time:59041360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 59.10001499999999%).
+Device:64,Time:59129395,0.0
+Device:0,Time:59141360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 59.20001499999999%).
+Device:64,Time:59229395,0.0
+Device:0,Time:59241360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 59.300014999999995%).
+Device:64,Time:59329395,0.0
+Device:0,Time:59341360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 59.400014999999996%).
+Device:64,Time:59429395,0.0
+Device:0,Time:59441360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 59.500015%).
+Device:64,Time:59529395,0.0
+Device:0,Time:59541360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 59.60001499999999%).
+Device:64,Time:59629395,0.0
+Device:0,Time:59641360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 59.70001499999999%).
+Device:64,Time:59729395,0.0
+Device:0,Time:59741360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 59.800014999999995%).
+Device:64,Time:59829395,0.0
+Device:0,Time:59841360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 59.900014999999996%).
+Device:64,Time:59929395,0.0
+Device:0,Time:59941360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 60.000015%).
+Device:64,Time:60029395,0.0
+Device:0,Time:60041360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 60.100015%).
+Device:64,Time:60129395,0.0
+Device:0,Time:60141360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 60.20001499999999%).
+Device:64,Time:60229395,0.0
+Device:0,Time:60241360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 60.300014999999995%).
+Device:64,Time:60329395,0.0
+Device:0,Time:60341360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 60.400014999999996%).
+Device:64,Time:60429395,0.0
+Device:0,Time:60441360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 60.500015%).
+Device:64,Time:60529395,0.0
+Device:0,Time:60541360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 60.600015%).
+Device:64,Time:60629395,0.0
+Device:0,Time:60641360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 60.70001499999999%).
+Device:64,Time:60729395,0.0
+Device:0,Time:60741360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 60.800014999999995%).
+Device:64,Time:60829395,0.0
+Device:0,Time:60841360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 60.900014999999996%).
+Device:64,Time:60929395,0.0
+Device:0,Time:60941360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 61.000015%).
+Device:64,Time:61029395,0.0
+Device:0,Time:61041360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 61.100015%).
+Device:64,Time:61129395,0.0
+Device:0,Time:61141360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 61.20001499999999%).
+Device:64,Time:61229395,0.0
+Device:0,Time:61241360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 61.300014999999995%).
+Device:64,Time:61329395,0.0
+Device:0,Time:61341360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 61.400014999999996%).
+Device:64,Time:61429395,0.0
+Device:0,Time:61441360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 61.500015%).
+Device:64,Time:61529395,0.0
+Device:0,Time:61541360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 61.600015%).
+Device:64,Time:61629395,0.0
+Device:0,Time:61641360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 61.70001499999999%).
+Device:64,Time:61729395,0.0
+Device:0,Time:61741360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 61.800014999999995%).
+Device:64,Time:61829395,0.0
+Device:0,Time:61841360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 61.900014999999996%).
+Device:64,Time:61929395,0.0
+Device:0,Time:61941360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 62.000015%).
+Device:64,Time:62029395,0.0
+Device:0,Time:62041360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 62.100015%).
+Device:64,Time:62129395,0.0
+Device:0,Time:62141360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 62.200015%).
+Device:64,Time:62229395,0.0
+Device:0,Time:62241360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 62.300014999999995%).
+Device:64,Time:62329395,0.0
+Device:0,Time:62341360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 62.400014999999996%).
+Device:64,Time:62429395,0.0
+Device:0,Time:62441360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 62.500015%).
+Device:64,Time:62529395,0.0
+Device:0,Time:62541360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 62.600015%).
+Device:64,Time:62629395,0.0
+Device:0,Time:62641360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 62.700015%).
+Device:64,Time:62729395,0.0
+Device:0,Time:62741360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 62.800014999999995%).
+Device:64,Time:62829395,0.0
+Device:0,Time:62841360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 62.900014999999996%).
+Device:64,Time:62929395,0.0
+Device:0,Time:62941360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 63.000015%).
+Device:64,Time:63029395,0.0
+Device:0,Time:63041360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 63.100015%).
+Device:64,Time:63129395,0.0
+Device:0,Time:63141360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 63.200015%).
+Device:64,Time:63229395,0.0
+Device:0,Time:63241360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 63.300015%).
+Device:64,Time:63329395,0.0
+Device:0,Time:63341360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 63.400014999999996%).
+Device:64,Time:63429395,0.0
+Device:0,Time:63441360,0.0
+Elapsed 0.1 ms simulation in 0.002s real (total progress: 63.500015%).
+Device:64,Time:63529395,0.0
+Device:0,Time:63541360,0.0
+Elapsed 0.1 ms simulation in 0.002s real (total progress: 63.600015%).
+Device:64,Time:63629395,0.0
+Device:0,Time:63641360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 63.700015%).
+Device:64,Time:63729395,0.0
+Device:0,Time:63741360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 63.800015%).
+Device:64,Time:63829395,0.0
+Device:0,Time:63841360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 63.900014999999996%).
+Device:64,Time:63929395,0.0
+Device:0,Time:63941360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 64.000015%).
+Device:64,Time:64029395,0.0
+Device:0,Time:64041360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 64.100015%).
+Device:64,Time:64129395,0.0
+Device:0,Time:64141360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 64.200015%).
+Device:64,Time:64229395,0.0
+Device:0,Time:64241360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 64.300015%).
+Device:64,Time:64329395,0.0
+Device:0,Time:64341360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 64.400015%).
+Device:64,Time:64429395,0.0
+Device:0,Time:64441360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 64.500015%).
+Device:64,Time:64529395,0.0
+Device:0,Time:64541360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 64.600015%).
+Device:64,Time:64629395,0.0
+Device:0,Time:64641360,0.0
+Elapsed 0.1 ms simulation in 0.01s real (total progress: 64.700015%).
+Device:64,Time:64729395,0.0
+Device:0,Time:64741360,0.0
+Elapsed 0.1 ms simulation in 0.002s real (total progress: 64.800015%).
+Device:64,Time:64829395,0.0
+Device:0,Time:64841360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 64.900015%).
+Device:64,Time:64929395,0.0
+Device:0,Time:64941360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 65.000015%).
+Device:64,Time:65029395,0.0
+Device:0,Time:65041360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 65.100015%).
+Device:64,Time:65129395,0.0
+Device:0,Time:65141360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 65.200015%).
+Device:64,Time:65229395,0.0
+Device:0,Time:65241360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 65.300015%).
+Device:64,Time:65329395,0.0
+Device:0,Time:65341360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 65.400015%).
+Device:64,Time:65429395,0.0
+Device:0,Time:65441360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 65.500015%).
+Device:64,Time:65529395,0.0
+Device:0,Time:65541360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 65.600015%).
+Device:64,Time:65629395,0.0
+Device:0,Time:65641360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 65.70001500000001%).
+Device:64,Time:65729395,0.0
+Device:0,Time:65741360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 65.800015%).
+Device:64,Time:65829395,0.0
+Device:0,Time:65841360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 65.900015%).
+Device:64,Time:65929395,0.0
+Device:0,Time:65941360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 66.000015%).
+Device:64,Time:66029395,0.0
+Device:0,Time:66041360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 66.100015%).
+Device:64,Time:66129395,0.0
+Device:0,Time:66141360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 66.20001500000001%).
+Device:64,Time:66229395,0.0
+Device:0,Time:66241360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 66.300015%).
+Device:64,Time:66329395,0.0
+Device:0,Time:66341360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 66.400015%).
+Device:64,Time:66429395,0.0
+Device:0,Time:66441360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 66.500015%).
+Device:64,Time:66529395,0.0
+Device:0,Time:66541360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 66.600015%).
+Device:64,Time:66629395,0.0
+Device:0,Time:66641360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 66.70001500000001%).
+Device:64,Time:66729395,0.0
+Device:0,Time:66741360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 66.800015%).
+Device:64,Time:66829395,0.0
+Device:0,Time:66841360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 66.900015%).
+Device:64,Time:66929395,0.0
+Device:0,Time:66941360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 67.000015%).
+Device:64,Time:67029395,0.0
+Device:0,Time:67041360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 67.100015%).
+Device:64,Time:67129395,0.0
+Device:0,Time:67141360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 67.20001500000001%).
+Device:64,Time:67229395,0.0
+Device:0,Time:67241360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 67.300015%).
+Device:64,Time:67329395,0.0
+Device:0,Time:67341360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 67.400015%).
+Device:64,Time:67429395,0.0
+Device:0,Time:67441360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 67.500015%).
+Device:64,Time:67529395,0.0
+Device:0,Time:67541360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 67.600015%).
+Device:64,Time:67629395,0.0
+Device:0,Time:67641360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 67.70001500000001%).
+Device:64,Time:67729395,0.0
+Device:0,Time:67741360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 67.800015%).
+Device:64,Time:67829395,0.0
+Device:0,Time:67841360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 67.900015%).
+Device:64,Time:67929395,0.0
+Device:0,Time:67941360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 68.000015%).
+Device:64,Time:68029395,0.0
+Device:0,Time:68041360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 68.100015%).
+Device:64,Time:68129395,0.0
+Device:0,Time:68141360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 68.20001500000001%).
+Device:64,Time:68229395,0.0
+Device:0,Time:68241360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 68.300015%).
+Device:64,Time:68329395,0.0
+Device:0,Time:68341360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 68.400015%).
+Device:64,Time:68429395,0.0
+Device:0,Time:68441360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 68.500015%).
+Device:64,Time:68529395,0.0
+Device:0,Time:68541360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 68.600015%).
+Device:64,Time:68629395,0.0
+Device:0,Time:68641360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 68.70001500000001%).
+Device:64,Time:68729395,0.0
+Device:0,Time:68741360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 68.800015%).
+Device:64,Time:68829395,0.0
+Device:0,Time:68841360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 68.900015%).
+Device:64,Time:68929395,0.0
+Device:0,Time:68941360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 69.000015%).
+Device:64,Time:69029395,0.0
+Device:0,Time:69041360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 69.100015%).
+Device:64,Time:69129395,0.0
+Device:0,Time:69141360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 69.20001500000001%).
+Device:64,Time:69229395,0.0
+Device:0,Time:69241360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 69.300015%).
+Device:64,Time:69329395,0.0
+Device:0,Time:69341360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 69.40001500000001%).
+Device:64,Time:69429395,0.0
+Device:0,Time:69441360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 69.500015%).
+Device:64,Time:69529395,0.0
+Device:0,Time:69541360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 69.600015%).
+Device:64,Time:69629395,0.0
+Device:0,Time:69641360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 69.70001500000001%).
+Device:64,Time:69729395,0.0
+Device:0,Time:69741360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 69.800015%).
+Device:64,Time:69829395,0.0
+Device:0,Time:69841360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 69.90001500000001%).
+Device:64,Time:69929395,0.0
+Device:0,Time:69941360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 70.000015%).
+Device:64,Time:70029395,0.0
+Device:0,Time:70041360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 70.100015%).
+Device:64,Time:70129395,0.0
+Device:0,Time:70141360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 70.20001500000001%).
+Device:64,Time:70229395,0.0
+Device:0,Time:70241360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 70.300015%).
+Device:64,Time:70329395,0.0
+Device:0,Time:70341360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 70.40001500000001%).
+Device:64,Time:70429395,0.0
+Device:0,Time:70441360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 70.500015%).
+Device:64,Time:70529395,0.0
+Device:0,Time:70541360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 70.600015%).
+Device:64,Time:70629395,0.0
+Device:0,Time:70641360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 70.70001500000001%).
+Device:64,Time:70729395,0.0
+Device:0,Time:70741360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 70.800015%).
+Device:64,Time:70829395,0.0
+Device:0,Time:70841360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 70.90001500000001%).
+Device:64,Time:70929395,0.0
+Device:0,Time:70941360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 71.000015%).
+Device:64,Time:71029395,0.0
+Device:0,Time:71041360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 71.100015%).
+Device:64,Time:71129395,0.0
+Device:0,Time:71141360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 71.20001500000001%).
+Device:64,Time:71229395,0.0
+Device:0,Time:71241360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 71.300015%).
+Device:64,Time:71329395,0.0
+Device:0,Time:71341360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 71.400015%).
+Device:64,Time:71429395,0.0
+Device:0,Time:71441360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 71.50001499999999%).
+Device:64,Time:71529395,0.0
+Device:0,Time:71541360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 71.600015%).
+Device:64,Time:71629395,0.0
+Device:0,Time:71641360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 71.700015%).
+Device:64,Time:71729395,0.0
+Device:0,Time:71741360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 71.800015%).
+Device:64,Time:71829395,0.0
+Device:0,Time:71841360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 71.900015%).
+Device:64,Time:71929395,0.0
+Device:0,Time:71941360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 72.00001499999999%).
+Device:64,Time:72029395,0.0
+Device:0,Time:72041360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 72.100015%).
+Device:64,Time:72129395,0.0
+Device:0,Time:72141360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 72.200015%).
+Device:64,Time:72229395,0.0
+Device:0,Time:72241360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 72.300015%).
+Device:64,Time:72329395,0.0
+Device:0,Time:72341360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 72.400015%).
+Device:64,Time:72429395,0.0
+Device:0,Time:72441360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 72.50001499999999%).
+Device:64,Time:72529395,0.0
+Device:0,Time:72541360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 72.600015%).
+Device:64,Time:72629395,0.0
+Device:0,Time:72641360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 72.700015%).
+Device:64,Time:72729395,0.0
+Device:0,Time:72741360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 72.800015%).
+Device:64,Time:72829395,0.0
+Device:0,Time:72841360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 72.900015%).
+Device:64,Time:72929395,0.0
+Device:0,Time:72941360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 73.00001499999999%).
+Device:64,Time:73029395,0.0
+Device:0,Time:73041360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 73.100015%).
+Device:64,Time:73129395,0.0
+Device:0,Time:73141360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 73.200015%).
+Device:64,Time:73229395,0.0
+Device:0,Time:73241360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 73.300015%).
+Device:64,Time:73329395,0.0
+Device:0,Time:73341360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 73.400015%).
+Device:64,Time:73429395,0.0
+Device:0,Time:73441360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 73.50001499999999%).
+Device:64,Time:73529395,0.0
+Device:0,Time:73541360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 73.600015%).
+Device:64,Time:73629395,0.0
+Device:0,Time:73641360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 73.700015%).
+Device:64,Time:73729395,0.0
+Device:0,Time:73741360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 73.800015%).
+Device:64,Time:73829395,0.0
+Device:0,Time:73841360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 73.900015%).
+Device:64,Time:73929395,0.0
+Device:0,Time:73941360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 74.00001499999999%).
+Device:64,Time:74029395,0.0
+Device:0,Time:74041360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 74.100015%).
+Device:64,Time:74129395,0.0
+Device:0,Time:74141360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 74.200015%).
+Device:64,Time:74229395,0.0
+Device:0,Time:74241360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 74.300015%).
+Device:64,Time:74329395,0.0
+Device:0,Time:74341360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 74.400015%).
+Device:64,Time:74429395,0.0
+Device:0,Time:74441360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 74.50001499999999%).
+Device:64,Time:74529395,0.0
+Device:0,Time:74541360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 74.600015%).
+Device:64,Time:74629395,0.0
+Device:0,Time:74641360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 74.700015%).
+Device:64,Time:74729395,0.0
+Device:0,Time:74741360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 74.800015%).
+Device:64,Time:74829395,0.0
+Device:0,Time:74841360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 74.900015%).
+Device:64,Time:74929395,0.0
+Device:0,Time:74941360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 75.00001499999999%).
+Device:64,Time:75029395,0.0
+Device:0,Time:75041360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 75.100015%).
+Device:64,Time:75129395,0.0
+Device:0,Time:75141360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 75.200015%).
+Device:64,Time:75229395,0.0
+Device:0,Time:75241360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 75.300015%).
+Device:64,Time:75329395,0.0
+Device:0,Time:75341360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 75.400015%).
+Device:64,Time:75429395,0.0
+Device:0,Time:75441360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 75.500015%).
+Device:64,Time:75529395,0.0
+Device:0,Time:75541360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 75.600015%).
+Device:64,Time:75629395,0.0
+Device:0,Time:75641360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 75.700015%).
+Device:64,Time:75729395,0.0
+Device:0,Time:75741360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 75.800015%).
+Device:64,Time:75829395,0.0
+Device:0,Time:75841360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 75.900015%).
+Device:64,Time:75929395,0.0
+Device:0,Time:75941360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 76.000015%).
+Device:64,Time:76029395,0.0
+Device:0,Time:76041360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 76.100015%).
+Device:64,Time:76129395,0.0
+Device:0,Time:76141360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 76.200015%).
+Device:64,Time:76229395,0.0
+Device:0,Time:76241360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 76.300015%).
+Device:64,Time:76329395,0.0
+Device:0,Time:76341360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 76.400015%).
+Device:64,Time:76429395,0.0
+Device:0,Time:76441360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 76.500015%).
+Device:64,Time:76529395,0.0
+Device:0,Time:76541360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 76.600015%).
+Device:64,Time:76629395,0.0
+Device:0,Time:76641360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 76.700015%).
+Device:64,Time:76729395,0.0
+Device:0,Time:76741360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 76.800015%).
+Device:64,Time:76829395,0.0
+Device:0,Time:76841360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 76.900015%).
+Device:64,Time:76929395,0.0
+Device:0,Time:76941360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 77.000015%).
+Device:64,Time:77029395,0.0
+Device:0,Time:77041360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 77.100015%).
+Device:64,Time:77129395,0.0
+Device:0,Time:77141360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 77.200015%).
+Device:64,Time:77229395,0.0
+Device:0,Time:77241360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 77.300015%).
+Device:64,Time:77329395,0.0
+Device:0,Time:77341360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 77.400015%).
+Device:64,Time:77429395,0.0
+Device:0,Time:77441360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 77.500015%).
+Device:64,Time:77529395,0.0
+Device:0,Time:77541360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 77.600015%).
+Device:64,Time:77629395,0.0
+Device:0,Time:77641360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 77.700015%).
+Device:64,Time:77729395,0.0
+Device:0,Time:77741360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 77.800015%).
+Device:64,Time:77829395,0.0
+Device:0,Time:77841360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 77.900015%).
+Device:64,Time:77929395,0.0
+Device:0,Time:77941360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 78.000015%).
+Device:64,Time:78029395,0.0
+Device:0,Time:78041360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 78.100015%).
+Device:64,Time:78129395,0.0
+Device:0,Time:78141360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 78.20001500000001%).
+Device:64,Time:78229395,0.0
+Device:0,Time:78241360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 78.300015%).
+Device:64,Time:78329395,0.0
+Device:0,Time:78341360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 78.400015%).
+Device:64,Time:78429395,0.0
+Device:0,Time:78441360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 78.500015%).
+Device:64,Time:78529395,0.0
+Device:0,Time:78541360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 78.600015%).
+Device:64,Time:78629395,0.0
+Device:0,Time:78641360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 78.70001500000001%).
+Device:64,Time:78729395,0.0
+Device:0,Time:78741360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 78.800015%).
+Device:64,Time:78829395,0.0
+Device:0,Time:78841360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 78.900015%).
+Device:64,Time:78929395,0.0
+Device:0,Time:78941360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 79.000015%).
+Device:64,Time:79029395,0.0
+Device:0,Time:79041360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 79.100015%).
+Device:64,Time:79129395,0.0
+Device:0,Time:79141360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 79.20001500000001%).
+Device:64,Time:79229395,0.0
+Device:0,Time:79241360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 79.300015%).
+Device:64,Time:79329395,0.0
+Device:0,Time:79341360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 79.400015%).
+Device:64,Time:79429395,0.0
+Device:0,Time:79441360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 79.500015%).
+Device:64,Time:79529395,0.0
+Device:0,Time:79541360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 79.600015%).
+Device:64,Time:79629395,0.0
+Device:0,Time:79641360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 79.70001500000001%).
+Device:64,Time:79729395,0.0
+Device:0,Time:79741360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 79.800015%).
+Device:64,Time:79829395,0.0
+Device:0,Time:79841360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 79.900015%).
+Device:64,Time:79929395,0.0
+Device:0,Time:79941360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 80.000015%).
+Device:64,Time:80029395,0.0
+Device:0,Time:80041360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 80.100015%).
+Device:64,Time:80129395,0.0
+Device:0,Time:80141360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 80.20001500000001%).
+Device:64,Time:80229395,0.0
+Device:0,Time:80241360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 80.300015%).
+Device:64,Time:80329395,0.0
+Device:0,Time:80341360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 80.400015%).
+Device:64,Time:80429395,0.0
+Device:0,Time:80441360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 80.500015%).
+Device:64,Time:80529395,0.0
+Device:0,Time:80541360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 80.600015%).
+Device:64,Time:80629395,0.0
+Device:0,Time:80641360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 80.70001500000001%).
+Device:64,Time:80729395,0.0
+Device:0,Time:80741360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 80.800015%).
+Device:64,Time:80829395,0.0
+Device:0,Time:80841360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 80.900015%).
+Device:64,Time:80929395,0.0
+Device:0,Time:80941360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 81.000015%).
+Device:64,Time:81029395,0.0
+Device:0,Time:81041360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 81.100015%).
+Device:64,Time:81129395,0.0
+Device:0,Time:81141360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 81.20001500000001%).
+Device:64,Time:81229395,0.0
+Device:0,Time:81241360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 81.300015%).
+Device:64,Time:81329395,0.0
+Device:0,Time:81341360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 81.400015%).
+Device:64,Time:81429395,0.0
+Device:0,Time:81441360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 81.500015%).
+Device:64,Time:81529395,0.0
+Device:0,Time:81541360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 81.600015%).
+Device:64,Time:81629395,0.0
+Device:0,Time:81641360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 81.70001500000001%).
+Device:64,Time:81729395,0.0
+Device:0,Time:81741360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 81.800015%).
+Device:64,Time:81829395,0.0
+Device:0,Time:81841360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 81.90001500000001%).
+Device:64,Time:81929395,0.0
+Device:0,Time:81941360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 82.000015%).
+Device:64,Time:82029395,0.0
+Device:0,Time:82041360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 82.100015%).
+Device:64,Time:82129395,0.0
+Device:0,Time:82141360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 82.20001500000001%).
+Device:64,Time:82229395,0.0
+Device:0,Time:82241360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 82.300015%).
+Device:64,Time:82329395,0.0
+Device:0,Time:82341360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 82.40001500000001%).
+Device:64,Time:82429395,0.0
+Device:0,Time:82441360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 82.500015%).
+Device:64,Time:82529395,0.0
+Device:0,Time:82541360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 82.600015%).
+Device:64,Time:82629395,0.0
+Device:0,Time:82641360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 82.70001500000001%).
+Device:64,Time:82729395,0.0
+Device:0,Time:82741360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 82.800015%).
+Device:64,Time:82829395,0.0
+Device:0,Time:82841360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 82.90001500000001%).
+Device:64,Time:82929395,0.0
+Device:0,Time:82941360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 83.000015%).
+Device:64,Time:83029395,0.0
+Device:0,Time:83041360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 83.100015%).
+Device:64,Time:83129395,0.0
+Device:0,Time:83141360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 83.20001500000001%).
+Device:64,Time:83229395,0.0
+Device:0,Time:83241360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 83.300015%).
+Device:64,Time:83329395,0.0
+Device:0,Time:83341360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 83.40001500000001%).
+Device:64,Time:83429395,0.0
+Device:0,Time:83441360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 83.500015%).
+Device:64,Time:83529395,0.0
+Device:0,Time:83541360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 83.600015%).
+Device:64,Time:83629395,0.0
+Device:0,Time:83641360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 83.70001500000001%).
+Device:64,Time:83729395,0.0
+Device:0,Time:83741360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 83.800015%).
+Device:64,Time:83829395,0.0
+Device:0,Time:83841360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 83.900015%).
+Device:64,Time:83929395,0.0
+Device:0,Time:83941360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 84.00001499999999%).
+Device:64,Time:84029395,0.0
+Device:0,Time:84041360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 84.100015%).
+Device:64,Time:84129395,0.0
+Device:0,Time:84141360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 84.200015%).
+Device:64,Time:84229395,0.0
+Device:0,Time:84241360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 84.300015%).
+Device:64,Time:84329395,0.0
+Device:0,Time:84341360,0.0
+Elapsed 0.1 ms simulation in 0.002s real (total progress: 84.400015%).
+Device:64,Time:84429395,0.0
+Device:0,Time:84441360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 84.50001499999999%).
+Device:64,Time:84529395,0.0
+Device:0,Time:84541360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 84.600015%).
+Device:64,Time:84629395,0.0
+Device:0,Time:84641360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 84.700015%).
+Device:64,Time:84729395,0.0
+Device:0,Time:84741360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 84.800015%).
+Device:64,Time:84829395,0.0
+Device:0,Time:84841360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 84.900015%).
+Device:64,Time:84929395,0.0
+Device:0,Time:84941360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 85.00001499999999%).
+Device:64,Time:85029395,0.0
+Device:0,Time:85041360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 85.100015%).
+Device:64,Time:85129395,0.0
+Device:0,Time:85141360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 85.200015%).
+Device:64,Time:85229395,0.0
+Device:0,Time:85241360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 85.300015%).
+Device:64,Time:85329395,0.0
+Device:0,Time:85341360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 85.400015%).
+Device:64,Time:85429395,0.0
+Device:0,Time:85441360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 85.50001499999999%).
+Device:64,Time:85529395,0.0
+Device:0,Time:85541360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 85.600015%).
+Device:64,Time:85629395,0.0
+Device:0,Time:85641360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 85.700015%).
+Device:64,Time:85729395,0.0
+Device:0,Time:85741360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 85.800015%).
+Device:64,Time:85829395,0.0
+Device:0,Time:85841360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 85.900015%).
+Device:64,Time:85929395,0.0
+Device:0,Time:85941360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 86.00001499999999%).
+Device:64,Time:86029395,0.0
+Device:0,Time:86041360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 86.100015%).
+Device:64,Time:86129395,0.0
+Device:0,Time:86141360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 86.200015%).
+Device:64,Time:86229395,0.0
+Device:0,Time:86241360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 86.300015%).
+Device:64,Time:86329395,0.0
+Device:0,Time:86341360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 86.400015%).
+Device:64,Time:86429395,0.0
+Device:0,Time:86441360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 86.50001499999999%).
+Device:64,Time:86529395,0.0
+Device:0,Time:86541360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 86.600015%).
+Device:64,Time:86629395,0.0
+Device:0,Time:86641360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 86.700015%).
+Device:64,Time:86729395,0.0
+Device:0,Time:86741360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 86.800015%).
+Device:64,Time:86829395,0.0
+Device:0,Time:86841360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 86.900015%).
+Device:64,Time:86929395,0.0
+Device:0,Time:86941360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 87.00001499999999%).
+Device:64,Time:87029395,0.0
+Device:0,Time:87041360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 87.100015%).
+Device:64,Time:87129395,0.0
+Device:0,Time:87141360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 87.200015%).
+Device:64,Time:87229395,0.0
+Device:0,Time:87241360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 87.300015%).
+Device:64,Time:87329395,0.0
+Device:0,Time:87341360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 87.400015%).
+Device:64,Time:87429395,0.0
+Device:0,Time:87441360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 87.50001499999999%).
+Device:64,Time:87529395,0.0
+Device:0,Time:87541360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 87.600015%).
+Device:64,Time:87629395,0.0
+Device:0,Time:87641360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 87.700015%).
+Device:64,Time:87729395,0.0
+Device:0,Time:87741360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 87.800015%).
+Device:64,Time:87829395,0.0
+Device:0,Time:87841360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 87.900015%).
+Device:64,Time:87929395,0.0
+Device:0,Time:87941360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 88.000015%).
+Device:64,Time:88029395,0.0
+Device:0,Time:88041360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 88.100015%).
+Device:64,Time:88129395,0.0
+Device:0,Time:88141360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 88.200015%).
+Device:64,Time:88229395,0.0
+Device:0,Time:88241360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 88.300015%).
+Device:64,Time:88329395,0.0
+Device:0,Time:88341360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 88.400015%).
+Device:64,Time:88429395,0.0
+Device:0,Time:88441360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 88.500015%).
+Device:64,Time:88529395,0.0
+Device:0,Time:88541360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 88.600015%).
+Device:64,Time:88629395,0.0
+Device:0,Time:88641360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 88.700015%).
+Device:64,Time:88729395,0.0
+Device:0,Time:88741360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 88.800015%).
+Device:64,Time:88829395,0.0
+Device:0,Time:88841360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 88.900015%).
+Device:64,Time:88929395,0.0
+Device:0,Time:88941360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 89.000015%).
+Device:64,Time:89029395,0.0
+Device:0,Time:89041360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 89.100015%).
+Device:64,Time:89129395,0.0
+Device:0,Time:89141360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 89.200015%).
+Device:64,Time:89229395,0.0
+Device:0,Time:89241360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 89.300015%).
+Device:64,Time:89329395,0.0
+Device:0,Time:89341360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 89.400015%).
+Device:64,Time:89429395,0.0
+Device:0,Time:89441360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 89.500015%).
+Device:64,Time:89529395,0.0
+Device:0,Time:89541360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 89.600015%).
+Device:64,Time:89629395,0.0
+Device:0,Time:89641360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 89.700015%).
+Device:64,Time:89729395,0.0
+Device:0,Time:89741360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 89.800015%).
+Device:64,Time:89829395,0.0
+Device:0,Time:89841360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 89.900015%).
+Device:64,Time:89929395,0.0
+Device:0,Time:89941360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 90.000015%).
+Device:64,Time:90029395,0.0
+Device:0,Time:90041360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 90.100015%).
+Device:64,Time:90129395,0.0
+Device:0,Time:90141360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 90.200015%).
+Device:64,Time:90229395,0.0
+Device:0,Time:90241360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 90.300015%).
+Device:64,Time:90329395,0.0
+Device:0,Time:90341360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 90.400015%).
+Device:64,Time:90429395,0.0
+Device:0,Time:90441360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 90.500015%).
+Device:64,Time:90529395,0.0
+Device:0,Time:90541360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 90.600015%).
+Device:64,Time:90629395,0.0
+Device:0,Time:90641360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 90.70001500000001%).
+Device:64,Time:90729395,0.0
+Device:0,Time:90741360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 90.800015%).
+Device:64,Time:90829395,0.0
+Device:0,Time:90841360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 90.900015%).
+Device:64,Time:90929395,0.0
+Device:0,Time:90941360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 91.000015%).
+Device:64,Time:91029395,0.0
+Device:0,Time:91041360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 91.100015%).
+Device:64,Time:91129395,0.0
+Device:0,Time:91141360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 91.20001500000001%).
+Device:64,Time:91229395,0.0
+Device:0,Time:91241360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 91.300015%).
+Device:64,Time:91329395,0.0
+Device:0,Time:91341360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 91.400015%).
+Device:64,Time:91429395,0.0
+Device:0,Time:91441360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 91.500015%).
+Device:64,Time:91529395,0.0
+Device:0,Time:91541360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 91.600015%).
+Device:64,Time:91629395,0.0
+Device:0,Time:91641360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 91.70001500000001%).
+Device:64,Time:91729395,0.0
+Device:0,Time:91741360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 91.800015%).
+Device:64,Time:91829395,0.0
+Device:0,Time:91841360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 91.900015%).
+Device:64,Time:91929395,0.0
+Device:0,Time:91941360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 92.000015%).
+Device:64,Time:92029395,0.0
+Device:0,Time:92041360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 92.100015%).
+Device:64,Time:92129395,0.0
+Device:0,Time:92141360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 92.20001500000001%).
+Device:64,Time:92229395,0.0
+Device:0,Time:92241360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 92.300015%).
+Device:64,Time:92329395,0.0
+Device:0,Time:92341360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 92.400015%).
+Device:64,Time:92429395,0.0
+Device:0,Time:92441360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 92.500015%).
+Device:64,Time:92529395,0.0
+Device:0,Time:92541360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 92.600015%).
+Device:64,Time:92629395,0.0
+Device:0,Time:92641360,0.0
+Elapsed 0.1 ms simulation in 0.002s real (total progress: 92.70001500000001%).
+Device:64,Time:92729395,0.0
+Device:0,Time:92741360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 92.800015%).
+Device:64,Time:92829395,0.0
+Device:0,Time:92841360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 92.900015%).
+Device:64,Time:92929395,0.0
+Device:0,Time:92941360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 93.000015%).
+Device:64,Time:93029395,0.0
+Device:0,Time:93041360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 93.100015%).
+Device:64,Time:93129395,0.0
+Device:0,Time:93141360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 93.20001500000001%).
+Device:64,Time:93229395,0.0
+Device:0,Time:93241360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 93.300015%).
+Device:64,Time:93329395,0.0
+Device:0,Time:93341360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 93.400015%).
+Device:64,Time:93429395,0.0
+Device:0,Time:93441360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 93.500015%).
+Device:64,Time:93529395,0.0
+Device:0,Time:93541360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 93.600015%).
+Device:64,Time:93629395,0.0
+Device:0,Time:93641360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 93.70001500000001%).
+Device:64,Time:93729395,0.0
+Device:0,Time:93741360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 93.800015%).
+Device:64,Time:93829395,0.0
+Device:0,Time:93841360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 93.900015%).
+Device:64,Time:93929395,0.0
+Device:0,Time:93941360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 94.000015%).
+Device:64,Time:94029395,0.0
+Device:0,Time:94041360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 94.100015%).
+Device:64,Time:94129395,0.0
+Device:0,Time:94141360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 94.20001500000001%).
+Device:64,Time:94229395,0.0
+Device:0,Time:94241360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 94.300015%).
+Device:64,Time:94329395,0.0
+Device:0,Time:94341360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 94.40001500000001%).
+Device:64,Time:94429395,0.0
+Device:0,Time:94441360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 94.500015%).
+Device:64,Time:94529395,0.0
+Device:0,Time:94541360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 94.600015%).
+Device:64,Time:94629395,0.0
+Device:0,Time:94641360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 94.70001500000001%).
+Device:64,Time:94729395,0.0
+Device:0,Time:94741360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 94.800015%).
+Device:64,Time:94829395,0.0
+Device:0,Time:94841360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 94.90001500000001%).
+Device:64,Time:94929395,0.0
+Device:0,Time:94941360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 95.000015%).
+Device:64,Time:95029395,0.0
+Device:0,Time:95041360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 95.100015%).
+Device:64,Time:95129395,0.0
+Device:0,Time:95141360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 95.20001500000001%).
+Device:64,Time:95229395,0.0
+Device:0,Time:95241360,0.0
+Elapsed 0.1 ms simulation in 0.007s real (total progress: 95.300015%).
+Device:64,Time:95329395,0.0
+Device:0,Time:95341360,0.0
+Elapsed 0.1 ms simulation in 0.002s real (total progress: 95.40001500000001%).
+Device:64,Time:95429395,0.0
+Device:0,Time:95441360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 95.500015%).
+Device:64,Time:95529395,0.0
+Device:0,Time:95541360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 95.600015%).
+Device:64,Time:95629395,0.0
+Device:0,Time:95641360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 95.70001500000001%).
+Device:64,Time:95729395,0.0
+Device:0,Time:95741360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 95.800015%).
+Device:64,Time:95829395,0.0
+Device:0,Time:95841360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 95.90001500000001%).
+Device:64,Time:95929395,0.0
+Device:0,Time:95941360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 96.000015%).
+Device:64,Time:96029395,0.0
+Device:0,Time:96041360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 96.100015%).
+Device:64,Time:96129395,0.0
+Device:0,Time:96141360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 96.20001500000001%).
+Device:64,Time:96229395,0.0
+Device:0,Time:96241360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 96.300015%).
+Device:64,Time:96329395,0.0
+Device:0,Time:96341360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 96.400015%).
+Device:64,Time:96429395,0.0
+Device:0,Time:96441360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 96.50001499999999%).
+Device:64,Time:96529395,0.0
+Device:0,Time:96541360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 96.600015%).
+Device:64,Time:96629395,0.0
+Device:0,Time:96641360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 96.700015%).
+Device:64,Time:96729395,0.0
+Device:0,Time:96741360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 96.800015%).
+Device:64,Time:96829395,0.0
+Device:0,Time:96841360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 96.900015%).
+Device:64,Time:96929395,0.0
+Device:0,Time:96941360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 97.00001499999999%).
+Device:64,Time:97029395,0.0
+Device:0,Time:97041360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 97.100015%).
+Device:64,Time:97129395,0.0
+Device:0,Time:97141360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 97.200015%).
+Device:64,Time:97229395,0.0
+Device:0,Time:97241360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 97.300015%).
+Device:64,Time:97329395,0.0
+Device:0,Time:97341360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 97.400015%).
+Device:64,Time:97429395,0.0
+Device:0,Time:97441360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 97.50001499999999%).
+Device:64,Time:97529395,0.0
+Device:0,Time:97541360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 97.600015%).
+Device:64,Time:97629395,0.0
+Device:0,Time:97641360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 97.700015%).
+Device:64,Time:97729395,0.0
+Device:0,Time:97741360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 97.800015%).
+Device:64,Time:97829395,0.0
+Device:0,Time:97841360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 97.900015%).
+Device:64,Time:97929395,0.0
+Device:0,Time:97941360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 98.00001499999999%).
+Device:64,Time:98029395,0.0
+Device:0,Time:98041360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 98.100015%).
+Device:64,Time:98129395,0.0
+Device:0,Time:98141360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 98.200015%).
+Device:64,Time:98229395,0.0
+Device:0,Time:98241360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 98.300015%).
+Device:64,Time:98329395,0.0
+Device:0,Time:98341360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 98.400015%).
+Device:64,Time:98429395,0.0
+Device:0,Time:98441360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 98.50001499999999%).
+Device:64,Time:98529395,0.0
+Device:0,Time:98541360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 98.600015%).
+Device:64,Time:98629395,0.0
+Device:0,Time:98641360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 98.700015%).
+Device:64,Time:98729395,0.0
+Device:0,Time:98741360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 98.800015%).
+Device:64,Time:98829395,0.0
+Device:0,Time:98841360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 98.900015%).
+Device:64,Time:98929395,0.0
+Device:0,Time:98941360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 99.00001499999999%).
+Device:64,Time:99029395,0.0
+Device:0,Time:99041360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 99.100015%).
+Device:64,Time:99129395,0.0
+Device:0,Time:99141360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 99.200015%).
+Device:64,Time:99229395,0.0
+Device:0,Time:99241360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 99.300015%).
+Device:64,Time:99329395,0.0
+Device:0,Time:99341360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 99.400015%).
+Device:64,Time:99429395,0.0
+Device:0,Time:99441360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 99.50001499999999%).
+Device:64,Time:99529395,0.0
+Device:0,Time:99541360,0.0
+Elapsed 0.1 ms simulation in 0.0s real (total progress: 99.600015%).
+Device:64,Time:99629395,0.0
+Device:0,Time:99641360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 99.700015%).
+Device:64,Time:99729395,0.0
+Device:0,Time:99741360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 99.800015%).
+Device:64,Time:99829395,0.0
+Device:0,Time:99841360,0.0
+Elapsed 0.1 ms simulation in 0.001s real (total progress: 99.900015%).
+Device:64,Time:99929395,0.0
+Device:0,Time:99941360,0.0
+Simulation finished (simulated 0.1s in a real-world time of 3415.685s).

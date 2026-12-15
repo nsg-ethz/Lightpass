@@ -1,7 +1,7 @@
 \begin{tikzpicture}
 \pgfplotsset{every axis/.append style={font=\large,line width=1pt,tick style={line width=0.8pt}},height=25mm}
 \begin{axis}[ 
- title=,ylabel style={at={(axis description cs:-0.1,.5)},anchor=south,align=center}, tick pos=left, ylabel={\footnotesize Runtime [$\mu$s]}, xlabel={\# Packet Switch Ports}, scaled ticks=false,ticklabel style={/pgf/number format/fixed,/pgf/number format/.cd, 1000 sep = {}},ymin=-100, ymax=1000,axis on top, name=first plot, legend style={at={(0.45,1.1)},draw=none,anchor=south},legend columns=-1, xlabel style={yshift=1mm}] 
+ title=,ylabel style={at={(axis description cs:-0.12,.5)},anchor=south,align=center}, tick pos=left, ylabel={\footnotesize Runtime [$\mu$s]}, xlabel={\# Packet Switch Ports}, scaled ticks=false,ticklabel style={/pgf/number format/fixed,/pgf/number format/.cd, 1000 sep = {}},ymin=-100, ymax=1100,axis on top, name=first plot, legend style={at={(0.45,1.1)},draw=none,anchor=south},legend columns=-1, xlabel style={yshift=1mm}] 
 \addplot [mylightgreen,mark=*] table { 
  
 Ports "Time [us]"

@@ -1,0 +1,11 @@
+Seed randomly chosen: FALSE
+Seed: 8278897294
+OVERRODE_TOPOLOGY_FILE_WITH_SERVER_EXTENSION: servers/node=32
+ARG_OVERRIDE_PARAM(scenario_topology_file): temp/ml_ring/base/static_oneone_ml_ring_bw_6400/extended_topology.txt
+Port: ECN_TAIL_DROP(maxQueueSizeBytes=2560000, ecnThresholdKBytes=640000)
+Network device flowlet intermediary: IDENTITY
+Network device: OCS_SWITCH(numNodes=2144)
+Link: PERFECT_SIMPLE_LINK(delayNs=1000, bandwidthBitPerNs=800)
+Transport layer: DCTCP
+Routing: ECMP
+Flow planner: FROM_STRING_ARRIVAL_PLANNER(arrivals=../trace_files//flows/ml_ring.flows)
