@@ -373,7 +373,7 @@ public class OcsSwitch extends NetworkDevice implements EcmpSwitchRoutingInterfa
             this.count_total = 0;
             return;
         }
-        if (this.identifier % 64 < 2) {
+        if (false) {
             try {
                 String fileName = "./test/output_" + Integer.toString(this.identifier) + ".txt";
                 BufferedWriter writer = new BufferedWriter(new FileWriter(fileName, true));

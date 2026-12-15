@@ -31,59 +31,44 @@ def check_screens():
     # print(output)
     print(output.count(".properties") + (output.count("o7")+output.count("o15"))*0.5)
     # count o7 and 15 as 1.5 since they consume more memory
-    if sum(os.path.getsize("./test/" + f) for f in os.listdir('./test/')) > 400*(10**6):
-        print("delete test folder")
-        subprocess.run(f"rm ./test/*", shell=True, stdout=subprocess.PIPE, check=False)
 
     return output.count(".properties") + (output.count("o7")+output.count("o15"))*0.5
 
 
 commands = []
 
-#architectures = ["base", "static", "ocs"]
-architectures = ["static_new"]
+architectures = ["base", "static", "ocs","static_new"]
 MAX_Screen = 20
 
 folders = []
 folders += ["host"]
-#folders += ["base/load"]
-#folders += ["base/oneone_load/"]
-#folders += ["base/skew/"]
-#folders += ["base/oneone_skew/"]
-#folders += ["buffer","bw"]
-#folders += ["noecmp/"]
-#folders += ["fail/load/","fail/oneone_load"]
-#folders += ["inrack/base","inrack/oneone"]
-#folders += ["threestage_base/load","threestage_o3/load","threestage_o7/load","threestage_o15/load"]
-#folders += ["threestage_base/oneone_load","threestage_o3/oneone_load","threestage_o7/oneone_load","threestage_o15/oneone_load"]
-#folders += ["o3/load","o7/load","o15/load"]
-#folders += ["o3/oneone_load","o7/oneone_load","o15/oneone_load"]
-#folders += ["bundle/bundle-2","bundle/bundle-4","bundle/bundle-8"]
-#folders += ["lanes/load/","lanes/oneone_load"]
-#folders += ["reconf/"]
-#folders += ["motivation/"]
-#folders += ["multi/hadoop/"]
-#folders += ["multi/web/"]
-#folders += ["multi-cs/cs-2","multi-cs/cs-4","multi-cs/cs-8"]
-#folders += ["multiadapt/web/"] 
+folders += ["base/load"]
+folders += ["base/skew/"]
+folders += ["buffer","bw"]
+folders += ["fail/load/"]
+folders += ["inrack/base"]
+folders += ["threestage_base/load","threestage_o3/load","threestage_o7/load","threestage_o15/load"]
+folders += ["o3/load","o7/load","o15/load"]
+folders += ["bundle/bundle-2","bundle/bundle-4","bundle/bundle-8"]
+folders += ["reconf/"]
+folders += ["multi/hadoop/"]
+folders += ["multi/web/"]
+folders += ["multi-cs/cs-2","multi-cs/cs-4","multi-cs/cs-8"]
+folders += ["multiadapt/web/"] 
 
 folder_cust = [
-#    "shuffle/base","stride/base",
-#    "shuffle/o3","stride/o3",
-#    "bundle/bundle-2","bundle/bundle-4","bundle/bundle-8",
-#    "bw",
-#    "ml_ring/base",
-#    "ml_tree/base",
-#    "multi/ml_ring",
-#    "multi/ml_tree",
-#    "cs/cs-2","cs/cs-4","cs/cs-8",
-#    "multi-cs/cs-2","multi-cs/cs-4","multi-cs/cs-8",
-#    "flows/base",
-#    "fast/base",
+    "shuffle/base", "stride/base",
+    "bundle/bundle-2", "bundle/bundle-4", "bundle/bundle-8",
+    "bw",
+    "ml_ring/base",
+    "multi/ml_ring",
+    "cs/cs-2","cs/cs-4","cs/cs-8",
+    "multi-cs/cs-2","multi-cs/cs-4","multi-cs/cs-8",
+    "fast/base",
 ]
 
 for folder in folders:
-    for asic_conf in ["", "oneone"]:
+    for asic_conf in [""]:
         for scenario in ["web", "hadoop"]:
             for arch in architectures:
                 print(f"./example/runs/{folder} , {arch} , {scenario} ")
@@ -92,7 +77,7 @@ for folder in folders:
 
 
 for folder in folder_cust:
-    for asic_conf in ["", "oneone"]:
+    for asic_conf in [""]:
         for arch in architectures:
             print(f"./example/runs/{folder} , {arch} , {asic_conf} ")
             commands.extend(run_scenario(

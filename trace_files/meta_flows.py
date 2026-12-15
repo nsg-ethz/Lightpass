@@ -313,19 +313,19 @@ for flow in range(flow_num):
 #print (hot_rack)
 #print (cold_rack)
 #print(flow_ratio)
-print (str(server_per_rack*nrack) + ' ' + str(flow_num))
-print(f"Within rack: {count_in_rack/(total_flow)*100}% Across rack: {count_out_rack/(total_flow)*100}%")
-print ("rack pair percentage check")
-print (frac_hot_hot, frac_hot_cold, frac_cold_hot, frac_cold_cold)
-print (count_hot_hot/float(flow_num), count_hot_cold/float(flow_num), count_cold_hot/float(flow_num), count_cold_cold/float(flow_num))
+#print (str(server_per_rack*nrack) + ' ' + str(flow_num))
+#print(f"Within rack: {count_in_rack/(total_flow)*100}% Across rack: {count_out_rack/(total_flow)*100}%")
+#print ("rack pair percentage check")
+#print (frac_hot_hot, frac_hot_cold, frac_cold_hot, frac_cold_cold)
+#print (count_hot_hot/float(flow_num), count_hot_cold/float(flow_num), count_cold_hot/float(flow_num), count_cold_cold/float(flow_num))
 
-print ("latest time: " + str(time/1000) + " msec, total flow size " + str(total_flow/1000) + " MB")
+#print ("latest time: " + str(time/1000) + " msec, total flow size " + str(total_flow/1000) + " MB")
 
 #bisec = float(nserver)*float(base_BW)/2
 bisec = float(nserver)*float(base_BW)
 interim = total_flow*1000*8/bisec
 load = interim/(time/1000000) # original time is in microsec
-print ("load " + str(load))
+#print ("load " + str(load))
 
 print(output_file)
 with open(output_file,"w+") as f:

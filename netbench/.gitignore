@@ -15,5 +15,4 @@ bin/
 NetBench.jar
 test/*
 temp/
-temp.bkp/
 log/
