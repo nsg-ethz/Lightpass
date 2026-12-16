@@ -17,8 +17,10 @@ args = parser.parse_args()
 
 if args.lightweight:
     MAX_Screen = 40
+    experiment_folder = "runs_lightweight"
 else:
     MAX_Screen = 20
+    experiment_folder = "runs"
 
 commands = []
 architectures = ["base", "static", "ocs", "static_new"]
@@ -39,16 +41,15 @@ folders += ["multi/web/"]
 folders += ["multi-cs/cs-2","multi-cs/cs-4","multi-cs/cs-8"]
 folders += ["multiadapt/web/"] 
 
-folder_cust = [
-    "shuffle/base", "stride/base",
-    "bundle/bundle-2", "bundle/bundle-4", "bundle/bundle-8",
-    "bw",
-    "ml_ring/base",
-    "multi/ml_ring",
-    "cs/cs-2","cs/cs-4","cs/cs-8",
-    "multi-cs/cs-2","multi-cs/cs-4","multi-cs/cs-8",
-    "fast/base",
-]
+folder_cust = []
+folder_cust += ["shuffle/base", "stride/base"]
+folder_cust += ["bundle/bundle-2", "bundle/bundle-4", "bundle/bundle-8"]
+folder_cust += ["bw"]
+folder_cust += ["ml_ring/base"]
+folder_cust += ["multi/ml_ring"]
+folder_cust += ["cs/cs-2","cs/cs-4","cs/cs-8"]
+folder_cust += ["multi-cs/cs-2","multi-cs/cs-4","multi-cs/cs-8"]
+folder_cust += ["fast/base"]
 
 
 
@@ -89,17 +90,17 @@ for folder in folders:
     for asic_conf in [""]:
         for scenario in ["web", "hadoop"]:
             for arch in architectures:
-                print(f"./example/runs/{folder} , {arch} , {scenario} ")
+                print(f"./example/{experiment_folder}/{folder} , {arch} , {scenario} ")
                 commands.extend(run_scenario(
-                    f"./example/runs/{folder}", arch, scenario, folder, conf=asic_conf))
+                    f"./example/{experiment_folder}/{folder}", arch, scenario, folder, conf=asic_conf))
 
 
 for folder in folder_cust:
     for asic_conf in [""]:
         for arch in architectures:
-            print(f"./example/runs/{folder} , {arch} , {asic_conf} ")
+            print(f"./example/{experiment_folder}/{folder} , {arch} , {asic_conf} ")
             commands.extend(run_scenario(
-                f"./example/runs/{folder}", arch, "" , folder, conf=asic_conf))
+                f"./example/{experiment_folder}/{folder}", arch, "" , folder, conf=asic_conf))
 
 
 print(f"Number of commands: {len(commands)}")
@@ -107,6 +108,7 @@ print(f"Number of commands: {len(commands)}")
 for command in commands:
     print(command)
     subprocess.call(command, shell=True)
+    time.sleep(5)
     while check_screens() >= MAX_Screen:
         time.sleep(60)
 

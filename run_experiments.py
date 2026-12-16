@@ -59,6 +59,9 @@ def main() -> None:
     if not selected_steps or args.install_requirements:
         print(run_shell_command("pip install -r requirements.txt"))
 
+    if not selected_steps or args.compile_netbench:
+        print("Compile Netbench")
+        print(run_shell_command("cd netbench && mvn clean compile assembly:single"))
 
     if not selected_steps or args.create_experiment_files:
         print("Create Testcases, this can take up to one hour")
@@ -66,12 +69,7 @@ def main() -> None:
             print(run_shell_command("cd netbench && python3 create_testcases.py --lightweight"))
         else:
             print(run_shell_command("cd netbench && python3 create_testcases.py"))
-    
-    if not selected_steps or args.compile_netbench:
-        print("Compile Netbench")
-        print(run_shell_command("cd netbench && mvn clean compile assembly:single"))
 
-    
     if not selected_steps or args.run_netbench:
         print("Run the Experiments, this can take multiple Days")
         if args.lightweight:

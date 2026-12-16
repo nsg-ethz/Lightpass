@@ -15,3 +15,4 @@ bin/
 NetBench.jar
 test/*
 temp/
+temp_lightweight/

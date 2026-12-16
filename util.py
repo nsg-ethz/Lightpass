@@ -244,7 +244,7 @@ def plot_measurements(df_data, experiment, exp_param, scenarios=["Web", "Hadoop"
     architectures = df_data["Architecture"].unique()
     architectures = sorted(architectures, key=lambda x : exp_param["legendorder"].index(x), reverse=True)
 
-    symbols = ["circle", "x", "diamond", "star-triangle-up"]
+    symbols = ["circle", "x", "diamond", "star-triangle-up"] + ["circle-open", "triangle-up-open","x","line-ns"]
     for scenario in scenarios:
         for i, measurement in enumerate(["Mean Throughput [%]", "All 99th FCT [ms]"]):
 
@@ -287,8 +287,9 @@ def plot_measurements(df_data, experiment, exp_param, scenarios=["Web", "Hadoop"
                 return
 
             elif "InterASIC" in experiment:
-                fig = px.line(df, x="Inter ASIC Oversub.", y=measurement, color="Architecture", color_discrete_sequence=colors, symbol="Architecture",
-                              symbol_sequence=symbols, markers=True,  category_orders={"Architecture": architectures})
+                df = df[df["Architecture"].isin(["Oversubscribed", "1-Port", "2-Port", "4-Port", "Ideal"])]
+                fig = px.line(df, x="Inter ASIC Oversub.", y=measurement, color="Architecture", color_discrete_sequence=colors[0:1] + colors[4:7][::-1] + colors[2:], symbol="Architecture",
+                              symbol_sequence=symbols[0:1] + symbols[4:7][::-1] + symbols[2:], markers=True,  category_orders={"Architecture": architectures})
                 
                 if experiment == "InterASIC BW Bundle":
                     export_tikz_line_special(df, ["Oversubscribed", "1-Port", "2-Port", "4-Port", "Ideal"],
@@ -310,7 +311,7 @@ def plot_measurements(df_data, experiment, exp_param, scenarios=["Web", "Hadoop"
 
             elif experiment == "Inter-ASIC oversub":
                 fig = px.line(df, x=experiment, y=measurement, color="Architecture", color_discrete_sequence=colors[4:], symbol="Architecture",
-                              symbol_sequence=["circle-open", "triangle-up-open","x","line-ns"], markers=True, category_orders={"Architecture": ["2-ASIC","4-ASIC","6-ASIC","8-ASIC"]})
+                              symbol_sequence=symbols[4:], markers=True, category_orders={"Architecture": ["2-ASIC","4-ASIC","6-ASIC","8-ASIC"]})
                 export_tikz_line(df, architectures, f"{experiment}_{scenario}", exp_param, scenario=scenario, x=experiment,invert=True)
 
             fig = style_plotly(fig, legend, scale, measurement, scenario, width, height)

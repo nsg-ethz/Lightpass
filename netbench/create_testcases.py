@@ -359,15 +359,15 @@ def create_bw(load_type, oversubscription=1, bundles=[1], circuit_switches=[1], 
             for cs in circuit_switches:
                 if bundle == 1 and cs == 1:
                     os.makedirs(f"./example/{experiment_folder}/bw/", exist_ok=True)
-                    scenario_file_base(f"./example/{experiment_folder}/bw", "{results_folder}/bw", f"base_{traffic}",
+                    scenario_file_base(f"./example/{experiment_folder}/bw", f"{results_folder}/bw", f"base_{traffic}",
                                        scenario_file, run_time, servers=servers_per_rack, topology=topology, link_bw=link_bw, no_cc=no_cc, bigpacket=bigpacket)
-                    scenario_file_ocs(f"./example/{experiment_folder}/bw", "{results_folder}/bw", f"ocs_{traffic}_bw_{bw}",
+                    scenario_file_ocs(f"./example/{experiment_folder}/bw", f"{results_folder}/bw", f"ocs_{traffic}_bw_{bw}",
                                       scenario_file, run_time, servers=servers_per_rack, topology=topology, link_bw=link_bw, bw=bw, no_cc=no_cc, bigpacket=bigpacket)
-                    scenario_file_static(f"./example/{experiment_folder}/bw", "{results_folder}/bw", f"static_{traffic}_bw_{bw}",
+                    scenario_file_static(f"./example/{experiment_folder}/bw", f"{results_folder}/bw", f"static_{traffic}_bw_{bw}",
                                          scenario_file, run_time, servers=servers_per_rack, topology=topology, link_bw=link_bw, bw=bw, no_cc=no_cc, bigpacket=bigpacket)
-                    scenario_file_static(f"./example/{experiment_folder}/bw", "{results_folder}/bw", f"static_oneone_{traffic}_bw_{bw}",
+                    scenario_file_static(f"./example/{experiment_folder}/bw", f"{results_folder}/bw", f"static_oneone_{traffic}_bw_{bw}",
                                          scenario_file, run_time, servers=servers_per_rack, topology=topology, link_bw=link_bw, bw=bw, asic_conf="oneone", no_cc=no_cc, bigpacket=bigpacket)
-                    scenario_file_static(f"./example/{experiment_folder}/bw", "{results_folder}/bw", f"static_new_{traffic}_bw_{bw}",
+                    scenario_file_static(f"./example/{experiment_folder}/bw", f"{results_folder}/bw", f"static_new_{traffic}_bw_{bw}",
                                          scenario_file, run_time, servers=servers_per_rack, link_bw=int(link_bw*3/4), topology=topology, bw=int(bw*3/2), buffer=int(default_buffer*3/2), no_cc=no_cc, bigpacket=bigpacket)
                 elif bundle == 1 and cs != 1:
                     bw = 2*default_bw
@@ -409,7 +409,7 @@ def create_reconf(load_type, oversubscription=1, nracks=64):
     for overhead in overheads:
         downtime = int(overhead * reconf_int / 100)
         os.makedirs(f"./example/{experiment_folder}/reconf", exist_ok=True)
-        scenario_file_ocs(f"./example/{experiment_folder}/reconf", "{results_folder}/reconf", f"ocs_{load_type}_{hot_frac}_{hot_load}_load_{load}_{downtime}",
+        scenario_file_ocs(f"./example/{experiment_folder}/reconf", f"{results_folder}/reconf", f"ocs_{load_type}_{hot_frac}_{hot_load}_load_{load}_{downtime}",
                           scenario_file, run_time, servers=servers_per_rack, topology=topology, link_bw=link_bw, reconfdelay=downtime)
 
     subprocess.call(f"rm {intermediate_file}", shell=True)
