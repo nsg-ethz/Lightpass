@@ -70,7 +70,7 @@ elif scenario == "fast":
                         if src == dst:
                             continue
                     flow_id = len(flows)
-                    flow_size = 3*10**6 * traffic_time
+                    flow_size = 3*10**6 * traffic_time * ratio / 8
                     start_time = time * traffic_time + random.uniform(0,0.2) * traffic_time
                     flows.append((flow_id, start_time, src, dst, flow_size))
 

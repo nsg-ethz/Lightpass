@@ -1,7 +1,31 @@
 import os
 import subprocess
+import argparse
 
-factor = 8
+
+parser = argparse.ArgumentParser(
+    description="Create Testcases"
+)
+parser.add_argument(
+    "--lightweight",
+    action="store_true",
+    help="Lightweight mode",
+)
+
+args = parser.parse_args()
+
+
+if args.lightweight:
+    factor = 1
+    experiment_folder = "./runs_lightweight"
+    results_folder = "./temp_lightweight"
+    flows_folder = "flows_lightweight"
+else:
+    factor = 8
+    experiment_folder = "./runs"
+    results_folder = "./temp"
+    flows_folder = "flows"
+
 default_flows = 5*10**5 * factor
 default_runtime = 0.1
 default_speed = 100 * factor
@@ -116,7 +140,7 @@ def create_host(load_type, loads=[20, 40, 60, 80, 100]):
         servers_per_rack = radix//2
         nracks = radix
         flows = default_flows #int(default_flows * radix/64)
-        intermediate_file = f"{path}/flows/{load_type}_{hot_frac}_{hot_load}_{folder}_{host}_inter.flows"
+        intermediate_file = f"{path}/{flows_folder}/{load_type}_{hot_frac}_{hot_load}_{folder}_{host}_inter.flows"
         subprocess.call(
             f"python3 {path}/meta_flows.py {intermediate_file} {load_type} {hot_frac/100} {hot_load/100} {flows} {servers_per_rack} {link_bw} {nracks}", shell=True)
 
@@ -124,24 +148,24 @@ def create_host(load_type, loads=[20, 40, 60, 80, 100]):
         for radix in [48,64]:
             host = 2*(radix//2)**2
             servers_per_rack = radix//2
-            scenario_file = f"{path}/flows/{load_type}_{hot_frac}_{hot_load}_load_{load}_{folder}_{host}.flows"
-            intermediate_file = f"{path}/flows/{load_type}_{hot_frac}_{hot_load}_{folder}_{host}_inter.flows"
+            scenario_file = f"{path}/{flows_folder}/{load_type}_{hot_frac}_{hot_load}_load_{load}_{folder}_{host}.flows"
+            intermediate_file = f"{path}/{flows_folder}/{load_type}_{hot_frac}_{hot_load}_{folder}_{host}_inter.flows"
             offset = radix + radix//2
             scaling = 2048/host #64/radix
             subprocess.call(
                 f"python3 {path}/trace_scale_util.py {scenario_file} {intermediate_file} {load*scaling/100} {offset}", shell=True)
 
-            os.makedirs(f"./example/runs/{folder}", exist_ok=True)
+            os.makedirs(f"./example/{experiment_folder}/{folder}", exist_ok=True)
 
             if radix == 64:
-                scenario_file_base(f"./example/runs/{folder}", f"temp/{folder}", f"base_{load_type}_{hot_frac}_{hot_load}_load_{load}",
+                scenario_file_base(f"./example/{experiment_folder}/{folder}", f"{results_folder}/{folder}", f"base_{load_type}_{hot_frac}_{hot_load}_load_{load}",
                             scenario_file, run_time, servers=32, link_bw=link_bw, topology=f"custom/twostage_k64.topology")
-                scenario_file_ocs(f"./example/runs/{folder}", f"temp/{folder}", f"ocs_{load_type}_{hot_frac}_{hot_load}_load_{load}",
+                scenario_file_ocs(f"./example/{experiment_folder}/{folder}", f"{results_folder}/{folder}", f"ocs_{load_type}_{hot_frac}_{hot_load}_load_{load}",
                             scenario_file, run_time, servers=32, link_bw=link_bw, topology=f"custom/twostage_k64.topology", bw=bw, buffer=buffer)
-                scenario_file_static(f"./example/runs/{folder}", f"temp/{folder}", f"static_{load_type}_{hot_frac}_{hot_load}_load_{load}",
+                scenario_file_static(f"./example/{experiment_folder}/{folder}", f"{results_folder}/{folder}", f"static_{load_type}_{hot_frac}_{hot_load}_load_{load}",
                                 scenario_file, run_time, servers=32, link_bw=link_bw, topology=f"custom/twostage_k64.topology", bw=bw, buffer=buffer)
             if radix == 48:
-                scenario_file_static(f"./example/runs/{folder}", f"temp/{folder}", f"static_new_{load_type}_{hot_frac}_{hot_load}_load_{load}",
+                scenario_file_static(f"./example/{experiment_folder}/{folder}", f"{results_folder}/{folder}", f"static_new_{load_type}_{hot_frac}_{hot_load}_load_{load}",
                              scenario_file, run_time, servers=24, link_bw=link_bw, topology=f"custom/twostage_k48.topology", bw=19200, buffer=int(buffer*1.5))
         
     subprocess.call(f"rm {intermediate_file}", shell=True)
@@ -188,12 +212,12 @@ def create_load(load_type, oversubscription=1, loads=[20, 40, 60, 80, 100], oneo
             flows = int(flows * servers_per_rack / servers_three_stage[1])
             nracks = 128
 
-    intermediate_file = f"{path}/flows/{load_type}_{hot_frac}_{hot_load}_{folder}_inter.flows"
+    intermediate_file = f"{path}/{flows_folder}/{load_type}_{hot_frac}_{hot_load}_{folder}_inter.flows"
     subprocess.call(
         f"python3 {path}/meta_flows.py {intermediate_file} {load_type} {hot_frac/100} {hot_load/100} {flows} {servers_per_rack} {link_bw} {nracks}", shell=True)
 
     for load in loads:
-        scenario_file = f"{path}/flows/{load_type}_{hot_frac}_{hot_load}_load_{load}_{folder}.flows"
+        scenario_file = f"{path}/{flows_folder}/{load_type}_{hot_frac}_{hot_load}_load_{load}_{folder}.flows"
 
         if two_stage:
             subprocess.call(
@@ -203,19 +227,19 @@ def create_load(load_type, oversubscription=1, loads=[20, 40, 60, 80, 100], oneo
             f"python3 {path}/trace_scale_util.py {scenario_file} {intermediate_file} {load/100} 320", shell=True)
 
         if oneone:
-            os.makedirs(f"./example/runs/{folder}/oneone_load/", exist_ok=True)
-            scenario_file_static(f"./example/runs/{folder}/oneone_load/", f"temp/{folder}/oneone_load", f"static_oneone_{load_type}_{hot_frac}_{hot_load}_load_{load}",
+            os.makedirs(f"./example/{experiment_folder}/{folder}/oneone_load/", exist_ok=True)
+            scenario_file_static(f"./example/{experiment_folder}/{folder}/oneone_load/", f"{results_folder}/{folder}/oneone_load", f"static_oneone_{load_type}_{hot_frac}_{hot_load}_load_{load}",
                                  scenario_file, run_time, asic_conf="oneone", servers=servers_per_rack, link_bw=link_bw, topology=topology, bw=bw, buffer=buffer)
 
-        os.makedirs(f"./example/runs/{folder}/load/", exist_ok=True)
+        os.makedirs(f"./example/{experiment_folder}/{folder}/load/", exist_ok=True)
 
-        scenario_file_base(f"./example/runs/{folder}/load/", f"temp/{folder}/load", f"base_{load_type}_{hot_frac}_{hot_load}_load_{load}",
+        scenario_file_base(f"./example/{experiment_folder}/{folder}/load/", f"{results_folder}/{folder}/load", f"base_{load_type}_{hot_frac}_{hot_load}_load_{load}",
                            scenario_file, run_time, servers=servers_per_rack, link_bw=link_bw, topology=topology)
-        scenario_file_ocs(f"./example/runs/{folder}/load/", f"temp/{folder}/load", f"ocs_{load_type}_{hot_frac}_{hot_load}_load_{load}",
+        scenario_file_ocs(f"./example/{experiment_folder}/{folder}/load/", f"{results_folder}/{folder}/load", f"ocs_{load_type}_{hot_frac}_{hot_load}_load_{load}",
                           scenario_file, run_time, servers=servers_per_rack, link_bw=link_bw, topology=topology, bw=bw, buffer=buffer)
-        scenario_file_static(f"./example/runs/{folder}/load/", f"temp/{folder}/load", f"static_{load_type}_{hot_frac}_{hot_load}_load_{load}",
+        scenario_file_static(f"./example/{experiment_folder}/{folder}/load/", f"{results_folder}/{folder}/load", f"static_{load_type}_{hot_frac}_{hot_load}_load_{load}",
                              scenario_file, run_time, servers=servers_per_rack, link_bw=link_bw, topology=topology, bw=bw, buffer=buffer)
-        scenario_file_static(f"./example/runs/{folder}/load/", f"temp/{folder}/load", f"static_new_{load_type}_{hot_frac}_{hot_load}_load_{load}",
+        scenario_file_static(f"./example/{experiment_folder}/{folder}/load/", f"{results_folder}/{folder}/load", f"static_new_{load_type}_{hot_frac}_{hot_load}_load_{load}",
                              scenario_file, run_time, servers=servers_per_rack, link_bw=int(link_bw*3/4), topology=topology, bw=int(bw*3/2), buffer=int(buffer*3/2))
         
     subprocess.call(f"rm {intermediate_file}", shell=True)
@@ -239,26 +263,26 @@ def create_skew(load_type, oversubscription=1, perc_hot_traffic=[20, 40, 60, 80,
         flows = int(flows * servers_per_rack / servers[1])
 
     for hot_load in perc_hot_traffic:
-        scenario_file = f"{path}/flows/{load_type}_{hot_frac}_{hot_load}_load_{load}_{folder}.flows"
-        intermediate_file = f"{path}/flows/{load_type}_{hot_frac}_{hot_load}_{folder}_inter.flows"
+        scenario_file = f"{path}/{flows_folder}/{load_type}_{hot_frac}_{hot_load}_load_{load}_{folder}.flows"
+        intermediate_file = f"{path}/{flows_folder}/{load_type}_{hot_frac}_{hot_load}_{folder}_inter.flows"
         subprocess.call(
             f"python3 {path}/meta_flows.py {intermediate_file} {load_type} {hot_frac/100} {hot_load/100} {flows} {servers_per_rack} {link_bw} {nracks}", shell=True)
         subprocess.call(
             f"python3 {path}/trace_scale_util.py {scenario_file} {intermediate_file} {load/100} {default_offset}", shell=True)
 
         if oneone:
-            os.makedirs(f"./example/runs/{folder}/oneone_skew/", exist_ok=True)
-            scenario_file_static(f"./example/runs/{folder}/oneone_skew/", f"temp/{folder}/oneone_skew", f"static_oneone_{load_type}_{hot_frac}_{hot_load}_load_{load}",
+            os.makedirs(f"./example/{experiment_folder}/{folder}/oneone_skew/", exist_ok=True)
+            scenario_file_static(f"./example/{experiment_folder}/{folder}/oneone_skew/", f"{results_folder}/{folder}/oneone_skew", f"static_oneone_{load_type}_{hot_frac}_{hot_load}_load_{load}",
                                  scenario_file, run_time, asic_conf="oneone", servers=servers_per_rack, link_bw=link_bw, topology=topology)
 
-        os.makedirs(f"./example/runs/{folder}/skew/", exist_ok=True)
-        scenario_file_base(f"./example/runs/{folder}/skew/", f"temp/{folder}/skew", f"base_{load_type}_{hot_frac}_{hot_load}_load_{load}",
+        os.makedirs(f"./example/{experiment_folder}/{folder}/skew/", exist_ok=True)
+        scenario_file_base(f"./example/{experiment_folder}/{folder}/skew/", f"{results_folder}/{folder}/skew", f"base_{load_type}_{hot_frac}_{hot_load}_load_{load}",
                            scenario_file, run_time, servers=servers_per_rack, link_bw=link_bw, topology=topology)
-        scenario_file_ocs(f"./example/runs/{folder}/skew/", f"temp/{folder}/skew", f"ocs_{load_type}_{hot_frac}_{hot_load}_load_{load}",
+        scenario_file_ocs(f"./example/{experiment_folder}/{folder}/skew/", f"{results_folder}/{folder}/skew", f"ocs_{load_type}_{hot_frac}_{hot_load}_load_{load}",
                           scenario_file, run_time, servers=servers_per_rack, link_bw=link_bw, topology=topology, bw=default_bw, buffer=default_buffer)
-        scenario_file_static(f"./example/runs/{folder}/skew/", f"temp/{folder}/skew", f"static_{load_type}_{hot_frac}_{hot_load}_load_{load}",
+        scenario_file_static(f"./example/{experiment_folder}/{folder}/skew/", f"{results_folder}/{folder}/skew", f"static_{load_type}_{hot_frac}_{hot_load}_load_{load}",
                              scenario_file, run_time, servers=servers_per_rack, link_bw=link_bw, topology=topology, bw=default_bw, buffer=default_buffer)
-        scenario_file_static(f"./example/runs/{folder}/skew/", f"temp/{folder}/skew", f"static_new_{load_type}_{hot_frac}_{hot_load}_load_{load}",
+        scenario_file_static(f"./example/{experiment_folder}/{folder}/skew/", f"{results_folder}/{folder}/skew", f"static_new_{load_type}_{hot_frac}_{hot_load}_load_{load}",
                              scenario_file, run_time, servers=servers_per_rack, link_bw=int(link_bw*3/4), topology=topology, bw=int(default_bw*3/2), buffer=int(default_buffer*3/2))
 
         subprocess.call(f"rm {intermediate_file}", shell=True)
@@ -279,28 +303,28 @@ def create_inrack(load_type="web_custom", inrack_values=[0, 25, 50, 75, 100], on
     folder = "inrack"
 
     for inrack in inrack_values:
-        intermediate_file = f"{path}/flows/{load_type}_{hot_frac}_{hot_load}_inrack_{inrack}_{folder}_inter.flows"
+        intermediate_file = f"{path}/{flows_folder}/{load_type}_{hot_frac}_{hot_load}_inrack_{inrack}_{folder}_inter.flows"
         subprocess.call(f"python3 {path}/meta_flows.py {intermediate_file} {load_type} {hot_frac/100} {hot_load/100} {flows} {servers_per_rack} {link_bw} {nracks} {inrack/100}",shell=True)
-        scenario_file = f"{path}/flows/{load_type}_{hot_frac}_{hot_load}_inrack_{inrack}_{folder}.flows"
+        scenario_file = f"{path}/{flows_folder}/{load_type}_{hot_frac}_{hot_load}_inrack_{inrack}_{folder}.flows"
         subprocess.call(f"python3 {path}/trace_scale_util.py {scenario_file} {intermediate_file} {load/100} {default_offset}", shell=True)
 
         if oneone:
-            os.makedirs(f"./example/runs/{folder}/oneone/", exist_ok=True)
-            scenario_file_static(f"./example/runs/{folder}/oneone", f"temp/{folder}/oneone",
+            os.makedirs(f"./example/{experiment_folder}/{folder}/oneone/", exist_ok=True)
+            scenario_file_static(f"./example/{experiment_folder}/{folder}/oneone", f"{results_folder}/{folder}/oneone",
                                  f"static_oneone_{load_type}_{hot_frac}_{hot_load}_inrack_{inrack}", scenario_file, run_time, asic_conf="oneone", topology=topology)
 
-        os.makedirs(f"./example/runs/{folder}/base/", exist_ok=True)
-        scenario_file_base(f"./example/runs/{folder}/base/", f"temp/{folder}/base", f"base_{load_type}_{hot_frac}_{hot_load}_inrack_{inrack}",
+        os.makedirs(f"./example/{experiment_folder}/{folder}/base/", exist_ok=True)
+        scenario_file_base(f"./example/{experiment_folder}/{folder}/base/", f"{results_folder}/{folder}/base", f"base_{load_type}_{hot_frac}_{hot_load}_inrack_{inrack}",
                            scenario_file, run_time, servers=servers_per_rack, link_bw=link_bw, topology=topology)
-        scenario_file_ocs(f"./example/runs/{folder}/base/", f"temp/{folder}/base", f"ocs_{load_type}_{hot_frac}_{hot_load}_inrack_{inrack}",
+        scenario_file_ocs(f"./example/{experiment_folder}/{folder}/base/", f"{results_folder}/{folder}/base", f"ocs_{load_type}_{hot_frac}_{hot_load}_inrack_{inrack}",
                           scenario_file, run_time, servers=servers_per_rack, link_bw=link_bw, topology=topology, bw=bw, buffer=buffer)
-        scenario_file_static(f"./example/runs/{folder}/base/", f"temp/{folder}/base", f"static_{load_type}_{hot_frac}_{hot_load}_inrack_{inrack}",
+        scenario_file_static(f"./example/{experiment_folder}/{folder}/base/", f"{results_folder}/{folder}/base", f"static_{load_type}_{hot_frac}_{hot_load}_inrack_{inrack}",
                              scenario_file, run_time, servers=servers_per_rack, link_bw=link_bw, topology=topology, bw=bw, buffer=buffer)
-        scenario_file_static(f"./example/runs/{folder}/base/", f"temp/{folder}/base", f"static_new_{load_type}_{hot_frac}_{hot_load}_inrack_{inrack}",
+        scenario_file_static(f"./example/{experiment_folder}/{folder}/base/", f"{results_folder}/{folder}/base", f"static_new_{load_type}_{hot_frac}_{hot_load}_inrack_{inrack}",
                              scenario_file, run_time, servers=servers_per_rack, link_bw=int(link_bw*3/4), topology=topology, bw=int(bw*3/2), buffer=int(buffer*3/2))
 
     for inrack in inrack_values:
-        intermediate_file = f"{path}/flows/{load_type}_{hot_frac}_{hot_load}_inrack_{inrack}_{folder}_inter.flows"
+        intermediate_file = f"{path}/{flows_folder}/{load_type}_{hot_frac}_{hot_load}_inrack_{inrack}_{folder}_inter.flows"
         subprocess.call(f"rm {intermediate_file}", shell=True)
 
 def create_bw(load_type, oversubscription=1, bundles=[1], circuit_switches=[1], nracks=64, no_cc=False,bigpacket=False):
@@ -319,13 +343,13 @@ def create_bw(load_type, oversubscription=1, bundles=[1], circuit_switches=[1], 
 
     bws = [default_bw//(2**i) for i in range(0, 5)]
     if "ml_" in load_type:
-        subprocess.call(f"python3 {path}/special_flows.py {load_type} 32 {default_speed} {path}/flows/{load_type}.flows", shell=True)
-        scenario_file = f"{path}/flows/{load_type}.flows"
+        subprocess.call(f"python3 {path}/special_flows.py {load_type} 32 {default_speed} {path}/{flows_folder}/{load_type}.flows", shell=True)
+        scenario_file = f"{path}/{flows_folder}/{load_type}.flows"
     else:
-        intermediate_file = f"{path}/flows/{load_type}_{hot_frac}_{hot_load}_bw_inter.flows"
+        intermediate_file = f"{path}/{flows_folder}/{load_type}_{hot_frac}_{hot_load}_bw_inter.flows"
         subprocess.call(
             f"python3 {path}/meta_flows.py {intermediate_file} {load_type} {hot_frac/100} {hot_load/100} {flows} {servers_per_rack} {link_bw} {nracks}", shell=True)
-        scenario_file = f"{path}/flows/{load_type}_{hot_frac}_{hot_load}_load_{load}_bw.flows"
+        scenario_file = f"{path}/{flows_folder}/{load_type}_{hot_frac}_{hot_load}_load_{load}_bw.flows"
         subprocess.call(
             f"python3 {path}/trace_scale_util.py {scenario_file} {intermediate_file} {load/100} {default_offset}", shell=True)
 
@@ -334,28 +358,28 @@ def create_bw(load_type, oversubscription=1, bundles=[1], circuit_switches=[1], 
         for bundle in bundles:
             for cs in circuit_switches:
                 if bundle == 1 and cs == 1:
-                    os.makedirs(f"./example/runs/bw/", exist_ok=True)
-                    scenario_file_base(f"./example/runs/bw", "temp/bw", f"base_{traffic}",
+                    os.makedirs(f"./example/{experiment_folder}/bw/", exist_ok=True)
+                    scenario_file_base(f"./example/{experiment_folder}/bw", "{results_folder}/bw", f"base_{traffic}",
                                        scenario_file, run_time, servers=servers_per_rack, topology=topology, link_bw=link_bw, no_cc=no_cc, bigpacket=bigpacket)
-                    scenario_file_ocs(f"./example/runs/bw", "temp/bw", f"ocs_{traffic}_bw_{bw}",
+                    scenario_file_ocs(f"./example/{experiment_folder}/bw", "{results_folder}/bw", f"ocs_{traffic}_bw_{bw}",
                                       scenario_file, run_time, servers=servers_per_rack, topology=topology, link_bw=link_bw, bw=bw, no_cc=no_cc, bigpacket=bigpacket)
-                    scenario_file_static(f"./example/runs/bw", "temp/bw", f"static_{traffic}_bw_{bw}",
+                    scenario_file_static(f"./example/{experiment_folder}/bw", "{results_folder}/bw", f"static_{traffic}_bw_{bw}",
                                          scenario_file, run_time, servers=servers_per_rack, topology=topology, link_bw=link_bw, bw=bw, no_cc=no_cc, bigpacket=bigpacket)
-                    scenario_file_static(f"./example/runs/bw", "temp/bw", f"static_oneone_{traffic}_bw_{bw}",
+                    scenario_file_static(f"./example/{experiment_folder}/bw", "{results_folder}/bw", f"static_oneone_{traffic}_bw_{bw}",
                                          scenario_file, run_time, servers=servers_per_rack, topology=topology, link_bw=link_bw, bw=bw, asic_conf="oneone", no_cc=no_cc, bigpacket=bigpacket)
-                    scenario_file_static(f"./example/runs/bw", "temp/bw", f"static_new_{traffic}_bw_{bw}",
+                    scenario_file_static(f"./example/{experiment_folder}/bw", "{results_folder}/bw", f"static_new_{traffic}_bw_{bw}",
                                          scenario_file, run_time, servers=servers_per_rack, link_bw=int(link_bw*3/4), topology=topology, bw=int(bw*3/2), buffer=int(default_buffer*3/2), no_cc=no_cc, bigpacket=bigpacket)
                 elif bundle == 1 and cs != 1:
                     bw = 2*default_bw
-                    os.makedirs(f"./example/runs/cs/cs-{cs}", exist_ok=True)
-                    scenario_file_ocs(f"./example/runs/cs/cs-{cs}", f"temp/cs/cs-{cs}", f"ocs_{traffic}_bw_{bw}", scenario_file, run_time,
+                    os.makedirs(f"./example/{experiment_folder}/cs/cs-{cs}", exist_ok=True)
+                    scenario_file_ocs(f"./example/{experiment_folder}/cs/cs-{cs}", f"{results_folder}/cs/cs-{cs}", f"ocs_{traffic}_bw_{bw}", scenario_file, run_time,
                                     servers=servers_per_rack, topology=topology, link_bw=link_bw, bw=bw, bundle=bundle, circuit_switches=cs, no_cc=no_cc, bigpacket=bigpacket)
-                    scenario_file_ocs(f"./example/runs/cs/cs-{cs}", f"temp/cs/cs-{cs}", f"ocs_oneone_{traffic}_bw_{bw}", scenario_file, run_time,
+                    scenario_file_ocs(f"./example/{experiment_folder}/cs/cs-{cs}", f"{results_folder}/cs/cs-{cs}", f"ocs_oneone_{traffic}_bw_{bw}", scenario_file, run_time,
                                     servers=servers_per_rack, topology=topology, link_bw=link_bw, bw=bw, bundle=bundle, circuit_switches=cs, asic_conf="oneone", no_cc=no_cc, bigpacket=bigpacket)
                 else:
                     os.makedirs(
-                        f"./example/runs/bundle/bundle-{bundle}", exist_ok=True)
-                    scenario_file_ocs(f"./example/runs/bundle/bundle-{bundle}", f"temp/bundle/bundle-{bundle}", f"ocs_{traffic}_bw_{bw}",
+                        f"./example/{experiment_folder}/bundle/bundle-{bundle}", exist_ok=True)
+                    scenario_file_ocs(f"./example/{experiment_folder}/bundle/bundle-{bundle}", f"{results_folder}/bundle/bundle-{bundle}", f"ocs_{traffic}_bw_{bw}",
                                       scenario_file, run_time, servers=servers_per_rack, topology=topology, link_bw=link_bw, bw=bw, bundle=bundle, no_cc=no_cc, bigpacket=bigpacket)
     if "ml_" not in load_type:
         subprocess.call(f"rm {intermediate_file}", shell=True)
@@ -374,18 +398,18 @@ def create_reconf(load_type, oversubscription=1, nracks=64):
     link_bw = default_speed
     flows = default_flows
 
-    intermediate_file = f"{path}/flows/{load_type}_{hot_frac}_{hot_load}_reconf_inter.flows"
+    intermediate_file = f"{path}/{flows_folder}/{load_type}_{hot_frac}_{hot_load}_reconf_inter.flows"
     subprocess.call(
         f"python3 {path}/meta_flows.py {intermediate_file} {load_type} {hot_frac/100} {hot_load/100} {flows} {servers_per_rack} {link_bw} {nracks}", shell=True)
-    scenario_file = f"{path}/flows/{load_type}_{hot_frac}_{hot_load}_reconf_load_{load}.flows"
+    scenario_file = f"{path}/{flows_folder}/{load_type}_{hot_frac}_{hot_load}_reconf_load_{load}.flows"
     subprocess.call(
         f"python3 {path}/trace_scale_util.py {scenario_file} {intermediate_file} {load/100} {default_offset}", shell=True)
 
     overheads = [0,1,5,10,20,50]
     for overhead in overheads:
         downtime = int(overhead * reconf_int / 100)
-        os.makedirs(f"./example/runs/reconf", exist_ok=True)
-        scenario_file_ocs(f"./example/runs/reconf", "temp/reconf", f"ocs_{load_type}_{hot_frac}_{hot_load}_load_{load}_{downtime}",
+        os.makedirs(f"./example/{experiment_folder}/reconf", exist_ok=True)
+        scenario_file_ocs(f"./example/{experiment_folder}/reconf", "{results_folder}/reconf", f"ocs_{load_type}_{hot_frac}_{hot_load}_load_{load}_{downtime}",
                           scenario_file, run_time, servers=servers_per_rack, topology=topology, link_bw=link_bw, reconfdelay=downtime)
 
     subprocess.call(f"rm {intermediate_file}", shell=True)
@@ -407,26 +431,26 @@ def create_buffer(load_type, nracks=64):
     buffer_sizes = [default_buffer//(2**i)*2 for i in range(0, 5)]
     print(buffer_sizes)
 
-    intermediate_file = f"{path}/flows/{load_type}_{hot_frac}_{hot_load}_inter.flows"
+    intermediate_file = f"{path}/{flows_folder}/{load_type}_{hot_frac}_{hot_load}_inter.flows"
     subprocess.call(
         f"python3 {path}/meta_flows.py {intermediate_file} {load_type} {hot_frac/100} {hot_load/100} {flows} {servers_per_rack} {link_bw} {nracks}", shell=True)
-    scenario_file = f"{path}/flows/{load_type}_{hot_frac}_{hot_load}_load_{load}.flows"
+    scenario_file = f"{path}/{flows_folder}/{load_type}_{hot_frac}_{hot_load}_load_{load}.flows"
 
     subprocess.call(
         f"python3 {path}/trace_scale_util.py {scenario_file} {intermediate_file} {load/100} {default_offset}", shell=True)
 
     for buffer in buffer_sizes:
 
-        os.makedirs(f"./example/runs/{exp_name}", exist_ok=True)
-        scenario_file_base(f"./example/runs/{exp_name}", f"temp/{exp_name}", f"base_{load_type}_{hot_frac}_{hot_load}_load_{load}",
+        os.makedirs(f"./example/{experiment_folder}/{exp_name}", exist_ok=True)
+        scenario_file_base(f"./example/{experiment_folder}/{exp_name}", f"{results_folder}/{exp_name}", f"base_{load_type}_{hot_frac}_{hot_load}_load_{load}",
                            scenario_file, run_time, servers=servers_per_rack, link_bw=link_bw, topology=topology)
-        scenario_file_ocs(f"./example/runs/{exp_name}", f"temp/{exp_name}", f"ocs_{load_type}_{hot_frac}_{hot_load}_load_{load}_buf_{buffer}",
+        scenario_file_ocs(f"./example/{experiment_folder}/{exp_name}", f"{results_folder}/{exp_name}", f"ocs_{load_type}_{hot_frac}_{hot_load}_load_{load}_buf_{buffer}",
                           scenario_file, run_time, servers=servers_per_rack, topology=topology, link_bw=link_bw, buffer=buffer)
-        scenario_file_static(f"./example/runs/{exp_name}", f"temp/{exp_name}", f"static_{load_type}_{hot_frac}_{hot_load}_load_{load}_buf_{buffer}",
+        scenario_file_static(f"./example/{experiment_folder}/{exp_name}", f"{results_folder}/{exp_name}", f"static_{load_type}_{hot_frac}_{hot_load}_load_{load}_buf_{buffer}",
                              scenario_file, run_time, servers=servers_per_rack, topology=topology, link_bw=link_bw, buffer=buffer)
-        scenario_file_static(f"./example/runs/{exp_name}", f"temp/{exp_name}", f"static_new_{load_type}_{hot_frac}_{hot_load}_load_{load}_buf_{buffer}",
+        scenario_file_static(f"./example/{experiment_folder}/{exp_name}", f"{results_folder}/{exp_name}", f"static_new_{load_type}_{hot_frac}_{hot_load}_load_{load}_buf_{buffer}",
                              scenario_file, run_time, servers=servers_per_rack, topology=topology, link_bw=int(link_bw*3/4), bw=int(default_bw*3/2), buffer=int(buffer*3/2))
-        scenario_file_static(f"./example/runs/{exp_name}", f"temp/{exp_name}", f"static_oneone_{load_type}_{hot_frac}_{hot_load}_load_{load}_buf_{buffer}",
+        scenario_file_static(f"./example/{experiment_folder}/{exp_name}", f"{results_folder}/{exp_name}", f"static_oneone_{load_type}_{hot_frac}_{hot_load}_load_{load}_buf_{buffer}",
                              scenario_file, run_time, servers=servers_per_rack, topology=topology, link_bw=link_bw, buffer=buffer, asic_conf="oneone")
 
     subprocess.call(f"rm {intermediate_file}", shell=True)
@@ -435,49 +459,45 @@ def create_special(exp_name, noecmp=True, no_cc=False, bw=default_bw):
     path = "../trace_files/"
     run_time = default_runtime
     if exp_name != "fast":
-        subprocess.call(f"python3 {path}/special_flows.py {exp_name} 32 {default_speed} {path}/flows/{exp_name}.flows", shell=True)
-    scenario_file = f"{path}/flows/{exp_name}.flows"
-    os.makedirs(f"./example/runs/{exp_name}/base/", exist_ok=True)
+        subprocess.call(f"python3 {path}/special_flows.py {exp_name} 32 {default_speed} {path}/{flows_folder}/{exp_name}.flows", shell=True)
+    scenario_file = f"{path}/{flows_folder}/{exp_name}.flows"
+    os.makedirs(f"./example/{experiment_folder}/{exp_name}/base/", exist_ok=True)
     if "ml_" in exp_name:
         run_time = default_runtime * 4
         bws = [2*default_bw//(2**i) for i in range(0, 6)]
         print(bws)
         for bw in bws:
-            scenario_file_base(f"./example/runs/{exp_name}/base", f"temp/{exp_name}/base",
+            scenario_file_base(f"./example/{experiment_folder}/{exp_name}/base", f"{results_folder}/{exp_name}/base",
                                f"base_{exp_name}{'_no_ecmp' if noecmp else ''}", scenario_file, run_time, noecmp=noecmp, no_cc=no_cc,bigpacket=True)
-            scenario_file_ocs(f"./example/runs/{exp_name}/base", f"temp/{exp_name}/base",
+            scenario_file_ocs(f"./example/{experiment_folder}/{exp_name}/base", f"{results_folder}/{exp_name}/base",
                               f"ocs_{exp_name}_bw_{bw}{'_no_ecmp' if noecmp else ''}", scenario_file, run_time, noecmp=noecmp, bw=bw, no_cc=no_cc,bigpacket=True)
-            scenario_file_static(f"./example/runs/{exp_name}/base", f"temp/{exp_name}/base",
+            scenario_file_static(f"./example/{experiment_folder}/{exp_name}/base", f"{results_folder}/{exp_name}/base",
                                  f"static_{exp_name}_bw_{bw}{'_no_ecmp' if noecmp else ''}", scenario_file, run_time, noecmp=noecmp, bw=bw, no_cc=no_cc,bigpacket=True)
-            scenario_file_static(f"./example/runs/{exp_name}/base", f"temp/{exp_name}/base", f"static_oneone_{exp_name}_bw_{bw}{'_no_ecmp' if noecmp else ''}",
-                                 scenario_file, run_time, noecmp=noecmp, bw=bw, no_cc=no_cc, bigpacket=True, asic_conf="oneone")
-            scenario_file_static(f"./example/runs/{exp_name}/base", f"temp/{exp_name}/base",
+            scenario_file_static(f"./example/{experiment_folder}/{exp_name}/base", f"{results_folder}/{exp_name}/base",
                                  f"static_new_{exp_name}_bw_{bw}{'_no_ecmp' if noecmp else ''}", scenario_file, run_time, noecmp=noecmp, link_bw=int(default_speed*3/4), bw=int(bw*3/2), buffer=int(default_buffer*3/2), no_cc=no_cc, bigpacket=True)
     elif exp_name == "fast":
         for traffic_time in [50, 100, 150, 200, 400, 800]:
-            scenario_file = f"{path}/flows/{exp_name}_time_{traffic_time}.flows"
+            scenario_file = f"{path}/{flows_folder}/{exp_name}_time_{traffic_time}.flows"
             subprocess.call(f"python3 {path}/special_flows.py {exp_name} 32 {default_speed} {scenario_file} {traffic_time/1000}", shell=True)
             
-            scenario_file_base(f"./example/runs/{exp_name}/base", f"temp/{exp_name}/base",
+            scenario_file_base(f"./example/{experiment_folder}/{exp_name}/base", f"{results_folder}/{exp_name}/base",
                                f"base_{exp_name}_time_{traffic_time}{'_no_ecmp' if noecmp else ''}", scenario_file, run_time, noecmp=noecmp, no_cc=no_cc)
-            scenario_file_ocs(f"./example/runs/{exp_name}/base", f"temp/{exp_name}/base",
+            scenario_file_ocs(f"./example/{experiment_folder}/{exp_name}/base", f"{results_folder}/{exp_name}/base",
                               f"ocs_{exp_name}_time_{traffic_time}{'_no_ecmp' if noecmp else ''}", scenario_file, run_time, noecmp=noecmp, bw=bw, no_cc=no_cc)
-            scenario_file_static(f"./example/runs/{exp_name}/base", f"temp/{exp_name}/base",
+            scenario_file_static(f"./example/{experiment_folder}/{exp_name}/base", f"{results_folder}/{exp_name}/base",
                                  f"static_{exp_name}_time_{traffic_time}{'_no_ecmp' if noecmp else ''}", scenario_file, run_time, noecmp=noecmp, bw=bw, no_cc=no_cc)
-            scenario_file_static(f"./example/runs/{exp_name}/base", f"temp/{exp_name}/base",
+            scenario_file_static(f"./example/{experiment_folder}/{exp_name}/base", f"{results_folder}/{exp_name}/base",
                                  f"static_new_{exp_name}_time_{traffic_time}{'_no_ecmp' if noecmp else ''}", scenario_file, run_time, noecmp=noecmp,link_bw=int(default_speed*3/4), bw=int(bw*3/2), buffer=int(default_buffer*3/2), no_cc=no_cc)
 
     else:
-        scenario_file_base(f"./example/runs/{exp_name}/base", f"temp/{exp_name}/base",
+        scenario_file_base(f"./example/{experiment_folder}/{exp_name}/base", f"{results_folder}/{exp_name}/base",
                            f"base_{exp_name}{'_no_ecmp' if noecmp else ''}", scenario_file, run_time, noecmp=noecmp, no_cc=no_cc)
-        scenario_file_ocs(f"./example/runs/{exp_name}/base", f"temp/{exp_name}/base",
+        scenario_file_ocs(f"./example/{experiment_folder}/{exp_name}/base", f"{results_folder}/{exp_name}/base",
                           f"ocs_{exp_name}{'_no_ecmp' if noecmp else ''}", scenario_file, run_time, noecmp=noecmp, no_cc=no_cc, bw=bw)
-        scenario_file_static(f"./example/runs/{exp_name}/base", f"temp/{exp_name}/base",
+        scenario_file_static(f"./example/{experiment_folder}/{exp_name}/base", f"{results_folder}/{exp_name}/base",
+                                 f"static_{exp_name}{'_no_ecmp' if noecmp else ''}", scenario_file, run_time, noecmp=noecmp, no_cc=no_cc, bw=bw)
+        scenario_file_static(f"./example/{experiment_folder}/{exp_name}/base", f"{results_folder}/{exp_name}/base",
                              f"static_new_{exp_name}{'_no_ecmp' if noecmp else ''}", scenario_file, run_time, noecmp=noecmp, link_bw=int(default_speed*3/4), no_cc=no_cc, bw=int(bw*3/2), buffer=int(default_buffer*3/2))
-        scenario_file_ocs(f"./example/runs/{exp_name}/base", f"temp/{exp_name}/base", f"ocs_oneone_{exp_name}{'_no_ecmp' if noecmp else ''}",
-                          scenario_file, run_time, asic_conf="oneone", noecmp=noecmp, no_cc=no_cc, bw=bw)
-        scenario_file_static(f"./example/runs/{exp_name}/base", f"temp/{exp_name}/base", f"static_oneone_{exp_name}{'_no_ecmp' if noecmp else ''}",
-                             scenario_file, run_time, asic_conf="oneone", noecmp=noecmp, no_cc=no_cc, bw=bw)
 
 
 
@@ -497,13 +517,13 @@ def create_multi_asic(load_type, oversubscription=1, nracks=64, skew=False, circ
 
     asic_list = [2, 4, 6, 8]
     no_cc=False
-    intermediate_file = f"{path}/flows/{load_type}_{hot_frac}_{hot_load}_multi_inter.flows"
+    intermediate_file = f"{path}/{flows_folder}/{load_type}_{hot_frac}_{hot_load}_multi_inter.flows"
     if load_type == "ml_ring":
-        scenario_file = f"{path}/flows/ml_ring_multi.flows"
+        scenario_file = f"{path}/{flows_folder}/ml_ring_multi.flows"
         subprocess.call(f"python3 {path}/special_flows.py {load_type} 32 {default_speed} {scenario_file}", shell=True)
         no_cc = True
     elif load_type == "ml_tree":
-        scenario_file = f"{path}/flows/ml_tree_multi.flows"
+        scenario_file = f"{path}/{flows_folder}/ml_tree_multi.flows"
         subprocess.call(f"python3 {path}/special_flows.py {load_type} 32 {default_speed} {scenario_file}", shell=True)
         no_cc = True
     else:
@@ -512,7 +532,7 @@ def create_multi_asic(load_type, oversubscription=1, nracks=64, skew=False, circ
             hot_load = 80
         subprocess.call(
             f"python3 {path}/meta_flows.py {intermediate_file} {load_type} {hot_frac/100} {hot_load/100} {flows} {servers_per_rack} {link_bw} {nracks}", shell=True)
-        scenario_file = f"{path}/flows/{load_type}_{hot_frac}_{hot_load}_load_{load}_multi.flows"
+        scenario_file = f"{path}/{flows_folder}/{load_type}_{hot_frac}_{hot_load}_load_{load}_multi.flows"
         subprocess.call(
             f"python3 {path}/trace_scale_util.py {scenario_file} {intermediate_file} {load/100} {default_offset}", shell=True)
 
@@ -529,24 +549,24 @@ def create_multi_asic(load_type, oversubscription=1, nracks=64, skew=False, circ
                 bigpacket=True
 
             if cs == 1:
-                os.makedirs(f"./example/runs/multi/{exp}/", exist_ok=True)
-                scenario_file_base(f"./example/runs/multi/{exp}", f"temp/multi/{exp}", f"base_{traffic}",
+                os.makedirs(f"./example/{experiment_folder}/multi/{exp}/", exist_ok=True)
+                scenario_file_base(f"./example/{experiment_folder}/multi/{exp}", f"{results_folder}/multi/{exp}", f"base_{traffic}",
                                 scenario_file, run_time, servers=servers_per_rack, topology=topology, link_bw=link_bw,no_cc=no_cc, bigpacket=bigpacket)
-                scenario_file_ocs(f"./example/runs/multi/{exp}", f"temp/multi/{exp}", f"ocs_{traffic}_multi_{no_asic}",
+                scenario_file_ocs(f"./example/{experiment_folder}/multi/{exp}", f"{results_folder}/multi/{exp}", f"ocs_{traffic}_multi_{no_asic}",
                                 scenario_file, run_time, servers=servers_per_rack, topology=topology, link_bw=link_bw, bw=bw, no_asic=no_asic, buffer=buffer, no_cc=no_cc, backplanes=backplanes, bigpacket=bigpacket)
-                scenario_file_static(f"./example/runs/multi/{exp}", f"temp/multi/{exp}", f"static_{traffic}_multi_{no_asic}",
+                scenario_file_static(f"./example/{experiment_folder}/multi/{exp}", f"{results_folder}/multi/{exp}", f"static_{traffic}_multi_{no_asic}",
                                     scenario_file, run_time, servers=servers_per_rack, topology=topology, link_bw=link_bw, bw=bw, no_asic=no_asic, buffer=buffer, no_cc=no_cc, backplanes=backplanes, bigpacket=bigpacket)
-                bw = int(default_bw*2*(1-0.5*(1/no_asic)))
-                buffer = int(default_buffer*2*(1-0.5*(1/no_asic)))
-                link_bw = int(default_speed*(1-0.5*(1/no_asic)))
-                scenario_file_static(f"./example/runs/multi/{exp}", f"temp/multi/{exp}", f"static_new_{traffic}_multi_{no_asic}",
-                                    scenario_file, run_time, servers=servers_per_rack, topology=topology, link_bw=link_bw, bw=bw, no_asic=no_asic, buffer=buffer, no_cc=no_cc, backplanes=backplanes, bigpacket=bigpacket)
+                bw_static = int(default_bw*2*(1-0.5*(1/no_asic)))
+                buffer_static = int(default_buffer*2*(1-0.5*(1/no_asic)))
+                link_bw_static = int(default_speed*(1-0.5*(1/no_asic)))
+                scenario_file_static(f"./example/{experiment_folder}/multi/{exp}", f"{results_folder}/multi/{exp}", f"static_new_{traffic}_multi_{no_asic}",
+                                    scenario_file, run_time, servers=servers_per_rack, topology=topology, link_bw=link_bw_static, bw=bw_static, no_asic=no_asic, buffer=buffer_static, no_cc=no_cc, backplanes=backplanes, bigpacket=bigpacket)
             elif cs != 1:
-                os.makedirs(f"./example/runs/multi-cs/cs-{cs}", exist_ok=True)
-                scenario_file_ocs(f"./example/runs/multi-cs/cs-{cs}", f"temp/multi-cs/cs-{cs}", f"ocs_{traffic}_multi_{no_asic}", scenario_file, run_time,
+                os.makedirs(f"./example/{experiment_folder}/multi-cs/cs-{cs}", exist_ok=True)
+                scenario_file_ocs(f"./example/{experiment_folder}/multi-cs/cs-{cs}", f"{results_folder}/multi-cs/cs-{cs}", f"ocs_{traffic}_multi_{no_asic}", scenario_file, run_time,
                                     servers=servers_per_rack, topology=topology, link_bw=link_bw, bw=bw, circuit_switches=cs, no_asic=no_asic, buffer=buffer, no_cc=no_cc, backplanes=backplanes, bigpacket=bigpacket)
 
-        subprocess.call(f"rm {intermediate_file}", shell=True)
+    subprocess.call(f"rm {intermediate_file}", shell=True)
 
 
 def create_multiadapt(load_type, oversubscription=1, nracks=64, skew=False):
@@ -565,12 +585,12 @@ def create_multiadapt(load_type, oversubscription=1, nracks=64, skew=False):
 
     asic_list = [2, 4, 6, 8]
     no_cc=False
-    intermediate_file = f"{path}/flows/{load_type}_{hot_frac}_{hot_load}_multiadapt_inter.flows"
+    intermediate_file = f"{path}/{flows_folder}/{load_type}_{hot_frac}_{hot_load}_multiadapt_inter.flows"
     if load_type == "ml_ring":
-        scenario_file = f"{path}/flows/ml_ring.flows"
+        scenario_file = f"{path}/{flows_folder}/ml_ring.flows"
         no_cc = True
     elif load_type == "ml_tree":
-        scenario_file = f"{path}/flows/ml_tree.flows"
+        scenario_file = f"{path}/{flows_folder}/ml_tree.flows"
         no_cc = True
     else:
         if skew:
@@ -578,7 +598,7 @@ def create_multiadapt(load_type, oversubscription=1, nracks=64, skew=False):
             hot_load = 80
         subprocess.call(
             f"python3 {path}/meta_flows.py {intermediate_file} {load_type} {hot_frac/100} {hot_load/100} {flows} {servers_per_rack} {link_bw} {nracks}", shell=True)
-        scenario_file = f"{path}/flows/{load_type}_{hot_frac}_{hot_load}_load_{load}_multiadapt.flows"
+        scenario_file = f"{path}/{flows_folder}/{load_type}_{hot_frac}_{hot_load}_load_{load}_multiadapt.flows"
         subprocess.call(
             f"python3 {path}/trace_scale_util.py {scenario_file} {intermediate_file} {load/100} {default_offset}", shell=True)
  
@@ -587,12 +607,12 @@ def create_multiadapt(load_type, oversubscription=1, nracks=64, skew=False):
         for interos in [2,1.5,1.33,1.2,1.14]:
             bw = int(((default_bw*2)//(no_asic))*(2/interos))
             buffer = int(((default_buffer*2))//(no_asic)*(2/interos))
-            os.makedirs(f"./example/runs/multiadapt/{exp}/", exist_ok=True)
-            scenario_file_base(f"./example/runs/multiadapt/{exp}", f"temp/multiadapt/{exp}", f"base_{load_type}_{hot_frac}_{hot_load}",
+            os.makedirs(f"./example/{experiment_folder}/multiadapt/{exp}/", exist_ok=True)
+            scenario_file_base(f"./example/{experiment_folder}/multiadapt/{exp}", f"{results_folder}/multiadapt/{exp}", f"base_{load_type}_{hot_frac}_{hot_load}",
                             scenario_file, run_time, servers=servers_per_rack, topology=topology, link_bw=link_bw,no_cc=no_cc)
-            scenario_file_ocs(f"./example/runs/multiadapt/{exp}", f"temp/multiadapt/{exp}", f"ocs_{load_type}_{hot_frac}_{hot_load}_interos_{interos}_multi_{no_asic}",
+            scenario_file_ocs(f"./example/{experiment_folder}/multiadapt/{exp}", f"{results_folder}/multiadapt/{exp}", f"ocs_{load_type}_{hot_frac}_{hot_load}_interos_{interos}_multi_{no_asic}",
                             scenario_file, run_time, servers=servers_per_rack, topology=topology, link_bw=link_bw, bw=bw, no_asic=no_asic, buffer=buffer,no_cc=no_cc)
-            scenario_file_static(f"./example/runs/multiadapt/{exp}", f"temp/multiadapt/{exp}", f"static_{load_type}_{hot_frac}_{hot_load}_interos_{interos}_multi_{no_asic}",
+            scenario_file_static(f"./example/{experiment_folder}/multiadapt/{exp}", f"{results_folder}/multiadapt/{exp}", f"static_{load_type}_{hot_frac}_{hot_load}_interos_{interos}_multi_{no_asic}",
                                  scenario_file, run_time, servers=servers_per_rack, topology=topology, link_bw=link_bw, bw=bw, no_asic=no_asic, buffer=buffer,no_cc=no_cc)
 
 

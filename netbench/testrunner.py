@@ -1,6 +1,55 @@
 import os
 import subprocess
 import time
+import argparse
+
+
+parser = argparse.ArgumentParser(
+    description="Run Experiments"
+)
+parser.add_argument(
+    "--lightweight",
+    action="store_true",
+    help="Lightweight mode",
+)
+
+args = parser.parse_args()
+
+if args.lightweight:
+    MAX_Screen = 40
+else:
+    MAX_Screen = 20
+
+commands = []
+architectures = ["base", "static", "ocs", "static_new"]
+
+folders = []
+folders += ["host"]
+folders += ["base/load"]
+folders += ["base/skew/"]
+folders += ["buffer","bw"]
+folders += ["fail/load/"]
+folders += ["inrack/base"]
+folders += ["threestage_base/load","threestage_o3/load","threestage_o7/load","threestage_o15/load"]
+folders += ["o3/load","o7/load","o15/load"]
+folders += ["bundle/bundle-2","bundle/bundle-4","bundle/bundle-8"]
+folders += ["reconf/"]
+folders += ["multi/hadoop/"]
+folders += ["multi/web/"]
+folders += ["multi-cs/cs-2","multi-cs/cs-4","multi-cs/cs-8"]
+folders += ["multiadapt/web/"] 
+
+folder_cust = [
+    "shuffle/base", "stride/base",
+    "bundle/bundle-2", "bundle/bundle-4", "bundle/bundle-8",
+    "bw",
+    "ml_ring/base",
+    "multi/ml_ring",
+    "cs/cs-2","cs/cs-4","cs/cs-8",
+    "multi-cs/cs-2","multi-cs/cs-4","multi-cs/cs-8",
+    "fast/base",
+]
+
 
 
 def run_scenario(path, arch, scenario, folder, conf=""):
@@ -35,37 +84,6 @@ def check_screens():
     return output.count(".properties") + (output.count("o7")+output.count("o15"))*0.5
 
 
-commands = []
-
-architectures = ["base", "static", "ocs","static_new"]
-MAX_Screen = 20
-
-folders = []
-folders += ["host"]
-folders += ["base/load"]
-folders += ["base/skew/"]
-folders += ["buffer","bw"]
-folders += ["fail/load/"]
-folders += ["inrack/base"]
-folders += ["threestage_base/load","threestage_o3/load","threestage_o7/load","threestage_o15/load"]
-folders += ["o3/load","o7/load","o15/load"]
-folders += ["bundle/bundle-2","bundle/bundle-4","bundle/bundle-8"]
-folders += ["reconf/"]
-folders += ["multi/hadoop/"]
-folders += ["multi/web/"]
-folders += ["multi-cs/cs-2","multi-cs/cs-4","multi-cs/cs-8"]
-folders += ["multiadapt/web/"] 
-
-folder_cust = [
-    "shuffle/base", "stride/base",
-    "bundle/bundle-2", "bundle/bundle-4", "bundle/bundle-8",
-    "bw",
-    "ml_ring/base",
-    "multi/ml_ring",
-    "cs/cs-2","cs/cs-4","cs/cs-8",
-    "multi-cs/cs-2","multi-cs/cs-4","multi-cs/cs-8",
-    "fast/base",
-]
 
 for folder in folders:
     for asic_conf in [""]:

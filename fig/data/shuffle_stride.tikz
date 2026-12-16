@@ -6,25 +6,25 @@
  
 Scenario "Mean Throughput [%]"
 
-Shuffle 76.66011361601372
-Stride 75.91166395717998
-ML 65.9392058291405
+Shuffle 73.34605569936218
+Stride 74.05226273921504
+ML 61.115589113332035
 };
 \addplot [mygreen, fill=mygreen] table { 
  
 Scenario "Mean Throughput [%]"
 
-Shuffle 65.58331528317697
-Stride 52.14386579506838
-ML 53.97658870223787
+Shuffle 68.53688488233036
+Stride 65.11912099386801
+ML 51.873214116517616
 };
 \addplot [myred, fill=myred] table { 
  
 Scenario "Mean Throughput [%]"
 
-Shuffle 96.41696270365208
-Stride 95.899068419282
-ML 99.62443527389807
+Shuffle 96.18380526897057
+Stride 96.69489817025436
+ML 98.92549537054663
 };
 \addplot [myblue, fill=myblue] table { 
  
@@ -48,33 +48,33 @@ ML 100.0
  
 Scenario "All 99th FCT [ms]"
 
-Shuffle 1.52647733
-Stride 1.4387422399999998
-ML 2.5073815
+Shuffle 1.44587189
+Stride 1.37133078
+ML 2.74775325
 };
 \addplot [mygreen, fill=mygreen] table { 
  
 Scenario "All 99th FCT [ms]"
 
-Shuffle 1.3677464
-Stride 1.5293397699999995
-ML 2.46669475
+Shuffle 1.36989367
+Stride 1.4076683899999998
+ML 2.8113975
 };
 \addplot [myred, fill=myred] table { 
  
 Scenario "All 99th FCT [ms]"
 
-Shuffle 1.05847647
-Stride 1.0206405899999995
-ML 1.6286915
+Shuffle 1.09898597
+Stride 1.064430679999999
+ML 1.97910825
 };
 \addplot [myblue, fill=myblue] table { 
  
 Scenario "All 99th FCT [ms]"
 
-Shuffle 1.0521218100000003
-Stride 1.03237396
-ML 1.6351165
+Shuffle 1.08571174
+Stride 1.0380696599999997
+ML 1.9633755
 };
 \end{axis}
 \end{tikzpicture}

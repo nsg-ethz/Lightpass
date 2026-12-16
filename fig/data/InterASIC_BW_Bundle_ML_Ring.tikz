@@ -1,56 +1,56 @@
 \begin{tikzpicture}
 \pgfplotsset{every axis/.append style={font=\large,line width=1pt,tick style={line width=0.8pt}},height=27mm}
 \begin{axis}[ 
- title=\textbf{(a)} Mean Throughput (ML), ylabel style={at={(axis description cs:1.15,.5)}, anchor=north, align=center},scaled ticks=false, width=0.8\linewidth,symbolic x coords={2:1,4:1,8:1,16:1,32:1}, xtick=data,ticklabel style={/pgf/number format/fixed,/pgf/number format/.cd, 1000 sep = {}}, xtick pos=left, ytick pos=right,ymin=-0.5, xticklabels={}, name=first plot, legend style={at={(0.3,1.3)}, draw=none, anchor=south}, legend columns=-1] 
+ title=\textbf{(a)} Mean Throughput (ML), ylabel style={at={(axis description cs:1.15,.5)}, anchor=north, align=center},scaled ticks=false, width=0.8\linewidth,symbolic x coords={16:1,32:1,64:1,128:1,256:1}, xtick=data,ticklabel style={/pgf/number format/fixed,/pgf/number format/.cd, 1000 sep = {}}, xtick pos=left, ytick pos=right,ymin=-0.5, xticklabels={}, name=first plot, legend style={at={(0.3,1.3)}, draw=none, anchor=south}, legend columns=-1] 
 \addplot [myblue, mark=*, forget plot] table { 
  
 "Inter ASIC Oversub." "Mean Throughput [%]"
 
-2:1 100.0
-4:1 100.0
-8:1 100.0
 16:1 100.0
 32:1 100.0
+64:1 100.0
+128:1 100.0
+256:1 100.0
 };
 \addplot [mygreen, mark=diamond*, forget plot] table { 
  
 "Inter ASIC Oversub." "Mean Throughput [%]"
 
-2:1 53.97658870223787
-4:1 18.602913224135282
-8:1 8.104459755326806
-16:1 3.8563921759611555
-32:1 1.8898067397233185
+16:1 51.873214116517616
+32:1 21.193499039851673
+64:1 9.751631703697344
+128:1 4.617364731015076
+256:1 2.267056427612802
 };
 \addplot [mylightgreen, mark=o, forget plot] table { 
  
 "Inter ASIC Oversub." "Mean Throughput [%]"
 
-2:1 99.62443527389807
-4:1 95.8501235239097
-8:1 72.79912025128644
-16:1 53.42880747243201
-32:1 43.52255665354894
+16:1 98.92549537054663
+32:1 93.07640180228086
+64:1 75.76325764143635
+128:1 57.41923673203211
+256:1 47.2844559243691
 };
 \addplot [mydarkred, mark=triangle, forget plot] table { 
  
 "Inter ASIC Oversub." "Mean Throughput [%]"
 
-2:1 99.5996695204183
-4:1 92.52781146442472
-8:1 64.4738383558932
-16:1 44.89824155799773
-32:1 37.15432939142078
+16:1 98.78939145136118
+32:1 91.26831262967036
+64:1 70.37987585308075
+128:1 51.871029455107475
+256:1 42.57430986653591
 };
 \addplot [mylightblue, mark=x, forget plot] table { 
  
 "Inter ASIC Oversub." "Mean Throughput [%]"
 
-2:1 99.57398714616474
-4:1 89.58891687819336
-8:1 59.09576332995668
-16:1 39.012837975876465
-32:1 33.38624804869924
+16:1 98.690955942476
+32:1 89.38337867403834
+64:1 66.04619127482154
+128:1 47.6590845133076
+256:1 40.0381026296028
 };
 \addlegendimage{mygreen, mark=diamond*}
 \addlegendimage{mylightgreen, mark=o}
@@ -65,115 +65,105 @@
  
 "Inter ASIC Oversub." "Mean Throughput [%]"
 
-2:1 100.0
 };
 \addplot [mygreen, mark=diamond*, forget plot] table { 
  
 "Inter ASIC Oversub." "Mean Throughput [%]"
 
-2:1 53.97658870223787
 };
 \addplot [mylightgreen, mark=o, forget plot] table { 
  
 "Inter ASIC Oversub." "Mean Throughput [%]"
 
-2:1 99.62443527389807
 };
 \addplot [mydarkred, mark=triangle, forget plot] table { 
  
 "Inter ASIC Oversub." "Mean Throughput [%]"
 
-2:1 99.5996695204183
 };
 \addplot [mylightblue, mark=x, forget plot] table { 
  
 "Inter ASIC Oversub." "Mean Throughput [%]"
 
-2:1 99.57398714616474
 };
 \end{axis}
 \begin{axis}[ 
- title=\textbf{(b)} $99^{th}$ Perc. FCT (ML), ylabel style={at={(axis description cs:1.15,.5)}, anchor=north, align=center},xlabel={Inter ASIC Oversub.}, scaled ticks=false, width=0.8\linewidth,symbolic x coords={2:1,4:1,8:1,16:1,32:1}, xtick=data,ticklabel style={/pgf/number format/fixed,/pgf/number format/.cd, 1000 sep = {}}, xtick pos=left, ymin=-10, ymax=65,name=second plot, at=(first plot.south), anchor=north, yshift=-4mm, ytick pos=right, xlabel style={yshift=1mm}]] 
+ title=\textbf{(b)} $99^{th}$ Perc. FCT (ML), ylabel style={at={(axis description cs:1.15,.5)}, anchor=north, align=center},xlabel={Inter ASIC Oversub.}, scaled ticks=false, width=0.8\linewidth,symbolic x coords={16:1,32:1,64:1,128:1,256:1}, xtick=data,ticklabel style={/pgf/number format/fixed,/pgf/number format/.cd, 1000 sep = {}}, xtick pos=left, ymin=-10, ymax=65,name=second plot, at=(first plot.south), anchor=north, yshift=-4mm, ytick pos=right, xlabel style={yshift=1mm}]] 
 \addplot [myblue, mark=*, forget plot] table { 
  
 "Inter ASIC Oversub." "All 99th FCT [ms]"
 
-2:1 1.6351165
-4:1 1.6351165
-8:1 1.6351165
-16:1 1.6351165
-32:1 1.6351165
+16:1 1.9633755
+32:1 1.9633755
+64:1 1.9633755
+128:1 1.9633755
+256:1 1.9633755
 };
 \addplot [mygreen, mark=diamond*, forget plot] table { 
  
 "Inter ASIC Oversub." "All 99th FCT [ms]"
 
-2:1 2.46669475
-4:1 5.8852115
-8:1 12.4957555
-16:1 25.4290535
-32:1 51.38612725
+16:1 2.8113975
+32:1 5.65320275
+64:1 11.52134275
+128:1 23.81060625
+256:1 48.044626
 };
 \addplot [mylightgreen, mark=o, forget plot] table { 
  
 "Inter ASIC Oversub." "All 99th FCT [ms]"
 
-2:1 1.6286915
-4:1 1.64103075
-8:1 2.0125625
-16:1 2.7738705
-32:1 3.56660025
+16:1 1.97910825
+32:1 2.05155475
+64:1 2.30256075
+128:1 2.9344525
+256:1 3.65141625
 };
 \addplot [mydarkred, mark=triangle, forget plot] table { 
  
 "Inter ASIC Oversub." "All 99th FCT [ms]"
 
-2:1 1.63564375
-4:1 1.66724825
-8:1 2.26268075
-16:1 3.11333025
-32:1 3.98711825
+16:1 1.972794
+32:1 2.052853
+64:1 2.4318045
+128:1 3.11100775
+256:1 3.98144
 };
 \addplot [mylightblue, mark=x, forget plot] table { 
  
 "Inter ASIC Oversub." "All 99th FCT [ms]"
 
-2:1 1.6400385
-4:1 1.69374425
-8:1 2.44357
-16:1 3.43555475
-32:1 4.26145125
+16:1 1.99015975
+32:1 2.075782
+64:1 2.56067025
+128:1 3.29214175
+256:1 4.0971825
 };
 \end{axis}
 \begin{axis}[ylabel style={at={(axis description cs:-0.75,.5)},anchor=south,align=center}, ylabel={\footnotesize FCT [ms]},scaled ticks=false,symbolic x coords={2:1}, xtick=data,ticklabel style={/pgf/number format/fixed,/pgf/number format/.cd, 1000 sep = {}}, tick pos=left, xmin={[normalized]-0.6}, xmax={[normalized]+0.6},ymin=-0.4,legend style={at={(0.42,1.4)}, draw=none,anchor=south}, legend columns=-1,at=(second plot.west), name=plotsecond, anchor=east, width=0.3\linewidth, xshift=-3mm, xlabel style={yshift=1mm}]\addplot [myblue, mark=*, forget plot] table { 
  
 "Inter ASIC Oversub." "All 99th FCT [ms]"
 
-2:1 1.6351165
 };
 \addplot [mygreen, mark=diamond*, forget plot] table { 
  
 "Inter ASIC Oversub." "All 99th FCT [ms]"
 
-2:1 2.46669475
 };
 \addplot [mylightgreen, mark=o, forget plot] table { 
  
 "Inter ASIC Oversub." "All 99th FCT [ms]"
 
-2:1 1.6286915
 };
 \addplot [mydarkred, mark=triangle, forget plot] table { 
  
 "Inter ASIC Oversub." "All 99th FCT [ms]"
 
-2:1 1.63564375
 };
 \addplot [mylightblue, mark=x, forget plot] table { 
  
 "Inter ASIC Oversub." "All 99th FCT [ms]"
 
-2:1 1.6400385
 };
 \end{axis}
 \node[draw,rectangle,minimum width=1mm, minimum height=2mm] at (0.43,1) (box) {}; 
