@@ -6,29 +6,29 @@
  
 Scenario "Mean Throughput [%]"
 
-Web 96.95565085451274
-ML 97.89571789009838
+Web 98.4047159445231
+ML 98.50591989332082
 };
 \addplot [mydarkred, fill=mydarkred] table { 
  
 Scenario "Mean Throughput [%]"
 
-Web 96.69613788832142
-ML 97.74077484184738
+Web 98.35980710035906
+ML 98.3693412796276
 };
 \addplot [mylightblue, fill=mylightblue] table { 
  
 Scenario "Mean Throughput [%]"
 
-Web 96.79751420000427
-ML 97.9217055707244
+Web 98.35191547271579
+ML 98.32201672340251
 };
 \addplot [myyellow, fill=myyellow] table { 
  
 Scenario "Mean Throughput [%]"
 
-Web 96.65521561439459
-ML 97.67766916854053
+Web 98.252672259125
+ML 98.19670570817507
 };
 \addlegendimage{mylightgreen, ybar, ybar legend, fill=mylightgreen}
 \addlegendimage{mydarkred, ybar, ybar legend, fill=mydarkred}
@@ -44,29 +44,29 @@ ML 97.67766916854053
  
 Scenario "All 99th FCT [ms]"
 
-Web 0.9138160200000001
-ML 1.99280475
+Web 0.4242250799999982
+ML 1.65681075
 };
 \addplot [mydarkred, fill=mydarkred] table { 
  
 Scenario "All 99th FCT [ms]"
 
-Web 0.9132604900000014
-ML 2.000448
+Web 0.42425208999999797
+ML 1.64912825
 };
 \addplot [mylightblue, fill=mylightblue] table { 
  
 Scenario "All 99th FCT [ms]"
 
-Web 0.9151448700000008
-ML 1.987893
+Web 0.42267806999999846
+ML 1.64578025
 };
 \addplot [myyellow, fill=myyellow] table { 
  
 Scenario "All 99th FCT [ms]"
 
-Web 0.9121696500000015
-ML 1.99312475
+Web 0.42390109999999775
+ML 1.6471455
 };
 \end{axis}
 \end{tikzpicture}

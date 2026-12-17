@@ -1,0 +1,46 @@
+
+************************************
+* Waiting for client to connect... *
+************************************
+Requested mtu is higher than active mtu 
+Changing to active mtu - 3
+---------------------------------------------------------------------------------------
+                    Send BW Test
+ Dual-port       : OFF		Device         : mlx5_0
+ Number of qps   : 5		Transport type : IB
+ Connection type : RC		Using SRQ      : OFF
+ PCIe relax order: ON
+ ibv_wr* API     : ON
+ RX depth        : 16384
+ CQ Moderation   : 1
+ Mtu             : 1024[B]
+ Link type       : Ethernet
+ GID index       : 3
+ Max inline data : 0[B]
+ rdma_cm QPs	 : OFF
+ Data ex. method : Ethernet
+---------------------------------------------------------------------------------------
+ local address: LID 0000 QPN 0x07e5 PSN 0xbdd7cb
+ GID: 00:00:00:00:00:00:00:00:00:00:255:255:10:00:00:06
+ local address: LID 0000 QPN 0x07e6 PSN 0xa0ad59
+ GID: 00:00:00:00:00:00:00:00:00:00:255:255:10:00:00:06
+ local address: LID 0000 QPN 0x07e8 PSN 0xa5462f
+ GID: 00:00:00:00:00:00:00:00:00:00:255:255:10:00:00:06
+ local address: LID 0000 QPN 0x07ea PSN 0xe7bb52
+ GID: 00:00:00:00:00:00:00:00:00:00:255:255:10:00:00:06
+ local address: LID 0000 QPN 0x07ec PSN 0x23fd
+ GID: 00:00:00:00:00:00:00:00:00:00:255:255:10:00:00:06
+ remote address: LID 0000 QPN 0x07f3 PSN 0x3d4116
+ GID: 00:00:00:00:00:00:00:00:00:00:255:255:10:00:00:02
+ remote address: LID 0000 QPN 0x07f4 PSN 0x9de448
+ GID: 00:00:00:00:00:00:00:00:00:00:255:255:10:00:00:02
+ remote address: LID 0000 QPN 0x07f5 PSN 0x2463f2
+ GID: 00:00:00:00:00:00:00:00:00:00:255:255:10:00:00:02
+ remote address: LID 0000 QPN 0x07f6 PSN 0x889959
+ GID: 00:00:00:00:00:00:00:00:00:00:255:255:10:00:00:02
+ remote address: LID 0000 QPN 0x07f7 PSN 0x6cf6f8
+ GID: 00:00:00:00:00:00:00:00:00:00:255:255:10:00:00:02
+---------------------------------------------------------------------------------------
+ #bytes     #iterations    BW peak[Gb/sec]    BW average[Gb/sec]   MsgRate[Mpps]
+ 65536      176311           0.00               92.44  		   0.176307
+---------------------------------------------------------------------------------------

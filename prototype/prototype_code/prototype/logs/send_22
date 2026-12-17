@@ -1,0 +1,42 @@
+Requested mtu is higher than active mtu 
+Changing to active mtu - 3
+---------------------------------------------------------------------------------------
+                    Send BW Test
+ Dual-port       : OFF		Device         : mlx5_0
+ Number of qps   : 5		Transport type : IB
+ Connection type : RC		Using SRQ      : OFF
+ PCIe relax order: ON
+ ibv_wr* API     : ON
+ TX depth        : 2048
+ CQ Moderation   : 1
+ Mtu             : 1024[B]
+ Link type       : Ethernet
+ GID index       : 3
+ Max inline data : 0[B]
+ rdma_cm QPs	 : OFF
+ Data ex. method : Ethernet
+---------------------------------------------------------------------------------------
+ local address: LID 0000 QPN 0x0794 PSN 0x195761
+ GID: 00:00:00:00:00:00:00:00:00:00:255:255:10:00:00:08
+ local address: LID 0000 QPN 0x0795 PSN 0x7ec437
+ GID: 00:00:00:00:00:00:00:00:00:00:255:255:10:00:00:08
+ local address: LID 0000 QPN 0x0796 PSN 0x6876b5
+ GID: 00:00:00:00:00:00:00:00:00:00:255:255:10:00:00:08
+ local address: LID 0000 QPN 0x0797 PSN 0x23c860
+ GID: 00:00:00:00:00:00:00:00:00:00:255:255:10:00:00:08
+ local address: LID 0000 QPN 0x0798 PSN 0x3446f3
+ GID: 00:00:00:00:00:00:00:00:00:00:255:255:10:00:00:08
+ remote address: LID 0000 QPN 0x06db PSN 0x784784
+ GID: 00:00:00:00:00:00:00:00:00:00:255:255:10:00:00:05
+ remote address: LID 0000 QPN 0x06dc PSN 0x64e855
+ GID: 00:00:00:00:00:00:00:00:00:00:255:255:10:00:00:05
+ remote address: LID 0000 QPN 0x06dd PSN 0xa5845
+ GID: 00:00:00:00:00:00:00:00:00:00:255:255:10:00:00:05
+ remote address: LID 0000 QPN 0x06de PSN 0x1bf79
+ GID: 00:00:00:00:00:00:00:00:00:00:255:255:10:00:00:05
+ remote address: LID 0000 QPN 0x06df PSN 0x3965cf
+ GID: 00:00:00:00:00:00:00:00:00:00:255:255:10:00:00:05
+---------------------------------------------------------------------------------------
+ #bytes     #iterations    BW peak[Gb/sec]    BW average[Gb/sec]   MsgRate[Mpps]
+ 65536      175682           0.00               92.11  		   0.175677
+---------------------------------------------------------------------------------------

@@ -1,0 +1,214 @@
+screen: no process found
+ib_send_bw: no process found
+screen: no process found
+ib_send_bw: no process found
+screen: no process found
+ib_send_bw: no process found
+iperf3: no process found
+screen: no process found
+ib_send_bw: no process found
+iperf3: no process found
+screen: no process found
+ib_send_bw: no process found
+iperf3: no process found
+screen: no process found
+ib_send_bw: no process found
+iperf3: no process found
+screen: no process found
+ib_send_bw: no process found
+iperf3: no process found
+screen: no process found
+ib_send_bw: no process found
+iperf3: no process found
+10:57:27
+1 5
+2 6
+3 7
+4 8
+1 5
+2 6
+3 7
+4 8
+1 5
+2 6
+3 7
+4 8
+1 5
+2 6
+3 7
+4 8
+[{'id': 0, 'src': 2, 'dst': 3, 'start': 5, 'duration': 1, 'bidi': False}, {'id': 1, 'src': 3, 'dst': 4, 'start': 5, 'duration': 1, 'bidi': False}, {'id': 2, 'src': 4, 'dst': 1, 'start': 5, 'duration': 1, 'bidi': False}, {'id': 3, 'src': 1, 'dst': 2, 'start': 5, 'duration': 1, 'bidi': False}, {'id': 4, 'src': 6, 'dst': 7, 'start': 5, 'duration': 1, 'bidi': False}, {'id': 5, 'src': 7, 'dst': 8, 'start': 5, 'duration': 1, 'bidi': False}, {'id': 6, 'src': 8, 'dst': 5, 'start': 5, 'duration': 1, 'bidi': False}, {'id': 7, 'src': 5, 'dst': 6, 'start': 5, 'duration': 1, 'bidi': False}, {'id': 8, 'src': 2, 'dst': 3, 'start': 9, 'duration': 1, 'bidi': False}, {'id': 9, 'src': 3, 'dst': 4, 'start': 9, 'duration': 1, 'bidi': False}, {'id': 10, 'src': 4, 'dst': 1, 'start': 9, 'duration': 1, 'bidi': False}, {'id': 11, 'src': 1, 'dst': 2, 'start': 9, 'duration': 1, 'bidi': False}, {'id': 12, 'src': 6, 'dst': 7, 'start': 9, 'duration': 1, 'bidi': False}, {'id': 13, 'src': 7, 'dst': 8, 'start': 9, 'duration': 1, 'bidi': False}, {'id': 14, 'src': 8, 'dst': 5, 'start': 9, 'duration': 1, 'bidi': False}, {'id': 15, 'src': 5, 'dst': 6, 'start': 9, 'duration': 1, 'bidi': False}, {'id': 16, 'src': 2, 'dst': 3, 'start': 13, 'duration': 1, 'bidi': False}, {'id': 17, 'src': 3, 'dst': 4, 'start': 13, 'duration': 1, 'bidi': False}, {'id': 18, 'src': 4, 'dst': 1, 'start': 13, 'duration': 1, 'bidi': False}, {'id': 19, 'src': 1, 'dst': 2, 'start': 13, 'duration': 1, 'bidi': False}, {'id': 20, 'src': 6, 'dst': 7, 'start': 13, 'duration': 1, 'bidi': False}, {'id': 21, 'src': 7, 'dst': 8, 'start': 13, 'duration': 1, 'bidi': False}, {'id': 22, 'src': 8, 'dst': 5, 'start': 13, 'duration': 1, 'bidi': False}, {'id': 23, 'src': 5, 'dst': 6, 'start': 13, 'duration': 1, 'bidi': False}, {'id': 24, 'src': 2, 'dst': 3, 'start': 17, 'duration': 1, 'bidi': False}, {'id': 25, 'src': 3, 'dst': 4, 'start': 17, 'duration': 1, 'bidi': False}, {'id': 26, 'src': 4, 'dst': 1, 'start': 17, 'duration': 1, 'bidi': False}, {'id': 27, 'src': 1, 'dst': 2, 'start': 17, 'duration': 1, 'bidi': False}, {'id': 28, 'src': 6, 'dst': 7, 'start': 17, 'duration': 1, 'bidi': False}, {'id': 29, 'src': 7, 'dst': 8, 'start': 17, 'duration': 1, 'bidi': False}, {'id': 30, 'src': 8, 'dst': 5, 'start': 17, 'duration': 1, 'bidi': False}, {'id': 31, 'src': 5, 'dst': 6, 'start': 17, 'duration': 1, 'bidi': False}, {'id': 32, 'src': 1, 'dst': 5, 'start': 7.0, 'duration': 1, 'bidi': False}, {'id': 33, 'src': 5, 'dst': 1, 'start': 7.0, 'duration': 1, 'bidi': False}, {'id': 34, 'src': 2, 'dst': 6, 'start': 7.0, 'duration': 1, 'bidi': False}, {'id': 35, 'src': 6, 'dst': 2, 'start': 7.0, 'duration': 1, 'bidi': False}, {'id': 36, 'src': 3, 'dst': 7, 'start': 7.0, 'duration': 1, 'bidi': False}, {'id': 37, 'src': 7, 'dst': 3, 'start': 7.0, 'duration': 1, 'bidi': False}, {'id': 38, 'src': 4, 'dst': 8, 'start': 7.0, 'duration': 1, 'bidi': False}, {'id': 39, 'src': 8, 'dst': 4, 'start': 7.0, 'duration': 1, 'bidi': False}, {'id': 40, 'src': 1, 'dst': 5, 'start': 11.0, 'duration': 1, 'bidi': False}, {'id': 41, 'src': 5, 'dst': 1, 'start': 11.0, 'duration': 1, 'bidi': False}, {'id': 42, 'src': 2, 'dst': 6, 'start': 11.0, 'duration': 1, 'bidi': False}, {'id': 43, 'src': 6, 'dst': 2, 'start': 11.0, 'duration': 1, 'bidi': False}, {'id': 44, 'src': 3, 'dst': 7, 'start': 11.0, 'duration': 1, 'bidi': False}, {'id': 45, 'src': 7, 'dst': 3, 'start': 11.0, 'duration': 1, 'bidi': False}, {'id': 46, 'src': 4, 'dst': 8, 'start': 11.0, 'duration': 1, 'bidi': False}, {'id': 47, 'src': 8, 'dst': 4, 'start': 11.0, 'duration': 1, 'bidi': False}, {'id': 48, 'src': 1, 'dst': 5, 'start': 15.0, 'duration': 1, 'bidi': False}, {'id': 49, 'src': 5, 'dst': 1, 'start': 15.0, 'duration': 1, 'bidi': False}, {'id': 50, 'src': 2, 'dst': 6, 'start': 15.0, 'duration': 1, 'bidi': False}, {'id': 51, 'src': 6, 'dst': 2, 'start': 15.0, 'duration': 1, 'bidi': False}, {'id': 52, 'src': 3, 'dst': 7, 'start': 15.0, 'duration': 1, 'bidi': False}, {'id': 53, 'src': 7, 'dst': 3, 'start': 15.0, 'duration': 1, 'bidi': False}, {'id': 54, 'src': 4, 'dst': 8, 'start': 15.0, 'duration': 1, 'bidi': False}, {'id': 55, 'src': 8, 'dst': 4, 'start': 15.0, 'duration': 1, 'bidi': False}, {'id': 56, 'src': 1, 'dst': 5, 'start': 19.0, 'duration': 1, 'bidi': False}, {'id': 57, 'src': 5, 'dst': 1, 'start': 19.0, 'duration': 1, 'bidi': False}, {'id': 58, 'src': 2, 'dst': 6, 'start': 19.0, 'duration': 1, 'bidi': False}, {'id': 59, 'src': 6, 'dst': 2, 'start': 19.0, 'duration': 1, 'bidi': False}, {'id': 60, 'src': 3, 'dst': 7, 'start': 19.0, 'duration': 1, 'bidi': False}, {'id': 61, 'src': 7, 'dst': 3, 'start': 19.0, 'duration': 1, 'bidi': False}, {'id': 62, 'src': 4, 'dst': 8, 'start': 19.0, 'duration': 1, 'bidi': False}, {'id': 63, 'src': 8, 'dst': 4, 'start': 19.0, 'duration': 1, 'bidi': False}]
+Flow: 0, Start: 5        Source: 2, Dest: 3, Bandwidth: 92.42,92.44
+Flow: 1, Start: 5        Source: 3, Dest: 4, Bandwidth: 92.41,92.43
+Flow: 2, Start: 5        Source: 4, Dest: 1, Bandwidth: 92.41,92.44
+Flow: 3, Start: 5        Source: 1, Dest: 2, Bandwidth: 92.41,92.43
+Flow: 4, Start: 5        Source: 6, Dest: 7, Bandwidth: 92.30,92.32
+Flow: 5, Start: 5        Source: 7, Dest: 8, Bandwidth: 92.35,92.37
+Flow: 6, Start: 5        Source: 8, Dest: 5, Bandwidth: 92.37,92.39
+Flow: 7, Start: 5        Source: 5, Dest: 6, Bandwidth: 92.23,92.25
+Flow: 8, Start: 9        Source: 2, Dest: 3, Bandwidth: 92.42,92.43
+Flow: 9, Start: 9        Source: 3, Dest: 4, Bandwidth: 92.42,92.44
+Flow: 10, Start: 9       Source: 4, Dest: 1, Bandwidth: 92.42,92.44
+Flow: 11, Start: 9       Source: 1, Dest: 2, Bandwidth: 92.42,92.44
+Flow: 12, Start: 9       Source: 6, Dest: 7, Bandwidth: 92.26,92.28
+Flow: 13, Start: 9       Source: 7, Dest: 8, Bandwidth: 92.29,92.31
+Flow: 14, Start: 9       Source: 8, Dest: 5, Bandwidth: 92.29,92.32
+Flow: 15, Start: 9       Source: 5, Dest: 6, Bandwidth: 92.00,92.02
+Flow: 16, Start: 13      Source: 2, Dest: 3, Bandwidth: 92.41,92.44
+Flow: 17, Start: 13      Source: 3, Dest: 4, Bandwidth: 92.42,92.43
+Flow: 18, Start: 13      Source: 4, Dest: 1, Bandwidth: 92.42,92.44
+Flow: 19, Start: 13      Source: 1, Dest: 2, Bandwidth: 92.42,92.43
+Flow: 20, Start: 13      Source: 6, Dest: 7, Bandwidth: 92.33,92.35
+Flow: 21, Start: 13      Source: 7, Dest: 8, Bandwidth: 92.39,92.40
+Flow: 22, Start: 13      Source: 8, Dest: 5, Bandwidth: 92.31,92.33
+Flow: 23, Start: 13      Source: 5, Dest: 6, Bandwidth: 92.30,92.33
+Flow: 24, Start: 17      Source: 2, Dest: 3, Bandwidth: 92.42,92.43
+Flow: 25, Start: 17      Source: 3, Dest: 4, Bandwidth: 92.42,92.43
+Flow: 26, Start: 17      Source: 4, Dest: 1, Bandwidth: 92.42,92.44
+Flow: 27, Start: 17      Source: 1, Dest: 2, Bandwidth: 92.42,92.43
+Flow: 28, Start: 17      Source: 6, Dest: 7, Bandwidth: 92.30,92.32
+Flow: 29, Start: 17      Source: 7, Dest: 8, Bandwidth: 92.36,92.38
+Flow: 30, Start: 17      Source: 8, Dest: 5, Bandwidth: 92.06,92.07
+Flow: 31, Start: 17      Source: 5, Dest: 6, Bandwidth: 92.26,92.28
+Flow: 32, Start: 7.0     Source: 1, Dest: 5, Bandwidth: 13.30,13.31
+Flow: 33, Start: 7.0     Source: 5, Dest: 1, Bandwidth: 15.34,15.35
+Flow: 34, Start: 7.0     Source: 2, Dest: 6, Bandwidth: 14.86,14.87
+Flow: 35, Start: 7.0     Source: 6, Dest: 2, Bandwidth: 13.93,13.94
+Flow: 36, Start: 7.0     Source: 3, Dest: 7, Bandwidth: 75.96,75.98
+Flow: 37, Start: 7.0     Source: 7, Dest: 3, Bandwidth: 75.16,75.18
+Flow: 38, Start: 7.0     Source: 4, Dest: 8, Bandwidth: 77.79,77.80
+Flow: 39, Start: 7.0     Source: 8, Dest: 4, Bandwidth: 75.80,75.82
+Flow: 40, Start: 11.0    Source: 1, Dest: 5, Bandwidth: 20.32,20.33
+Flow: 41, Start: 11.0    Source: 5, Dest: 1, Bandwidth: 16.27,16.27
+Flow: 42, Start: 11.0    Source: 2, Dest: 6, Bandwidth: 12.52,12.52
+Flow: 43, Start: 11.0    Source: 6, Dest: 2, Bandwidth: 14.58,14.58
+Flow: 44, Start: 11.0    Source: 3, Dest: 7, Bandwidth: 78.17,78.19
+Flow: 45, Start: 11.0    Source: 7, Dest: 3, Bandwidth: 73.21,73.22
+Flow: 46, Start: 11.0    Source: 4, Dest: 8, Bandwidth: 69.44,69.46
+Flow: 47, Start: 11.0    Source: 8, Dest: 4, Bandwidth: 75.33,75.34
+Flow: 48, Start: 15.0    Source: 1, Dest: 5, Bandwidth: 11.96,11.96
+Flow: 49, Start: 15.0    Source: 5, Dest: 1, Bandwidth: 17.70,17.70
+Flow: 50, Start: 15.0    Source: 2, Dest: 6, Bandwidth: 16.77,16.78
+Flow: 51, Start: 15.0    Source: 6, Dest: 2, Bandwidth: 17.32,17.32
+Flow: 52, Start: 15.0    Source: 3, Dest: 7, Bandwidth: 73.30,73.31
+Flow: 53, Start: 15.0    Source: 7, Dest: 3, Bandwidth: 71.84,71.86
+Flow: 54, Start: 15.0    Source: 4, Dest: 8, Bandwidth: 78.80,78.82
+Flow: 55, Start: 15.0    Source: 8, Dest: 4, Bandwidth: 72.04,72.05
+Flow: 56, Start: 19.0    Source: 1, Dest: 5, Bandwidth: 13.87,13.88
+Flow: 57, Start: 19.0    Source: 5, Dest: 1, Bandwidth: 16.23,16.24
+Flow: 58, Start: 19.0    Source: 2, Dest: 6, Bandwidth: 13.68,13.68
+Flow: 59, Start: 19.0    Source: 6, Dest: 2, Bandwidth: 15.58,15.58
+Flow: 60, Start: 19.0    Source: 3, Dest: 7, Bandwidth: 76.70,76.72
+Flow: 61, Start: 19.0    Source: 7, Dest: 3, Bandwidth: 73.98,74.00
+Flow: 62, Start: 19.0    Source: 4, Dest: 8, Bandwidth: 76.82,76.84
+Flow: 63, Start: 19.0    Source: 8, Dest: 4, Bandwidth: 74.67,74.69
+First 8 flows 92.36500000000001
+Second 8 flows 45.112187500000005
+All flows 4399.27
+screen: no process found
+ib_send_bw: no process found
+screen: no process found
+ib_send_bw: no process found
+screen: no process found
+ib_send_bw: no process found
+iperf3: no process found
+screen: no process found
+ib_send_bw: no process found
+iperf3: no process found
+screen: no process found
+ib_send_bw: no process found
+iperf3: no process found
+screen: no process found
+ib_send_bw: no process found
+iperf3: no process found
+screen: no process found
+ib_send_bw: no process found
+iperf3: no process found
+screen: no process found
+ib_send_bw: no process found
+iperf3: no process found
+10:59:38
+1 5
+2 6
+3 7
+4 8
+1 5
+2 6
+3 7
+4 8
+1 5
+2 6
+3 7
+4 8
+1 5
+2 6
+3 7
+4 8
+[{'id': 0, 'src': 2, 'dst': 3, 'start': 5, 'duration': 1, 'bidi': False}, {'id': 1, 'src': 3, 'dst': 4, 'start': 5, 'duration': 1, 'bidi': False}, {'id': 2, 'src': 4, 'dst': 1, 'start': 5, 'duration': 1, 'bidi': False}, {'id': 3, 'src': 1, 'dst': 2, 'start': 5, 'duration': 1, 'bidi': False}, {'id': 4, 'src': 6, 'dst': 7, 'start': 5, 'duration': 1, 'bidi': False}, {'id': 5, 'src': 7, 'dst': 8, 'start': 5, 'duration': 1, 'bidi': False}, {'id': 6, 'src': 8, 'dst': 5, 'start': 5, 'duration': 1, 'bidi': False}, {'id': 7, 'src': 5, 'dst': 6, 'start': 5, 'duration': 1, 'bidi': False}, {'id': 8, 'src': 2, 'dst': 3, 'start': 9, 'duration': 1, 'bidi': False}, {'id': 9, 'src': 3, 'dst': 4, 'start': 9, 'duration': 1, 'bidi': False}, {'id': 10, 'src': 4, 'dst': 1, 'start': 9, 'duration': 1, 'bidi': False}, {'id': 11, 'src': 1, 'dst': 2, 'start': 9, 'duration': 1, 'bidi': False}, {'id': 12, 'src': 6, 'dst': 7, 'start': 9, 'duration': 1, 'bidi': False}, {'id': 13, 'src': 7, 'dst': 8, 'start': 9, 'duration': 1, 'bidi': False}, {'id': 14, 'src': 8, 'dst': 5, 'start': 9, 'duration': 1, 'bidi': False}, {'id': 15, 'src': 5, 'dst': 6, 'start': 9, 'duration': 1, 'bidi': False}, {'id': 16, 'src': 2, 'dst': 3, 'start': 13, 'duration': 1, 'bidi': False}, {'id': 17, 'src': 3, 'dst': 4, 'start': 13, 'duration': 1, 'bidi': False}, {'id': 18, 'src': 4, 'dst': 1, 'start': 13, 'duration': 1, 'bidi': False}, {'id': 19, 'src': 1, 'dst': 2, 'start': 13, 'duration': 1, 'bidi': False}, {'id': 20, 'src': 6, 'dst': 7, 'start': 13, 'duration': 1, 'bidi': False}, {'id': 21, 'src': 7, 'dst': 8, 'start': 13, 'duration': 1, 'bidi': False}, {'id': 22, 'src': 8, 'dst': 5, 'start': 13, 'duration': 1, 'bidi': False}, {'id': 23, 'src': 5, 'dst': 6, 'start': 13, 'duration': 1, 'bidi': False}, {'id': 24, 'src': 2, 'dst': 3, 'start': 17, 'duration': 1, 'bidi': False}, {'id': 25, 'src': 3, 'dst': 4, 'start': 17, 'duration': 1, 'bidi': False}, {'id': 26, 'src': 4, 'dst': 1, 'start': 17, 'duration': 1, 'bidi': False}, {'id': 27, 'src': 1, 'dst': 2, 'start': 17, 'duration': 1, 'bidi': False}, {'id': 28, 'src': 6, 'dst': 7, 'start': 17, 'duration': 1, 'bidi': False}, {'id': 29, 'src': 7, 'dst': 8, 'start': 17, 'duration': 1, 'bidi': False}, {'id': 30, 'src': 8, 'dst': 5, 'start': 17, 'duration': 1, 'bidi': False}, {'id': 31, 'src': 5, 'dst': 6, 'start': 17, 'duration': 1, 'bidi': False}, {'id': 32, 'src': 1, 'dst': 5, 'start': 7.0, 'duration': 1, 'bidi': False}, {'id': 33, 'src': 5, 'dst': 1, 'start': 7.0, 'duration': 1, 'bidi': False}, {'id': 34, 'src': 2, 'dst': 6, 'start': 7.0, 'duration': 1, 'bidi': False}, {'id': 35, 'src': 6, 'dst': 2, 'start': 7.0, 'duration': 1, 'bidi': False}, {'id': 36, 'src': 3, 'dst': 7, 'start': 7.0, 'duration': 1, 'bidi': False}, {'id': 37, 'src': 7, 'dst': 3, 'start': 7.0, 'duration': 1, 'bidi': False}, {'id': 38, 'src': 4, 'dst': 8, 'start': 7.0, 'duration': 1, 'bidi': False}, {'id': 39, 'src': 8, 'dst': 4, 'start': 7.0, 'duration': 1, 'bidi': False}, {'id': 40, 'src': 1, 'dst': 5, 'start': 11.0, 'duration': 1, 'bidi': False}, {'id': 41, 'src': 5, 'dst': 1, 'start': 11.0, 'duration': 1, 'bidi': False}, {'id': 42, 'src': 2, 'dst': 6, 'start': 11.0, 'duration': 1, 'bidi': False}, {'id': 43, 'src': 6, 'dst': 2, 'start': 11.0, 'duration': 1, 'bidi': False}, {'id': 44, 'src': 3, 'dst': 7, 'start': 11.0, 'duration': 1, 'bidi': False}, {'id': 45, 'src': 7, 'dst': 3, 'start': 11.0, 'duration': 1, 'bidi': False}, {'id': 46, 'src': 4, 'dst': 8, 'start': 11.0, 'duration': 1, 'bidi': False}, {'id': 47, 'src': 8, 'dst': 4, 'start': 11.0, 'duration': 1, 'bidi': False}, {'id': 48, 'src': 1, 'dst': 5, 'start': 15.0, 'duration': 1, 'bidi': False}, {'id': 49, 'src': 5, 'dst': 1, 'start': 15.0, 'duration': 1, 'bidi': False}, {'id': 50, 'src': 2, 'dst': 6, 'start': 15.0, 'duration': 1, 'bidi': False}, {'id': 51, 'src': 6, 'dst': 2, 'start': 15.0, 'duration': 1, 'bidi': False}, {'id': 52, 'src': 3, 'dst': 7, 'start': 15.0, 'duration': 1, 'bidi': False}, {'id': 53, 'src': 7, 'dst': 3, 'start': 15.0, 'duration': 1, 'bidi': False}, {'id': 54, 'src': 4, 'dst': 8, 'start': 15.0, 'duration': 1, 'bidi': False}, {'id': 55, 'src': 8, 'dst': 4, 'start': 15.0, 'duration': 1, 'bidi': False}, {'id': 56, 'src': 1, 'dst': 5, 'start': 19.0, 'duration': 1, 'bidi': False}, {'id': 57, 'src': 5, 'dst': 1, 'start': 19.0, 'duration': 1, 'bidi': False}, {'id': 58, 'src': 2, 'dst': 6, 'start': 19.0, 'duration': 1, 'bidi': False}, {'id': 59, 'src': 6, 'dst': 2, 'start': 19.0, 'duration': 1, 'bidi': False}, {'id': 60, 'src': 3, 'dst': 7, 'start': 19.0, 'duration': 1, 'bidi': False}, {'id': 61, 'src': 7, 'dst': 3, 'start': 19.0, 'duration': 1, 'bidi': False}, {'id': 62, 'src': 4, 'dst': 8, 'start': 19.0, 'duration': 1, 'bidi': False}, {'id': 63, 'src': 8, 'dst': 4, 'start': 19.0, 'duration': 1, 'bidi': False}]
+Flow: 0, Start: 5        Source: 2, Dest: 3, Bandwidth: 92.42,92.43
+Flow: 1, Start: 5        Source: 3, Dest: 4, Bandwidth: 92.41,92.44
+Flow: 2, Start: 5        Source: 4, Dest: 1, Bandwidth: 92.41,92.43
+Flow: 3, Start: 5        Source: 1, Dest: 2, Bandwidth: 92.42,92.43
+Flow: 4, Start: 5        Source: 6, Dest: 7, Bandwidth: 92.14,92.16
+Flow: 5, Start: 5        Source: 7, Dest: 8, Bandwidth: 92.30,92.32
+Flow: 6, Start: 5        Source: 8, Dest: 5, Bandwidth: 92.04,92.06
+Flow: 7, Start: 5        Source: 5, Dest: 6, Bandwidth: 91.88,91.91
+Flow: 8, Start: 9        Source: 2, Dest: 3, Bandwidth: 92.42,92.44
+Flow: 9, Start: 9        Source: 3, Dest: 4, Bandwidth: 92.42,92.43
+Flow: 10, Start: 9       Source: 4, Dest: 1, Bandwidth: 92.41,92.44
+Flow: 11, Start: 9       Source: 1, Dest: 2, Bandwidth: 92.42,92.44
+Flow: 12, Start: 9       Source: 6, Dest: 7, Bandwidth: 92.29,92.31
+Flow: 13, Start: 9       Source: 7, Dest: 8, Bandwidth: 92.34,92.36
+Flow: 14, Start: 9       Source: 8, Dest: 5, Bandwidth: 92.35,92.37
+Flow: 15, Start: 9       Source: 5, Dest: 6, Bandwidth: 92.32,92.34
+Flow: 16, Start: 13      Source: 2, Dest: 3, Bandwidth: 92.42,92.43
+Flow: 17, Start: 13      Source: 3, Dest: 4, Bandwidth: 92.42,92.43
+Flow: 18, Start: 13      Source: 4, Dest: 1, Bandwidth: 92.42,92.44
+Flow: 19, Start: 13      Source: 1, Dest: 2, Bandwidth: 92.42,92.44
+Flow: 20, Start: 13      Source: 6, Dest: 7, Bandwidth: 92.23,92.25
+Flow: 21, Start: 13      Source: 7, Dest: 8, Bandwidth: 92.33,92.35
+Flow: 22, Start: 13      Source: 8, Dest: 5, Bandwidth: 92.11,92.13
+Flow: 23, Start: 13      Source: 5, Dest: 6, Bandwidth: 92.08,92.10
+Flow: 24, Start: 17      Source: 2, Dest: 3, Bandwidth: 92.42,92.44
+Flow: 25, Start: 17      Source: 3, Dest: 4, Bandwidth: 92.42,92.43
+Flow: 26, Start: 17      Source: 4, Dest: 1, Bandwidth: 92.42,92.44
+Flow: 27, Start: 17      Source: 1, Dest: 2, Bandwidth: 92.42,92.43
+Flow: 28, Start: 17      Source: 6, Dest: 7, Bandwidth: 92.29,92.31
+Flow: 29, Start: 17      Source: 7, Dest: 8, Bandwidth: 92.32,92.34
+Flow: 30, Start: 17      Source: 8, Dest: 5, Bandwidth: 92.26,92.27
+Flow: 31, Start: 17      Source: 5, Dest: 6, Bandwidth: 92.31,92.33
+Flow: 32, Start: 7.0     Source: 1, Dest: 5, Bandwidth: 92.42,92.43
+Flow: 33, Start: 7.0     Source: 5, Dest: 1, Bandwidth: 92.24,92.27
+Flow: 34, Start: 7.0     Source: 2, Dest: 6, Bandwidth: 92.39,92.41
+Flow: 35, Start: 7.0     Source: 6, Dest: 2, Bandwidth: 92.28,92.30
+Flow: 36, Start: 7.0     Source: 3, Dest: 7, Bandwidth: 92.39,92.41
+Flow: 37, Start: 7.0     Source: 7, Dest: 3, Bandwidth: 92.31,92.32
+Flow: 38, Start: 7.0     Source: 4, Dest: 8, Bandwidth: 92.44,92.46
+Flow: 39, Start: 7.0     Source: 8, Dest: 4, Bandwidth: 92.25,92.27
+Flow: 40, Start: 11.0    Source: 1, Dest: 5, Bandwidth: 92.42,92.44
+Flow: 41, Start: 11.0    Source: 5, Dest: 1, Bandwidth: 92.30,92.32
+Flow: 42, Start: 11.0    Source: 2, Dest: 6, Bandwidth: 92.35,92.38
+Flow: 43, Start: 11.0    Source: 6, Dest: 2, Bandwidth: 92.30,92.32
+Flow: 44, Start: 11.0    Source: 3, Dest: 7, Bandwidth: 92.24,92.26
+Flow: 45, Start: 11.0    Source: 7, Dest: 3, Bandwidth: 92.31,92.33
+Flow: 46, Start: 11.0    Source: 4, Dest: 8, Bandwidth: 92.42,92.43
+Flow: 47, Start: 11.0    Source: 8, Dest: 4, Bandwidth: 92.26,92.28
+Flow: 48, Start: 15.0    Source: 1, Dest: 5, Bandwidth: 92.42,92.44
+Flow: 49, Start: 15.0    Source: 5, Dest: 1, Bandwidth: 92.20,92.22
+Flow: 50, Start: 15.0    Source: 2, Dest: 6, Bandwidth: 92.42,92.44
+Flow: 51, Start: 15.0    Source: 6, Dest: 2, Bandwidth: 92.21,92.22
+Flow: 52, Start: 15.0    Source: 3, Dest: 7, Bandwidth: 92.44,92.46
+Flow: 53, Start: 15.0    Source: 7, Dest: 3, Bandwidth: 92.26,92.28
+Flow: 54, Start: 15.0    Source: 4, Dest: 8, Bandwidth: 92.41,92.42
+Flow: 55, Start: 15.0    Source: 8, Dest: 4, Bandwidth: 92.25,92.27
+Flow: 56, Start: 19.0    Source: 1, Dest: 5, Bandwidth: 92.42,92.43
+Flow: 57, Start: 19.0    Source: 5, Dest: 1, Bandwidth: 92.30,92.32
+Flow: 58, Start: 19.0    Source: 2, Dest: 6, Bandwidth: 92.42,92.44
+Flow: 59, Start: 19.0    Source: 6, Dest: 2, Bandwidth: 92.34,92.36
+Flow: 60, Start: 19.0    Source: 3, Dest: 7, Bandwidth: 92.44,92.47
+Flow: 61, Start: 19.0    Source: 7, Dest: 3, Bandwidth: 92.28,92.30
+Flow: 62, Start: 19.0    Source: 4, Dest: 8, Bandwidth: 92.44,92.46
+Flow: 63, Start: 19.0    Source: 8, Dest: 4, Bandwidth: 92.33,92.34
+First 8 flows 92.33968749999998
+Second 8 flows 92.35937500000001
+All flows 5910.37
