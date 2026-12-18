@@ -4,7 +4,7 @@ Hardware Requirements:
 - VM running Ubuntu 24.04  (24.04.3 with kernel 6.8.0-155-generic)
 - 64 Cores (128 threads)
 - 256 GB of RAM
-- 200 GB of Storage
+- 300 GB of Storage
 
 Software:
 - Python 3.12 with pip + venv
